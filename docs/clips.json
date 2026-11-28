@@ -1,7 +1,22 @@
 {
- "updated": "2026-11-28T22:14:04+00:00",
+ "updated": "2026-11-28T23:05:02+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "BRO, WAS THAT COW?",
+   "quality": 5.42,
+   "file": "jynxzi_20261127_210223.mp4",
+   "streamer": "jynxzi",
+   "score": 17000.0,
+   "campaign": "clipup",
+   "caption": "This went way too far – Jynxzi\n\nWho was right here? 👇\n\n#Clipup #gta6 #gtavi #viral #jynxzi",
+   "source": "https://www.twitch.tv/videos/2942559633",
+   "added": "2026-11-28T23:04:46Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/jynxzi_20261127_210223.mp4",
+   "bytes": 43849811,
+   "asset_updated": "2026-11-28T23:04:48Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1795907100/su4t4mbphkntjos9imdq.mp4"
+  },
   {
    "hook": "TWO, YOU'RE NOT MY BEST BUDDY",
    "quality": 5.29,
@@ -31,21 +46,6 @@
    "bytes": 71612574,
    "asset_updated": "2026-11-28T17:33:08Z",
    "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1795887203/yat3qqry0wvfzyebwx9f.mp4"
-  },
-  {
-   "hook": "HOW COULD THEY FIND ME?",
-   "quality": 3.58,
-   "file": "hasanabi_20261127_224332.mp4",
-   "streamer": "hasanabi",
-   "score": 36000.0,
-   "campaign": "clipup",
-   "caption": "The ending is insane – Hasan\n\nWould you have done the same? 👇\n\n#Clipup #gta6 #gtavi #viral #hasanabi",
-   "source": "https://www.twitch.tv/videos/2942448177",
-   "added": "2026-11-28T14:35:01Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/hasanabi_20261127_224332.mp4",
-   "bytes": 57529587,
-   "asset_updated": "2026-11-28T14:35:03Z",
-   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1795876520/tgpoxeguapbc8ollbkpt.mp4"
   },
   {
    "hook": "This can't be real",
