@@ -1,7 +1,22 @@
 {
- "updated": "2026-11-28T16:42:20+00:00",
+ "updated": "2026-11-28T17:33:25+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "BEST BEHAVIOR AROUND HERE",
+   "quality": 4.01,
+   "file": "peter_20261126_073457.mp4",
+   "streamer": "peter",
+   "score": 2187.5,
+   "campaign": "clipup",
+   "caption": "He was NOT ready – Peter\n\nWho was right here? 👇\n\n#Clipup #gta6 #gtavi #viral #peter",
+   "source": "https://www.twitch.tv/videos/2941084445",
+   "added": "2026-11-28T17:33:03Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/peter_20261126_073457.mp4",
+   "bytes": 71612574,
+   "asset_updated": "2026-11-28T17:33:08Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1795887203/yat3qqry0wvfzyebwx9f.mp4"
+  },
   {
    "hook": "HOW COULD THEY FIND ME?",
    "quality": 3.58,
@@ -62,21 +77,6 @@
    "bytes": 48362351,
    "asset_updated": "2026-11-28T12:06:27Z",
    "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1795867601/aidze5yo3k0zmrrl4g10.mp4"
-  },
-  {
-   "hook": "Wait for the ending",
-   "quality": 3.16,
-   "file": "hasanabi_20261128_021400.mp4",
-   "streamer": "hasanabi",
-   "score": 41000.0,
-   "campaign": "clipup",
-   "caption": "The ending is insane – Hasan\n\nWould you have done the same? 👇\n\n#Clipup #gta6 #gtavi #viral #hasanabi",
-   "source": "https://www.twitch.tv/videos/2942448177",
-   "added": "2026-11-28T12:06:23Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/hasanabi_20261128_021400.mp4",
-   "bytes": 55291867,
-   "asset_updated": "2026-11-28T12:06:25Z",
-   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1795867613/asbpdcejrnzokzvotl4w.mp4"
   },
   {
    "hook": "LEFT SIDE NEVER WORKS",
