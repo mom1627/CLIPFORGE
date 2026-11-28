@@ -1,7 +1,22 @@
 {
- "updated": "2026-11-28T20:04:43+00:00",
+ "updated": "2026-11-28T20:58:37+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "TWO, YOU'RE NOT MY BEST BUDDY",
+   "quality": 5.29,
+   "file": "peter_20261128_102521.mp4",
+   "streamer": "peter",
+   "score": 3227.27,
+   "campaign": "clipup",
+   "caption": "Instant regret – Peter\n\nWhat would you do? 👇\n\n#Clipup #gta6 #gtavi #viral #peter",
+   "source": "https://www.twitch.tv/videos/2943103100",
+   "added": "2026-11-28T20:58:14Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/peter_20261128_102521.mp4",
+   "bytes": 102145861,
+   "asset_updated": "2026-11-28T20:58:17Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1795899515/me2od656fq0suzgbnn7l.mp4"
+  },
   {
    "hook": "BEST BEHAVIOR AROUND HERE",
    "quality": 4.01,
@@ -62,21 +77,6 @@
    "bytes": 37232675,
    "asset_updated": "2026-11-28T13:01:40Z",
    "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1795870910/fzkycvxnfwzw0tbbpn9b.mp4"
-  },
-  {
-   "hook": "DO YOU HAVE TO KILL HIM?",
-   "quality": 3.44,
-   "file": "hasanabi_20261128_021634.mp4",
-   "streamer": "hasanabi",
-   "score": 39000.0,
-   "campaign": "clipup",
-   "caption": "Hasan was NOT ready\n\nWhat would you do? 👇\n\n#Clipup #gta6 #gtavi #viral #hasanabi",
-   "source": "https://www.twitch.tv/videos/2942448177",
-   "added": "2026-11-28T12:06:25Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/hasanabi_20261128_021634.mp4",
-   "bytes": 48362351,
-   "asset_updated": "2026-11-28T12:06:27Z",
-   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1795867601/aidze5yo3k0zmrrl4g10.mp4"
   },
   {
    "hook": "LEFT SIDE NEVER WORKS",
