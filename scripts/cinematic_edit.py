@@ -238,6 +238,63 @@ def find_moments(streamers: list[str], hours: int, want: int) -> list[tuple[dict
     return out
 
 
+def top_clips(days: int, want: int) -> list[dict]:
+    """Meistgesehene Twitch-Clips der Kategorie GTA VI (offizielle Helix-API), EN/DE, neueste 'days' Tage."""
+    import vod_clips
+    token = vod_clips.helix_token()
+    game = os.getenv("GAME", "Grand Theft Auto VI")
+    g = vod_clips.helix_get("games", {"name": game}, token).get("data", [])
+    if not g:
+        raise RuntimeError("Spiel bei Twitch nicht gefunden: " + game)
+    since = (datetime.now(timezone.utc) - timedelta(days=days)).strftime("%Y-%m-%dT%H:%M:%SZ")
+    rows = vod_clips.helix_get("clips", {"game_id": g[0]["id"], "started_at": since, "first": 100}, token).get("data", [])
+    langs = {x.strip() for x in os.getenv("CLIP_LANGS", "en,de").split(",") if x.strip()}
+    rows = [r for r in rows if (r.get("language") or "")[:2] in langs and float(r.get("duration") or 0) >= 8]
+    rows.sort(key=lambda r: -int(r.get("view_count") or 0))
+    print(f"{len(rows)} Top-Clips GTA VI ({days} Tage)", flush=True)
+    return rows[:want]
+
+
+def webcam_in_frame(src: Path) -> bool:
+    """Liegt eine Streamer-Webcam in der 9:16-Bildmitte (x 0,36..0,64)? Dann taugt der Clip nicht."""
+    try:
+        import facecam
+        box = facecam.find(src, 0.0, min(20.0, 60.0))
+    except Exception:
+        return False
+    if not box:
+        return False
+    x0, x1 = box[0], box[0] + box[2]
+    return x1 > 0.36 and x0 < 0.64
+
+
+def shots_from_clips(lens: list[float], work: Path) -> tuple[list[Path], list[str]]:
+    """Ein starker Schnitt pro Top-Clip (lauteste Gameplay-Stelle), bis genug Schnitte da sind."""
+    clips = top_clips(int(os.getenv("CLIP_DAYS", "7")), len(lens) * 4)
+    shots, used = [], []
+    for k, c in enumerate(clips):
+        if len(shots) >= len(lens):
+            break
+        dest_src = work / f"clip{k:02d}.mp4"
+        try:
+            run(["yt-dlp", "--no-playlist", "--ignore-config", "--no-progress", "--no-warnings",
+                 "-f", "best[height<=1080]/best", "-o", str(dest_src), c["url"]], timeout=240)
+        except Exception as exc:
+            print("Clip-Download fehlgeschlagen:", c["url"], str(exc)[:160], flush=True); continue
+        if webcam_in_frame(dest_src):
+            print(f"CLIP {c['broadcaster_name']}: Webcam in der Bildmitte – übersprungen", flush=True); continue
+        for t in loud_windows(dest_src, 2.5, 3):
+            L = lens[len(shots)]
+            ok, why = shot_ok(dest_src, t, L)
+            print(f"SHOT {c['broadcaster_name']} ({c['view_count']} Views) +{t:.1f}s: {why}", flush=True)
+            if ok:
+                dest = work / f"shot{len(shots):02d}.mp4"
+                render_shot(dest_src, t, L, len(shots), dest)
+                shots.append(dest); used.append(f"{c['broadcaster_name']}: {c['url']}")
+                break
+    return shots, used
+
+
 def shots_from_files(files: list[Path], lens: list[float], work: Path) -> list[Path]:
     """Eigenes Material (SOURCE): die lautesten, bewegtesten Stellen aller Dateien, in Zeitfolge geschnitten."""
     cands = []
@@ -288,6 +345,30 @@ def main() -> int:
         return 0
     total = float(os.getenv("EDIT_SECONDS", "20"))
     n = int(os.getenv("SHOTS", "10"))
+    if os.getenv("EDIT_SOURCE", "clips") == "clips":  # Standard: meistgesehene GTA-VI-Clips der Woche
+        lens = shot_lengths(total, n)
+        work = OUT / "edit_work"; work.mkdir(exist_ok=True)
+        shots, used = shots_from_clips(lens, work)
+        if len(shots) < 6:
+            print(f"Nur {len(shots)} gute Schnitte – kein Edit.", flush=True)
+            return 2
+        lens = lens[:len(shots)]
+        texts_all = [t.strip().upper() for t in os.getenv("EDIT_TEXTS", "").split("|") if t.strip()] or TEXTS
+        seed = int(datetime.now().strftime("%j"))
+        texts = {len(shots) // 3: texts_all[seed % len(texts_all)], (2 * len(shots)) // 3: texts_all[(seed + 1) % len(texts_all)]}
+        end = work / "end.mp4"; end_card(os.getenv("END_CARD", "VOLTA"), end)
+        music = None
+        if os.getenv("MUSIC_URL"):
+            music = work / "music.audio"
+            run(["curl", "-sfL", "--max-time", "120", "-o", str(music), os.environ["MUSIC_URL"]])
+        dest = OUT / f"edit_gta6_{datetime.now(timezone.utc).strftime('%Y%m%d_%H%M%S')}.mp4"
+        assemble(shots, lens, texts, end, music, dest)
+        print("EDIT_OK", dest.name, flush=True)
+        print("QUELLEN:", " | ".join(used), flush=True)
+        rep = {"clips": [{"file": dest.name, "streamer": "gta6", "score": 10, "quality": 10, "campaign": "",
+                          "hook": "GTA 6 edit", "kind": "edit", "vod_link": " | ".join(used)}]}
+        (OUT / "vod_report.json").write_text(json.dumps(rep, ensure_ascii=False, indent=2))
+        return 0
     streamers = [s.strip().lower() for s in os.getenv("STREAMERS", "kaicenat,xqc,hasanabi,jynxzi,ohnepixel").split(",") if s.strip()]
     moments = find_moments(streamers, int(os.getenv("HOURS", "168")), n * 2)
     if len(moments) < 4:
