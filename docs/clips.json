@@ -1,7 +1,31 @@
 {
- "updated": "2026-11-29T18:23:53+00:00",
+ "updated": "2026-11-29T20:25:01+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "file": "hasanabi_20261128_010833.mp4",
+   "streamer": "hasanabi",
+   "score": 0,
+   "caption": "Hasan can't believe this 😭\n\nWho was right here? 👇\n\n#gta6 #gtavi #viral #hasanabi",
+   "added": "2026-11-29T15:43:35Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/hasanabi_20261128_010833.mp4",
+   "bytes": 39605502,
+   "asset_updated": "2026-11-29T15:43:36Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1795983886/m9l1uc6oo5ongp9ugwks.mp4",
+   "campaign": ""
+  },
+  {
+   "file": "clipforge_loya_20261129_135954.mp4",
+   "streamer": "loya",
+   "score": 0,
+   "caption": "Loya can't believe this 😭\n\nWho was right here? 👇\n\n#gta6 #gtavi #viral #loya",
+   "added": "2026-11-29T14:04:12Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_loya_20261129_135954.mp4",
+   "bytes": 62269279,
+   "asset_updated": "2026-11-29T14:04:15Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1795983899/ik9zs0nhpcsbdmvkhwto.mp4",
+   "campaign": ""
+  },
   {
    "hook": "BRO, WE KILLED 750 BAJILLION COPS",
    "quality": 4.4,
@@ -124,36 +148,6 @@
    "asset_updated": "2026-11-27T23:13:29Z",
    "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1795833463/qeb9zllmcb5rbuy4nk52.mp4",
    "source": ""
-  },
-  {
-   "hook": "BRO, CHET, WE'RE LITERALLY 500K",
-   "quality": 6.51,
-   "file": "kaicenat_20261124_220412.mp4",
-   "streamer": "kaicenat",
-   "score": 7125.0,
-   "campaign": "",
-   "caption": "BRO, CHET, WE'RE LITERALLY 500K – Kai Cenat\n\nBe honest… 👇\n\n#gta6 #gtavi #viral #kaicenat",
-   "source": "https://www.twitch.tv/videos/2939504732",
-   "added": "2026-11-27T19:28:30Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/kaicenat_20261124_220412.mp4",
-   "bytes": 78156582,
-   "asset_updated": "2026-11-29T01:30:19Z",
-   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1795915877/xhbq3x7bbruvipzku54p.mp4"
-  },
-  {
-   "hook": "This is why we watch Kai Cenat",
-   "quality": 6.51,
-   "file": "kaicenat_20261124_204904.mp4",
-   "streamer": "kaicenat",
-   "score": 18500.0,
-   "campaign": "",
-   "caption": "This is why we watch Kai Cenat\n\nRate this 1-10 👇\n\n#gta6 #gtavi #viral #kaicenat",
-   "source": "https://www.twitch.tv/videos/2939504732",
-   "added": "2026-11-27T19:28:25Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/kaicenat_20261124_204904.mp4",
-   "bytes": 73770047,
-   "asset_updated": "2026-11-29T01:30:22Z",
-   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1795915887/r38wqp7jfjhavsnlf2tz.mp4"
   }
  ]
 }
