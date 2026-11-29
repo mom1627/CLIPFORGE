@@ -19,6 +19,8 @@ ROOT = Path(__file__).resolve().parent.parent
 OUT = Path(os.getenv("CLIPFORGE_OUTPUT", "output"))
 W, H, FPS = 1080, 1920, 30
 FONT = ROOT / "config/fonts/Anton-Regular.ttf"
+# Stream-Einblendungen (Spendenziel oben, Untertitel/Chat unten) abschneiden, dann 9:16-Mitte
+CROP = "crop=iw:ih*0.76:0:ih*0.12"
 TEXTS = ["WANTED", "NO WAY OUT", "VICE CITY", "TIME TO RUN", "LEONIDA", "NO MERCY"]
 
 
@@ -46,6 +48,12 @@ def stars_for(i: int, n: int) -> int:
 
 def loudest_window(path: Path, length: float) -> float:
     """Start der lautesten Stelle (Explosion, Schüsse, Schreie) – Action statt Ruhe."""
+    w = loud_windows(path, length, 1)
+    return w[0] if w else 0.0
+
+
+def loud_windows(path: Path, length: float, count: int = 5) -> list[float]:
+    """Startzeiten der 'count' lautesten, nicht überlappenden Fenster (lauteste zuerst)."""
     r = subprocess.run(["ffmpeg", "-hide_banner", "-nostats", "-i", str(path), "-af",
                         "aresample=8000,asetnsamples=800,astats=metadata=1:reset=1,"
                         "ametadata=print:key=lavfi.astats.Overall.RMS_level", "-f", "null", "-"],
@@ -55,21 +63,44 @@ def loudest_window(path: Path, length: float) -> float:
               for x in re.findall(r"RMS_level=(-?inf|-?[\d.]+)", r.stderr)]
     vals = list(zip(times, levels))
     if len(vals) < 3:
-        return 0.0
+        return [0.0]
     step = vals[1][0] - vals[0][0] or 0.1
     win = max(1, int(length / step))
-    best, at = -1e9, 0.0
-    for i in range(0, max(1, len(vals) - win)):
-        m = sum(v for _, v in vals[i:i + win]) / win
-        if m > best:
-            best, at = m, vals[i][0]
-    return at
+    scored = sorted(((sum(v for _, v in vals[i:i + win]) / win, vals[i][0])
+                     for i in range(0, max(1, len(vals) - win))), reverse=True)
+    out = []
+    for _, t in scored:
+        if all(abs(t - o) >= length for o in out):
+            out.append(t)
+        if len(out) >= count:
+            break
+    return out
+
+
+def shot_ok(src: Path, start: float, dur: float) -> tuple[bool, str]:
+    """Echtes Gameplay? Bewegung, Helligkeit, keine einfarbigen Flächen (Menü/Browser/Handy-App/Dashboard)."""
+    import tempfile, gameplay_check as gc
+    with tempfile.TemporaryDirectory(prefix="sh_") as t:
+        subprocess.run(["ffmpeg", "-hide_banner", "-loglevel", "error", "-y", "-ss", f"{start:.2f}", "-i", str(src),
+                        "-t", f"{dur:.2f}", "-vf", f"fps={6 / dur:.3f},{CROP},scale=480:-2",
+                        str(Path(t) / "f_%02d.png")], timeout=120)
+        imgs = sorted(Path(t).glob("f_*.png"))
+        if len(imgs) < 3:
+            return False, "keine Bilder"
+        m, b, fl = gc.motion(imgs), gc.brightness(imgs), gc.flat_share(imgs)
+    if m < float(os.getenv("SHOT_MIN_MOTION", "4")):
+        return False, f"kaum Bewegung {m:.1f}"
+    if b < gc.MIN_BRIGHT:
+        return False, f"zu dunkel {b:.0f}"
+    if fl > gc.MAX_FLAT:
+        return False, f"Menü/Browser ({fl:.2f} einfarbig)"
+    return True, f"ok (Bewegung {m:.1f}, einfarbig {fl:.2f})"
 
 
 def render_shot(src: Path, start: float, dur: float, i: int, dest: Path) -> None:
     """Ein Schnitt: 9:16-Mitte, langsamer Zoom, leicht gekippt, Film-Look, Blitz rein, Wisch-Unschärfe raus."""
     tilt = 0.022 if i % 2 else -0.022
-    vf = (f"scale=-2:{int(H * 1.12)}:flags=lanczos,"
+    vf = (f"{CROP},scale=-2:{int(H * 1.12)}:flags=lanczos,"
           f"crop={int(W * 1.12)}:{int(H * 1.12)},"
           f"rotate={tilt}:fillcolor=black,"
           f"scale=w='{W}*(1.04+0.06*t/{dur:.3f})':h=-2:eval=frame:flags=bicubic,crop={W}:{H},"
@@ -213,7 +244,7 @@ def main() -> int:
     total = float(os.getenv("EDIT_SECONDS", "20"))
     n = int(os.getenv("SHOTS", "10"))
     streamers = [s.strip().lower() for s in os.getenv("STREAMERS", "kaicenat,xqc,hasanabi,jynxzi,ohnepixel").split(",") if s.strip()]
-    moments = find_moments(streamers, int(os.getenv("HOURS", "168")), n + 4)
+    moments = find_moments(streamers, int(os.getenv("HOURS", "168")), n * 2)
     if len(moments) < 4:
         print("Zu wenige GTA-VI-Momente gefunden – kein Edit.", flush=True)
         return 2
@@ -226,16 +257,19 @@ def main() -> int:
         L = lens[len(shots)]
         try:
             src = vod_clips.vod_section(vod, max(0, sec - 25), sec + 10, work, f"src{k:02d}", high_quality=True)
-            start = loudest_window(src, L)
-            # zwei Schnitte pro Moment, wenn er lang genug ist (wie im Beispiel: Aktion in zwei Einstellungen)
-            for extra in (0.0, L + 0.6):
-                if len(shots) >= n:
+            took = 0
+            for start in loud_windows(src, 2.5, 6):  # lauteste Stellen zuerst, bis zu 2 gute Schnitte je Moment
+                if len(shots) >= n or took >= 2:
                     break
                 Lc = lens[len(shots)]
+                ok, why = shot_ok(src, start, Lc)
+                print(f"SHOT {vod['channel']} {sec}+{start:.1f}s: {why}", flush=True)
+                if not ok:
+                    continue
                 dest = work / f"shot{len(shots):02d}.mp4"
-                render_shot(src, start + extra, Lc, len(shots), dest)
-                shots.append(dest)
-            used += 1
+                render_shot(src, start, Lc, len(shots), dest)
+                shots.append(dest); took += 1
+            used += 1 if took else 0
         except Exception as exc:
             print("Moment übersprungen:", vod["channel"], sec, exc, flush=True)
     if len(shots) < n:
