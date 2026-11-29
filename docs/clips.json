@@ -1,7 +1,22 @@
 {
- "updated": "2026-11-29T01:16:48+00:00",
+ "updated": "2026-11-29T01:26:31+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "GTA 6 edit",
+   "quality": 10,
+   "file": "edit_hasanabi_20261129_012522.mp4",
+   "streamer": "hasanabi",
+   "score": 10.0,
+   "caption": "GTA 6 edit – Hasan\n\nWould you have done the same? 👇\n\n#gta6 #gtavi #viral #hasanabi",
+   "source": "https://www.twitch.tv/videos/2943252066, https://www.twitch.tv/videos/2943560364",
+   "added": "2026-11-29T01:26:20Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/edit_hasanabi_20261129_012522.mp4",
+   "bytes": 80476181,
+   "asset_updated": "2026-11-29T01:26:23Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1795915590/rbnh18jiw6fekrprubmk.mp4",
+   "campaign": ""
+  },
   {
    "hook": "GTA 6 edit",
    "quality": 10,
