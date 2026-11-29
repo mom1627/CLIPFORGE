@@ -198,43 +198,61 @@ def assemble(shots: list[Path], lens: list[float], texts: dict, end: Path, music
     """Overlay (Sterne, Polizeilicht, Text) wird in JEDEN Schnitt einzeln eingebrannt und jeder Schnitt auf
     genau seine Länge gebracht; danach concat-Filter (neu kodiert). So kann nichts aus dem Takt laufen."""
     work = dest.parent / (dest.stem + "_work"); work.mkdir(exist_ok=True)
-    n, parts, kept = len(shots), [], []
+    n, parts, kept, audio_src = len(shots), [], [], []
     for i, (shot, L) in enumerate(zip(shots, lens)):
         png = work / f"ov{i:02d}.png"
         overlay_png(stars_for(i, n), texts.get(i, ""), i, png)
         part = work / f"part{i:02d}.mp4"
         try:
-          run(["ffmpeg", "-hide_banner", "-loglevel", "error", "-y", "-i", str(shot), "-loop", "1", "-i", str(png),
-             "-f", "lavfi", "-i", "anullsrc=r=48000:cl=stereo",
-             "-filter_complex",
-             f"[0:v]setpts=PTS-STARTPTS,fps={FPS},scale={W}:{H},tpad=stop_mode=clone:stop_duration=1[b];"
-             f"[b][1:v]overlay=0:0:format=auto,trim=duration={L:.3f},setpts=PTS-STARTPTS,format=yuv420p[v];"
-             f"[0:a]asetpts=PTS-STARTPTS,aresample=48000[a0];[a0][2:a]concat=n=2:v=0:a=1,"
-             f"atrim=duration={L:.3f},asetpts=PTS-STARTPTS[a]",
-             "-map", "[v]", "-map", "[a]", "-t", f"{L:.3f}", "-c:v", "libx264", "-preset", "veryfast", "-crf", "14",
-             "-c:a", "aac", "-ar", "48000", "-ac", "2", "-b:a", "160k", str(part)])
+            run(["ffmpeg", "-hide_banner", "-loglevel", "error", "-y", "-i", str(shot), "-loop", "1", "-i", str(png),
+                 "-filter_complex",
+                 f"[0:v]setpts=PTS-STARTPTS,fps={FPS},scale={W}:{H},tpad=stop_mode=clone:stop_duration=1[b];"
+                 f"[b][1:v]overlay=0:0:format=auto,trim=duration={L:.3f},setpts=PTS-STARTPTS,format=yuv420p[v]",
+                 "-map", "[v]", "-an", "-t", f"{L:.3f}", "-c:v", "libx264", "-preset", "veryfast", "-crf", "14",
+                 str(part)])
         except RuntimeError as exc:
             print("Schnitt ausgelassen:", shot.name, str(exc)[:120], flush=True); continue
+        audio_src.append(shot)
         parts.append(part); kept.append(L)
     if len(parts) < 4:
         raise RuntimeError("zu wenige gültige Schnitte")
-    parts.append(end)
-    total = sum(kept) + 1.4
-    inputs = []
+    parts.append(end); kept.append(1.4); audio_src.append(end)
+    total = sum(kept)
+    # Bild: concat-Filter nur für Video
+    vin = []
     for p in parts:
-        inputs += ["-i", str(p)]
+        vin += ["-i", str(p)]
     k = len(parts)
-    fc = "".join(f"[{i}:v][{i}:a]" for i in range(k)) + f"concat=n={k}:v=1:a=1[v][g0]"
+    video = work / "video.mp4"
+    run(["ffmpeg", "-hide_banner", "-loglevel", "error", "-y", *vin, "-filter_complex",
+         "".join(f"[{i}:v]" for i in range(k)) + f"concat=n={k}:v=1:a=0[v]", "-map", "[v]",
+         "-c:v", "libx264", "-preset", "medium", "-crf", "17", "-pix_fmt", "yuv420p", "-r", str(FPS), str(video)],
+        timeout=900)
+    # Ton: jedes Teil als WAV mit exakter Länge (fehlender Ton = Stille), dann aneinanderhängen
+    wavs = []
+    for i, (p, L) in enumerate(zip(audio_src, kept)):
+        wav = work / f"a{i:02d}.wav"
+        r = subprocess.run(["ffmpeg", "-hide_banner", "-loglevel", "error", "-y", "-i", str(p), "-vn",
+                            "-af", f"aresample=48000,apad,atrim=duration={L:.3f}", "-ac", "2", "-ar", "48000",
+                            "-c:a", "pcm_s16le", str(wav)], capture_output=True, text=True, timeout=120)
+        if r.returncode or not wav.exists() or wav.stat().st_size < 1000:
+            run(["ffmpeg", "-hide_banner", "-loglevel", "error", "-y", "-f", "lavfi", "-i",
+                 "anullsrc=r=48000:cl=stereo", "-t", f"{L:.3f}", "-c:a", "pcm_s16le", str(wav)])
+        wavs.append(wav)
+    (work / "a.txt").write_text("".join(f"file '{w.resolve()}'\n" for w in wavs))
+    game = work / "game.wav"
+    run(["ffmpeg", "-hide_banner", "-loglevel", "error", "-y", "-f", "concat", "-safe", "0", "-i",
+         str(work / "a.txt"), "-c", "copy", str(game)])
+    inputs = ["-i", str(video), "-i", str(game)]
     if music:
         inputs += ["-i", str(music)]
-        fc += (f";[{k}:a]atrim=0:{total:.2f},afade=t=out:st={total - 1.2:.2f}:d=1.2[m];"
-               "[g0]volume=0.25[g];[m][g]amix=inputs=2:duration=first:normalize=0[a]")
+        fc = (f"[2:a]atrim=0:{total:.2f},afade=t=out:st={total - 1.2:.2f}:d=1.2[m];"
+              "[1:a]volume=0.25[g];[m][g]amix=inputs=2:duration=first:normalize=0[a]")
     else:
-        fc += ";[g0]anull[a]"
+        fc = "[1:a]anull[a]"
     run(["ffmpeg", "-hide_banner", "-loglevel", "error", "-y", *inputs, "-filter_complex", fc,
-         "-map", "[v]", "-map", "[a]", "-t", f"{total:.3f}", "-c:v", "libx264", "-preset", "medium", "-crf", "17",
-         "-pix_fmt", "yuv420p", "-r", str(FPS), "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", str(dest)],
-        timeout=900)
+         "-map", "0:v", "-map", "[a]", "-t", f"{total:.3f}", "-c:v", "copy",
+         "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", str(dest)], timeout=300)
 
 
 def find_moments(streamers: list[str], hours: int, want: int) -> list[tuple[dict, int]]:
