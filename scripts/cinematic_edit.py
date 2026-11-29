@@ -110,7 +110,7 @@ def render_shot(src: Path, start: float, dur: float, i: int, dest: Path) -> None
           "vignette=PI/4.2,noise=alls=7:allf=t,"
           f"fade=t=in:st=0:d=0.10:color=white,"
           f"boxblur=18:1:enable='gt(t,{max(0.0, dur - 0.12):.3f})',"
-          f"fps={FPS},format=yuv420p,setpts=PTS-STARTPTS")
+          f"fps={FPS},setsar=1,format=yuv420p,setpts=PTS-STARTPTS")
     run(["ffmpeg", "-hide_banner", "-loglevel", "error", "-y", "-ss", f"{start:.2f}", "-i", str(src),
          "-t", f"{dur:.3f}", "-vf", vf,
          "-af", f"asetpts=PTS-STARTPTS,afade=t=in:d=0.05,afade=t=out:st={max(0, dur - 0.08):.3f}:d=0.08",
@@ -190,7 +190,7 @@ def end_card(name: str, dest: Path, dur: float = 1.4) -> None:
     png = dest.with_suffix(".png"); img.save(png)
     run(["ffmpeg", "-hide_banner", "-loglevel", "error", "-y", "-loop", "1", "-i", str(png),
          "-f", "lavfi", "-i", "anullsrc=r=48000:cl=stereo", "-t", f"{dur}", "-vf",
-         f"fade=t=in:d=0.25,fps={FPS},format=yuv420p", "-c:v", "libx264", "-preset", "veryfast", "-crf", "14",
+         f"fade=t=in:d=0.25,fps={FPS},setsar=1,format=yuv420p", "-c:v", "libx264", "-preset", "veryfast", "-crf", "14",
          "-c:a", "aac", "-b:a", "160k", "-shortest", str(dest)])
 
 
@@ -206,8 +206,8 @@ def assemble(shots: list[Path], lens: list[float], texts: dict, end: Path, music
         try:
             run(["ffmpeg", "-hide_banner", "-loglevel", "error", "-y", "-i", str(shot), "-loop", "1", "-i", str(png),
                  "-filter_complex",
-                 f"[0:v]setpts=PTS-STARTPTS,fps={FPS},scale={W}:{H},tpad=stop_mode=clone:stop_duration=1[b];"
-                 f"[b][1:v]overlay=0:0:format=auto,trim=duration={L:.3f},setpts=PTS-STARTPTS,format=yuv420p[v]",
+                 f"[0:v]setpts=PTS-STARTPTS,fps={FPS},scale={W}:{H},setsar=1,tpad=stop_mode=clone:stop_duration=1[b];"
+                 f"[b][1:v]overlay=0:0:format=auto,trim=duration={L:.3f},setpts=PTS-STARTPTS,setsar=1,format=yuv420p[v]",
                  "-map", "[v]", "-an", "-t", f"{L:.3f}", "-c:v", "libx264", "-preset", "veryfast", "-crf", "14",
                  str(part)])
         except RuntimeError as exc:
@@ -225,7 +225,7 @@ def assemble(shots: list[Path], lens: list[float], texts: dict, end: Path, music
     k = len(parts)
     video = work / "video.mp4"
     run(["ffmpeg", "-hide_banner", "-loglevel", "error", "-y", *vin, "-filter_complex",
-         "".join(f"[{i}:v]" for i in range(k)) + f"concat=n={k}:v=1:a=0[v]", "-map", "[v]",
+         "".join(f"[{i}:v]setsar=1[s{i}];" for i in range(k)) + "".join(f"[s{i}]" for i in range(k)) + f"concat=n={k}:v=1:a=0[v]", "-map", "[v]",
          "-c:v", "libx264", "-preset", "medium", "-crf", "17", "-pix_fmt", "yuv420p", "-r", str(FPS), str(video)],
         timeout=900)
     # Ton: jedes Teil als WAV mit exakter Länge (fehlender Ton = Stille), dann aneinanderhängen
