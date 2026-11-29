@@ -3,8 +3,11 @@ name: CLIPFORGE – Cinematic GTA-6-Edit
 on:
   workflow_dispatch:
     inputs:
+      source:
+        description: "clips = meistgesehene GTA-VI-Clips der Woche (Standard); vods = Aufzeichnungen der Streamer unten"
+        default: "clips"
       streamers:
-        description: "Twitch-Logins (kommagetrennt), deren GTA-VI-Aufzeichnungen benutzt werden"
+        description: "Nur bei source=vods: Twitch-Logins"
         default: "kaicenat,xqc,hasanabi,jynxzi,ohnepixel,stableronaldo"
       seconds:
         description: "Länge ohne End-Karte (Sekunden)"
@@ -39,6 +42,7 @@ jobs:
       GH_TOKEN: ${{ github.token }}
       RELEASE_TAG: clips
       STREAMERS: ${{ inputs.streamers }}
+      EDIT_SOURCE: ${{ inputs.source || 'clips' }}
       EDIT_SECONDS: ${{ inputs.seconds }}
       SHOTS: ${{ inputs.shots }}
       END_CARD: ${{ inputs.end_card }}
@@ -55,7 +59,7 @@ jobs:
       - name: Werkzeuge installieren
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
-          python -m pip install --disable-pip-version-check --quiet yt-dlp Pillow
+          python -m pip install --disable-pip-version-check --quiet yt-dlp Pillow "opencv-python-headless<5"
       - name: Edit bauen
         run: python -u scripts/cinematic_edit.py
       - name: Hochladen
