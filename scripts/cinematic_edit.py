@@ -238,9 +238,54 @@ def find_moments(streamers: list[str], hours: int, want: int) -> list[tuple[dict
     return out
 
 
+def shots_from_files(files: list[Path], lens: list[float], work: Path) -> list[Path]:
+    """Eigenes Material (SOURCE): die lautesten, bewegtesten Stellen aller Dateien, in Zeitfolge geschnitten."""
+    cands = []
+    for f in files:
+        for t in loud_windows(f, 2.5, len(lens) * 3):
+            cands.append((f, t))
+    shots = []
+    picked = []
+    for f, t in cands:  # lauteste zuerst prüfen
+        if len(picked) >= len(lens):
+            break
+        ok, why = shot_ok(f, t, 2.0)
+        print(f"SHOT {f.name}+{t:.1f}s: {why}", flush=True)
+        if ok:
+            picked.append((f, t))
+    picked.sort(key=lambda x: (files.index(x[0]), x[1]))  # Reihenfolge wie im Material
+    for i, (f, t) in enumerate(picked):
+        dest = work / f"shot{i:02d}.mp4"
+        render_shot(f, t, lens[i], i, dest)
+        shots.append(dest)
+    return shots
+
+
 def main() -> int:
     import vod_clips
     OUT.mkdir(parents=True, exist_ok=True)
+    if os.getenv("SOURCE"):  # eigenes Material (z. B. eigene GTA-6-Aufnahme am Mac)
+        files = [Path(x.strip()).expanduser() for x in os.environ["SOURCE"].split(",") if x.strip()]
+        files = [f for f in files if f.is_file()]
+        if not files:
+            print("SOURCE: keine Datei gefunden.", flush=True)
+            return 2
+        n = int(os.getenv("SHOTS", "10"))
+        lens = shot_lengths(float(os.getenv("EDIT_SECONDS", "20")), n)
+        work = OUT / "edit_work"; work.mkdir(exist_ok=True)
+        shots = shots_from_files(files, lens, work)
+        if len(shots) < 4:
+            print("Zu wenige gute Stellen im Material – kein Edit.", flush=True)
+            return 2
+        lens = lens[:len(shots)]
+        texts_all = [t.strip().upper() for t in os.getenv("EDIT_TEXTS", "").split("|") if t.strip()] or TEXTS
+        texts = {len(shots) // 3: texts_all[0], (2 * len(shots)) // 3: texts_all[1 % len(texts_all)]}
+        end = work / "end.mp4"; end_card(os.getenv("END_CARD", "VOLTA"), end)
+        music = Path(os.environ["MUSIC_FILE"]).expanduser() if os.getenv("MUSIC_FILE") else None
+        dest = OUT / f"edit_{datetime.now().strftime('%Y%m%d_%H%M%S')}.mp4"
+        assemble(shots, lens, texts, end, music, dest)
+        print("EDIT_OK", dest, flush=True)
+        return 0
     total = float(os.getenv("EDIT_SECONDS", "20"))
     n = int(os.getenv("SHOTS", "10"))
     streamers = [s.strip().lower() for s in os.getenv("STREAMERS", "kaicenat,xqc,hasanabi,jynxzi,ohnepixel").split(",") if s.strip()]
