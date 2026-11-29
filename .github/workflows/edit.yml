@@ -1,0 +1,88 @@
+name: CLIPFORGE – Cinematic GTA-6-Edit
+# Fan-Edit-Stil (schnelle Schnitte, Blitze, Wanted-Sterne, Film-Look) aus GTA-VI-Aufzeichnungen, 9:16, ~20 s
+on:
+  workflow_dispatch:
+    inputs:
+      streamers:
+        description: "Twitch-Logins (kommagetrennt), deren GTA-VI-Aufzeichnungen benutzt werden"
+        default: "kaicenat,xqc,hasanabi,jynxzi,ohnepixel,stableronaldo"
+      seconds:
+        description: "Länge ohne End-Karte (Sekunden)"
+        default: "20"
+      shots:
+        description: "Anzahl Schnitte"
+        default: "10"
+      end_card:
+        description: "Name auf der End-Karte (MADE BY …)"
+        default: "VOLTA"
+      texts:
+        description: "Texte im Edit, mit | getrennt (leer = WANTED, NO WAY OUT …)"
+        default: ""
+      music_url:
+        description: "Optional: direkter Link zu Musik (MP3/M4A) mit Nutzungsrecht; leer = Spielton"
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: clipforge-edit
+  cancel-in-progress: false
+
+jobs:
+  edit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      TWITCH_CLIENT_ID: ${{ secrets.TWITCH_CLIENT_ID }}
+      TWITCH_CLIENT_SECRET: ${{ secrets.TWITCH_CLIENT_SECRET }}
+      GH_TOKEN: ${{ github.token }}
+      RELEASE_TAG: clips
+      STREAMERS: ${{ inputs.streamers }}
+      EDIT_SECONDS: ${{ inputs.seconds }}
+      SHOTS: ${{ inputs.shots }}
+      END_CARD: ${{ inputs.end_card }}
+      EDIT_TEXTS: ${{ inputs.texts }}
+      MUSIC_URL: ${{ inputs.music_url }}
+      HOURS: "168"
+      CLOUDINARY_CLOUD_NAME: ${{ vars.CLOUDINARY_CLOUD_NAME }}
+      CLOUDINARY_UPLOAD_PRESET: ${{ vars.CLOUDINARY_UPLOAD_PRESET }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Werkzeuge installieren
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          python -m pip install --disable-pip-version-check --quiet yt-dlp Pillow
+      - name: Edit bauen
+        run: python -u scripts/cinematic_edit.py
+      - name: Hochladen
+        run: |
+          for f in output/edit_*.mp4; do gh release upload clips "$f" --clobber -R "$GITHUB_REPOSITORY"; echo "Hochgeladen: $(basename "$f")"; done
+      - name: Handy-App aktualisieren
+        env:
+          CLIPFORGE_OUTPUT: output
+        run: |
+          python scripts/update_index.py
+          git config user.name "clipforge-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          cp docs/clips.json "$RUNNER_TEMP/mine.json"
+          for i in 1 2 3 4 5; do
+            git fetch -q origin "${GITHUB_REF_NAME}" && git reset -q --hard "origin/${GITHUB_REF_NAME}"
+            python scripts/update_index.py --merge "$RUNNER_TEMP/mine.json"
+            git add docs/clips.json
+            git diff --cached --quiet && exit 0
+            git commit -q -m "Clip-Übersicht aktualisiert [skip ci]"
+            git push -q origin "HEAD:${GITHUB_REF_NAME}" && exit 0
+            sleep $((i*7))
+          done
+          exit 1
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: clipforge-edit-${{ github.run_id }}
+          path: output/edit_*.mp4
+          if-no-files-found: warn
+          retention-days: 7
