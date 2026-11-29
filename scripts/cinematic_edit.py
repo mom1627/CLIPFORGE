@@ -180,37 +180,41 @@ def end_card(name: str, dest: Path, dur: float = 1.4) -> None:
 
 
 def assemble(shots: list[Path], lens: list[float], texts: dict, end: Path, music: Path | None, dest: Path) -> None:
-    """Schnitte + Overlays + End-Karte zusammenfügen; mit Musik: Spielton leise darunter."""
+    """Overlay (Sterne, Polizeilicht, Text) wird in JEDEN Schnitt einzeln eingebrannt und jeder Schnitt auf
+    genau seine Länge gebracht; danach concat-Filter (neu kodiert). So kann nichts aus dem Takt laufen."""
     work = dest.parent / (dest.stem + "_work"); work.mkdir(exist_ok=True)
-    lst = work / "shots.txt"
-    lst.write_text("".join(f"file '{p.resolve()}'\n" for p in shots + [end]))
-    joined = work / "joined.mp4"
-    run(["ffmpeg", "-hide_banner", "-loglevel", "error", "-y", "-f", "concat", "-safe", "0", "-i", str(lst),
-         "-c", "copy", str(joined)])
-    ov, n = ["ffconcat version 1.0"], len(shots)
-    for i, L in enumerate(lens):
-        p = work / f"ov{i:02d}.png"
-        overlay_png(stars_for(i, n), texts.get(i, ""), i, p)
-        ov += [f"file '{p.name}'", f"duration {L:.3f}"]
-    blank = work / "blank.png"
-    from PIL import Image
-    Image.new("RGBA", (W, H), (0, 0, 0, 0)).save(blank)
-    ov += [f"file '{blank.name}'", "duration 2", f"file '{blank.name}'"]
-    (work / "ov.txt").write_text("\n".join(ov) + "\n")
+    n, parts = len(shots), []
+    for i, (shot, L) in enumerate(zip(shots, lens)):
+        png = work / f"ov{i:02d}.png"
+        overlay_png(stars_for(i, n), texts.get(i, ""), i, png)
+        part = work / f"part{i:02d}.mp4"
+        run(["ffmpeg", "-hide_banner", "-loglevel", "error", "-y", "-i", str(shot), "-loop", "1", "-i", str(png),
+             "-f", "lavfi", "-i", "anullsrc=r=48000:cl=stereo",
+             "-filter_complex",
+             f"[0:v]setpts=PTS-STARTPTS,fps={FPS},scale={W}:{H},tpad=stop_mode=clone:stop_duration=1[b];"
+             f"[b][1:v]overlay=0:0:format=auto,trim=duration={L:.3f},setpts=PTS-STARTPTS,format=yuv420p[v];"
+             f"[0:a]asetpts=PTS-STARTPTS,aresample=48000[a0];[a0][2:a]concat=n=2:v=0:a=1,"
+             f"atrim=duration={L:.3f},asetpts=PTS-STARTPTS[a]",
+             "-map", "[v]", "-map", "[a]", "-t", f"{L:.3f}", "-c:v", "libx264", "-preset", "veryfast", "-crf", "14",
+             "-c:a", "aac", "-ar", "48000", "-ac", "2", "-b:a", "160k", str(part)])
+        parts.append(part)
+    parts.append(end)
     total = sum(lens) + 1.4
-    inputs = ["-i", str(joined), "-f", "concat", "-safe", "0", "-i", str(work / "ov.txt")]
-    # Zeitstempel neu zählen (Twitch-Clips haben verschobene Startzeiten) -> Overlays bleiben im Takt
-    fc = f"[0:v]setpts=N/{FPS}/TB[b];[b][1:v]overlay=0:0:eof_action=repeat:format=auto,format=yuv420p[v]"
+    inputs = []
+    for p in parts:
+        inputs += ["-i", str(p)]
+    k = len(parts)
+    fc = "".join(f"[{i}:v][{i}:a]" for i in range(k)) + f"concat=n={k}:v=1:a=1[v][g0]"
     if music:
         inputs += ["-i", str(music)]
-        fc += (f";[2:a]atrim=0:{total:.2f},afade=t=out:st={total - 1.2:.2f}:d=1.2,volume=1.0[m];"
-               "[0:a]volume=0.25[g];[m][g]amix=inputs=2:duration=first:normalize=0[a]")
-        amap = "[a]"
+        fc += (f";[{k}:a]atrim=0:{total:.2f},afade=t=out:st={total - 1.2:.2f}:d=1.2[m];"
+               "[g0]volume=0.25[g];[m][g]amix=inputs=2:duration=first:normalize=0[a]")
     else:
-        amap = "0:a"
+        fc += ";[g0]anull[a]"
     run(["ffmpeg", "-hide_banner", "-loglevel", "error", "-y", *inputs, "-filter_complex", fc,
-         "-map", "[v]", "-map", amap, "-t", f"{total:.3f}", "-c:v", "libx264", "-preset", "medium", "-crf", "17",
-         "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", str(dest)], timeout=900)
+         "-map", "[v]", "-map", "[a]", "-t", f"{total:.3f}", "-c:v", "libx264", "-preset", "medium", "-crf", "17",
+         "-pix_fmt", "yuv420p", "-r", str(FPS), "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", str(dest)],
+        timeout=900)
 
 
 def find_moments(streamers: list[str], hours: int, want: int) -> list[tuple[dict, int]]:
