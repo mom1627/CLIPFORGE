@@ -97,7 +97,7 @@ if __name__ == "__main__":
 class LiveChoiceTest(unittest.TestCase):
     def test_campaign_auto(self):
         self.assertEqual(monitor.campaign_for("lacy", "Grand Theft Auto VI", "auto"), "lacy")
-        self.assertEqual(monitor.campaign_for("xqc", "Grand Theft Auto VI", "auto"), "clipup")
+        self.assertEqual(monitor.campaign_for("xqc", "Grand Theft Auto VI", "auto"), "")  # ClipUp beendet
         self.assertEqual(monitor.campaign_for("xqc", "Just Chatting", "auto"), "")
         self.assertEqual(monitor.campaign_for("xqc", "Just Chatting", "clipup"), "clipup")
 

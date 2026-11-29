@@ -52,7 +52,7 @@ Beispiel: `campaign=clipup, max_clips=8, hours=120, title_filter=""`.
 
 ## 5. Kampagnen (config/campaigns/*.json) – Regeln
 
-**clipup** – ClipUp GTA VI, $0.30/1000 Views (nur US/UK/CA/AU; IG 30 %), ab 3.000 Views/Clip, max $150/Clip.
+**clipup** – **BEENDET am 29.11.2026** (`active: false`, kein Logo mehr, Monitor nimmt GTA-Streamer ohne Kampagne). War: ClipUp GTA VI, $0.30/1000 Views (nur US/UK/CA/AU; IG 30 %), ab 3.000 Views/Clip, max $150/Clip.
 Offizielles Logo `config/campaign/logo.png` **unten rechts, 50 % Breite, ganzen Clip sichtbar, nie verdeckt/verändert**
 (wie Beispiel im Google-Doc). `#gta6 #Clipup`. Nur GTA-Gameplay von Streamern, **Lacy ausgeschlossen** (eigene Kampagne),
 Webcam Pflicht, Posts 60 Tage online, keine fremden Wasserzeichen. Regeln: Google-Doc in `rules`.

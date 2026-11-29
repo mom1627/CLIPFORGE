@@ -191,8 +191,9 @@ def campaign_for(channel: str, game: str | None, mode: str) -> str:
     ch = channel.lower()
     if ch == "lacy":
         return "lacy"
-    if (game or "").strip().lower() == GTA:
-        return "clipup"
+    import campaign
+    if (game or "").strip().lower() == GTA and campaign.is_active("clipup"):
+        return "clipup"  # nur solange die ClipUp-Kampagne läuft (beendet am 29.11.2026)
     return ""
 
 
@@ -275,7 +276,8 @@ def main() -> int:
     if mode == "auto":
         channels = list(dict.fromkeys(lc.channels() + ["lacy"]))
         try:
-            os.environ["CAMPAIGN"] = "clipup"; channels = list(dict.fromkeys(channels + campaign.channels()))
+            os.environ["CAMPAIGN"] = "clipup"
+            channels = list(dict.fromkeys(channels + [str(c).lower() for c in campaign.raw("clipup").get("channels", [])]))
         finally:
             os.environ["CAMPAIGN"] = "auto"
     else:
