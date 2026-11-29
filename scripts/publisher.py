@@ -131,10 +131,17 @@ def build_caption(channel: str, hook: str = "", tags: str | None = None) -> str:
         keep = words[:MAX_TAGS - 1] + ([chan_tag] if chan_tag and chan_tag not in words[:MAX_TAGS - 1] else [words[MAX_TAGS - 1]])
         tags = " ".join(keep)
     head = (hook or f"{name} can't believe this 😭").strip()
+    try:
+        import campaign as _c
+        tag = _c.tag_line()
+    except ImportError:
+        tag = ""
     if channel and name.lower() not in head.lower():
         head = f"{head} – {name}"  # Name für Suche und Kampagnen-Regeln (z. B. Lacy)
     import zlib
     cta = CTA[zlib.crc32(head.encode()) % len(CTA)]
+    if tag and tag.lower() not in head.lower():
+        head = f"{tag} {head}"  # Kampagnen-Regel: Creator-Tag in der ersten Zeile
     return "\n\n".join(p for p in (head, cta, tags) if p)[:2200]
 
 
