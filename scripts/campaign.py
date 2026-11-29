@@ -52,6 +52,14 @@ def hashtags() -> str:
     return str(load().get("hashtags", "")).strip()
 
 
+def tag_line(platform: str = "tiktok") -> str:
+    """Pflicht-Tag des Creators in der ERSTEN Zeile der Beschreibung (z. B. Foltyn: TikTok @klfoltyn)."""
+    t = load().get("tag_line") or ""
+    if isinstance(t, dict):
+        t = t.get(platform) or t.get("tiktok") or ""
+    return str(t).strip()
+
+
 def game() -> str:
     return str(load().get("game", "")).strip()
 
