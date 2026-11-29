@@ -1,0 +1,271 @@
+#!/usr/bin/env python3
+"""Cinematic GTA-6-Edit (Stil wie Fan-Edits: schnelle Schnitte, Blitz-/Wisch-Übergänge, leichter Zoom und
+Kipp-Winkel, Film-Look, steigende Wanted-Sterne, Polizeilicht-Streifen, GTA-Text, End-Karte).
+
+Material: eigene Auswahl aus öffentlichen Twitch-Aufzeichnungen (GTA-VI-Kapitel, Chat-Spitzen), nur
+Gameplay-Mitte (9:16), kein fremder Edit. Ergebnis: output/edit_<streamer>_<zeit>.mp4 (1080x1920).
+
+Umgebung: STREAMERS, HOURS, EDIT_SECONDS (20), SHOTS (10), END_CARD (VOLTA), EDIT_TEXTS ("A|B"),
+MUSIC_URL (optionale MP3/M4A mit Nutzungsrecht; sonst Spielton), GAME (Grand Theft Auto VI).
+"""
+from __future__ import annotations
+import json, os, re, subprocess, sys
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+
+ROOT = Path(__file__).resolve().parent.parent
+OUT = Path(os.getenv("CLIPFORGE_OUTPUT", "output"))
+W, H, FPS = 1080, 1920, 30
+FONT = ROOT / "config/fonts/Anton-Regular.ttf"
+TEXTS = ["WANTED", "NO WAY OUT", "VICE CITY", "TIME TO RUN", "LEONIDA", "NO MERCY"]
+
+
+def run(args, timeout=600):
+    r = subprocess.run(args, capture_output=True, text=True, timeout=timeout)
+    if r.returncode:
+        raise RuntimeError(" ".join(map(str, args[:3])) + ": " + r.stderr[-400:])
+    return r
+
+
+def shot_lengths(total: float, n: int) -> list[float]:
+    """Rhythmus wie im Beispiel: kurz-kurz-lang, zusammen genau 'total' Sekunden (auf Frames gerundet)."""
+    pattern = [1.0, 1.5, 2.5]
+    raw = [pattern[i % 3] for i in range(n)]
+    k = total / sum(raw)
+    out = [round(x * k * FPS) / FPS for x in raw]
+    out[-1] = round((total - sum(out[:-1])) * FPS) / FPS
+    return out
+
+
+def stars_for(i: int, n: int) -> int:
+    """Wanted-Level steigt über den Edit von 1 auf 5 Sterne."""
+    return min(5, 1 + (i * 5) // max(1, n))
+
+
+def loudest_window(path: Path, length: float) -> float:
+    """Start der lautesten Stelle (Explosion, Schüsse, Schreie) – Action statt Ruhe."""
+    r = subprocess.run(["ffmpeg", "-hide_banner", "-nostats", "-i", str(path), "-af",
+                        "aresample=8000,asetnsamples=800,astats=metadata=1:reset=1,"
+                        "ametadata=print:key=lavfi.astats.Overall.RMS_level", "-f", "null", "-"],
+                       capture_output=True, text=True, timeout=180)
+    times = [float(x) for x in re.findall(r"pts_time:([\d.]+)", r.stderr)]
+    levels = [float(x) if x not in ("-inf", "inf") else -120.0
+              for x in re.findall(r"RMS_level=(-?inf|-?[\d.]+)", r.stderr)]
+    vals = list(zip(times, levels))
+    if len(vals) < 3:
+        return 0.0
+    step = vals[1][0] - vals[0][0] or 0.1
+    win = max(1, int(length / step))
+    best, at = -1e9, 0.0
+    for i in range(0, max(1, len(vals) - win)):
+        m = sum(v for _, v in vals[i:i + win]) / win
+        if m > best:
+            best, at = m, vals[i][0]
+    return at
+
+
+def render_shot(src: Path, start: float, dur: float, i: int, dest: Path) -> None:
+    """Ein Schnitt: 9:16-Mitte, langsamer Zoom, leicht gekippt, Film-Look, Blitz rein, Wisch-Unschärfe raus."""
+    tilt = 0.022 if i % 2 else -0.022
+    vf = (f"scale=-2:{int(H * 1.12)}:flags=lanczos,"
+          f"crop={int(W * 1.12)}:{int(H * 1.12)},"
+          f"rotate={tilt}:fillcolor=black,"
+          f"scale=w='{W}*(1.04+0.06*t/{dur:.3f})':h=-2:eval=frame:flags=bicubic,crop={W}:{H},"
+          "eq=contrast=1.18:brightness=-0.04:saturation=1.12,"
+          "colorbalance=rs=0.05:gs=0.0:bs=-0.05:rh=0.06:bh=-0.04:rm=0.02:bm=0.03,"
+          "vignette=PI/4.2,noise=alls=7:allf=t,"
+          f"fade=t=in:st=0:d=0.10:color=white,"
+          f"boxblur=18:1:enable='gt(t,{max(0.0, dur - 0.12):.3f})',"
+          f"fps={FPS},format=yuv420p")
+    run(["ffmpeg", "-hide_banner", "-loglevel", "error", "-y", "-ss", f"{start:.2f}", "-i", str(src),
+         "-t", f"{dur:.3f}", "-vf", vf, "-af", f"afade=t=in:d=0.05,afade=t=out:st={max(0, dur - 0.08):.3f}:d=0.08",
+         "-c:v", "libx264", "-preset", "veryfast", "-crf", "14", "-c:a", "aac", "-ar", "48000", "-ac", "2",
+         "-b:a", "160k", str(dest)])
+
+
+def _font(size: int):
+    from PIL import ImageFont
+    try:
+        return ImageFont.truetype(str(FONT), size)
+    except OSError:
+        return ImageFont.load_default()
+
+
+def _star(d, cx: float, cy: float, r: float, fill):
+    import math
+    pts = []
+    for k in range(10):
+        ang = -math.pi / 2 + k * math.pi / 5
+        rr = r if k % 2 == 0 else r * 0.45
+        pts.append((cx + rr * math.cos(ang), cy + rr * math.sin(ang)))
+    d.polygon(pts, fill=fill, outline=(0, 0, 0, 255))
+
+
+def overlay_png(stars: int, text: str, police: int, path: Path) -> None:
+    """Transparentes Overlay: Polizeilicht-Streifen oben, Wanted-Sterne rechts oben, optional GTA-Text."""
+    from PIL import Image, ImageDraw, ImageFilter
+    img = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    band = Image.new("RGBA", (W, 220), (0, 0, 0, 0))
+    bd = ImageDraw.Draw(band)
+    left, right = ((200, 20, 30, 150), (20, 60, 220, 150)) if police % 2 else ((20, 60, 220, 150), (200, 20, 30, 150))
+    bd.rectangle([0, 0, W // 2, 70], fill=left)
+    bd.rectangle([W // 2, 0, W, 70], fill=right)
+    band = band.filter(ImageFilter.GaussianBlur(45))
+    img.alpha_composite(band)
+    d = ImageDraw.Draw(img)
+    r = 34
+    for k in range(5):  # immer 5 Plätze, gefüllt = Wanted-Level
+        cx = W - 60 - (4 - k) * (2 * r + 10)
+        _star(d, cx, 120, r, (255, 255, 255, 240) if k < stars else (255, 255, 255, 60))
+    if text:
+        f = _font(150)
+        tw = d.textlength(text, font=f)
+        while tw > W * 0.86 and f.size > 70:
+            f = _font(f.size - 8); tw = d.textlength(text, font=f)
+        x, y = (W - tw) // 2, int(H * 0.40)
+        glow = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        ImageDraw.Draw(glow).text((x, y), text, font=f, fill=(255, 140, 30, 200))
+        img.alpha_composite(glow.filter(ImageFilter.GaussianBlur(18)))
+        d.text((x, y), text, font=f, fill=(255, 255, 255, 255), stroke_width=6, stroke_fill=(0, 0, 0, 255))
+    img.save(path)
+
+
+def end_card(name: str, dest: Path, dur: float = 1.4) -> None:
+    from PIL import Image, ImageDraw
+    img = Image.new("RGB", (W, H), (0, 0, 0))
+    d = ImageDraw.Draw(img)
+    for txt, size, y in (("MADE BY", 70, H * 0.44), (name.upper(), 170, H * 0.48)):
+        f = _font(size)
+        d.text(((W - d.textlength(txt, font=f)) // 2, int(y)), txt, font=f, fill=(255, 255, 255))
+    png = dest.with_suffix(".png"); img.save(png)
+    run(["ffmpeg", "-hide_banner", "-loglevel", "error", "-y", "-loop", "1", "-i", str(png),
+         "-f", "lavfi", "-i", "anullsrc=r=48000:cl=stereo", "-t", f"{dur}", "-vf",
+         f"fade=t=in:d=0.25,fps={FPS},format=yuv420p", "-c:v", "libx264", "-preset", "veryfast", "-crf", "14",
+         "-c:a", "aac", "-b:a", "160k", "-shortest", str(dest)])
+
+
+def assemble(shots: list[Path], lens: list[float], texts: dict, end: Path, music: Path | None, dest: Path) -> None:
+    """Schnitte + Overlays + End-Karte zusammenfügen; mit Musik: Spielton leise darunter."""
+    work = dest.parent / (dest.stem + "_work"); work.mkdir(exist_ok=True)
+    lst = work / "shots.txt"
+    lst.write_text("".join(f"file '{p.resolve()}'\n" for p in shots + [end]))
+    joined = work / "joined.mp4"
+    run(["ffmpeg", "-hide_banner", "-loglevel", "error", "-y", "-f", "concat", "-safe", "0", "-i", str(lst),
+         "-c", "copy", str(joined)])
+    ov, n = ["ffconcat version 1.0"], len(shots)
+    for i, L in enumerate(lens):
+        p = work / f"ov{i:02d}.png"
+        overlay_png(stars_for(i, n), texts.get(i, ""), i, p)
+        ov += [f"file '{p.name}'", f"duration {L:.3f}"]
+    blank = work / "blank.png"
+    from PIL import Image
+    Image.new("RGBA", (W, H), (0, 0, 0, 0)).save(blank)
+    ov += [f"file '{blank.name}'", "duration 2", f"file '{blank.name}'"]
+    (work / "ov.txt").write_text("\n".join(ov) + "\n")
+    total = sum(lens) + 1.4
+    inputs = ["-i", str(joined), "-f", "concat", "-safe", "0", "-i", str(work / "ov.txt")]
+    fc = "[0:v][1:v]overlay=0:0:eof_action=repeat:format=auto,format=yuv420p[v]"
+    if music:
+        inputs += ["-i", str(music)]
+        fc += (f";[2:a]atrim=0:{total:.2f},afade=t=out:st={total - 1.2:.2f}:d=1.2,volume=1.0[m];"
+               "[0:a]volume=0.25[g];[m][g]amix=inputs=2:duration=first:normalize=0[a]")
+        amap = "[a]"
+    else:
+        amap = "0:a"
+    run(["ffmpeg", "-hide_banner", "-loglevel", "error", "-y", *inputs, "-filter_complex", fc,
+         "-map", "[v]", "-map", amap, "-t", f"{total:.3f}", "-c:v", "libx264", "-preset", "medium", "-crf", "17",
+         "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", str(dest)], timeout=900)
+
+
+def find_moments(streamers: list[str], hours: int, want: int) -> list[tuple[dict, int]]:
+    """Chat-Spitzen im GTA-VI-Kapitel der neuesten Aufzeichnungen (rundum verteilt über die Streamer)."""
+    import vod_clips, chat_probe
+    token = vod_clips.helix_token()
+    cutoff = datetime.now(timezone.utc) - timedelta(hours=hours)
+    game = os.getenv("GAME", "Grand Theft Auto VI")
+    per = []
+    for ch in streamers:
+        try:
+            vods = vod_clips.list_recent_vods(ch, token, cutoff, 2, "")
+        except Exception as exc:
+            print("VOD-Liste fehlgeschlagen", ch, exc, flush=True); continue
+        for v in vods:
+            chapters = chat_probe.game_chapters(v["id"], v["duration"])
+            peaks = chat_probe.chat_peaks(v["id"], v["duration"], count=want)
+            ok = [(v, int(o)) for o, _ in peaks if o > 600 and (chat_probe.in_game(chapters, int(o), game) is True
+                  or (not chapters and "gta" in v["title"].lower()))]
+            print(f"{ch} {v['id']}: {len(ok)} GTA-Momente", flush=True)
+            if ok:
+                per.append(ok); break
+    out = []
+    while len(out) < want and any(per):  # abwechselnd je Streamer
+        for lst in per:
+            if lst and len(out) < want:
+                out.append(lst.pop(0))
+    return out
+
+
+def main() -> int:
+    import vod_clips
+    OUT.mkdir(parents=True, exist_ok=True)
+    total = float(os.getenv("EDIT_SECONDS", "20"))
+    n = int(os.getenv("SHOTS", "10"))
+    streamers = [s.strip().lower() for s in os.getenv("STREAMERS", "kaicenat,xqc,hasanabi,jynxzi,ohnepixel").split(",") if s.strip()]
+    moments = find_moments(streamers, int(os.getenv("HOURS", "168")), n + 4)
+    if len(moments) < 4:
+        print("Zu wenige GTA-VI-Momente gefunden – kein Edit.", flush=True)
+        return 2
+    lens = shot_lengths(total, n)
+    work = OUT / "edit_work"; work.mkdir(exist_ok=True)
+    shots, used = [], 0
+    for k, (vod, sec) in enumerate(moments):
+        if len(shots) >= n:
+            break
+        L = lens[len(shots)]
+        try:
+            src = vod_clips.vod_section(vod, max(0, sec - 25), sec + 10, work, f"src{k:02d}", high_quality=True)
+            start = loudest_window(src, L)
+            # zwei Schnitte pro Moment, wenn er lang genug ist (wie im Beispiel: Aktion in zwei Einstellungen)
+            for extra in (0.0, L + 0.6):
+                if len(shots) >= n:
+                    break
+                Lc = lens[len(shots)]
+                dest = work / f"shot{len(shots):02d}.mp4"
+                render_shot(src, start + extra, Lc, len(shots), dest)
+                shots.append(dest)
+            used += 1
+        except Exception as exc:
+            print("Moment übersprungen:", vod["channel"], sec, exc, flush=True)
+    if len(shots) < n:
+        lens = lens[:len(shots)]
+    if len(shots) < 4:
+        print("Zu wenige Schnitte – kein Edit.", flush=True)
+        return 2
+    texts_all = [t.strip().upper() for t in os.getenv("EDIT_TEXTS", "").split("|") if t.strip()] or TEXTS
+    seed = int(datetime.now().strftime("%j"))
+    texts = {len(shots) // 3: texts_all[seed % len(texts_all)], (2 * len(shots)) // 3: texts_all[(seed + 1) % len(texts_all)]}
+    end = work / "end.mp4"; end_card(os.getenv("END_CARD", "VOLTA"), end)
+    music = None
+    if os.getenv("MUSIC_URL"):
+        music = work / "music.audio"
+        run(["curl", "-sfL", "--max-time", "120", "-o", str(music), os.environ["MUSIC_URL"]])
+    main_ch = moments[0][0]["channel"]
+    dest = OUT / f"edit_{main_ch}_{datetime.now(timezone.utc).strftime('%Y%m%d_%H%M%S')}.mp4"
+    assemble(shots, lens, texts, end, music, dest)
+    info = json.loads(run(["ffprobe", "-v", "error", "-show_entries", "format=duration:stream=codec_type,width,height",
+                           "-of", "json", str(dest)]).stdout)
+    v = next(x for x in info["streams"] if x["codec_type"] == "video")
+    if (v["width"], v["height"]) != (W, H) or abs(float(info["format"]["duration"]) - (sum(lens) + 1.4)) > 0.2:
+        raise RuntimeError("Edit-Prüfung fehlgeschlagen: " + json.dumps(info))
+    print("EDIT_OK", dest.name, json.dumps(info), flush=True)
+    rep = {"clips": [{"file": dest.name, "streamer": main_ch, "score": 10, "quality": 10, "campaign": "",
+                      "hook": "GTA 6 edit", "kind": "edit",
+                      "vod_link": ", ".join(sorted({m[0]["url"] for m in moments[:used]}))}]}
+    (OUT / "vod_report.json").write_text(json.dumps(rep, ensure_ascii=False, indent=2))
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
