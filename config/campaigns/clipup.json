@@ -1,5 +1,5 @@
 {
-  "active": true,
+  "active": false,
   "name": "ClipUp GTA VI Logo-Kampagne (Content Rewards, $0.30/1000 Tier-1-Views)",
   "rules": "https://docs.google.com/document/d/1GeUEJhQ8HRnExpB7hiz527q5b_1qkZKVN39dUfnAtGw",
   "logo": "config/campaign/logo.png",
@@ -29,5 +29,6 @@
   "exclude": [
     "lacy"
   ],
-  "need_facecam": true
+  "need_facecam": true,
+  "ended": "2026-11-29"
 }

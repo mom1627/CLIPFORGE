@@ -64,6 +64,8 @@ def fix_captions(index: dict) -> None:
     try:
         for c in index.values():
             camp = c.get("campaign") or ("lacy" if c.get("streamer") == "lacy" else "")
+            if camp and not campaign.is_active(camp):  # beendete Kampagne (z. B. ClipUp): keine Pflicht-Tags mehr
+                camp = ""
             c["campaign"] = camp
             os.environ["CAMPAIGN"] = camp
             head = (c.get("caption") or "").split("\n\n")[0]

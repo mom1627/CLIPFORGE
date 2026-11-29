@@ -25,6 +25,18 @@ def load() -> dict:
     return data if data.get("active") else {}
 
 
+def raw(name: str) -> dict:
+    """Kampagnen-Datei unabhängig von 'active' (z. B. Streamer-Liste einer beendeten Kampagne)."""
+    try:
+        return json.loads((ROOT / "config/campaigns" / f"{name}.json").read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return {}
+
+
+def is_active(name: str) -> bool:
+    return bool(name) and bool(raw(name).get("active"))
+
+
 def logo_path() -> Path | None:
     c = load()
     if not c.get("logo"):
