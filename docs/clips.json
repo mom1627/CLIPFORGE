@@ -1,7 +1,22 @@
 {
- "updated": "2026-11-29T00:49:07+00:00",
+ "updated": "2026-11-29T01:16:48+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "GTA 6 edit",
+   "quality": 10,
+   "file": "edit_hasanabi_20261129_011550.mp4",
+   "streamer": "hasanabi",
+   "score": 10.0,
+   "caption": "GTA 6 edit – Hasan\n\nWould you have done the same? 👇\n\n#gta6 #gtavi #viral #hasanabi",
+   "source": "https://www.twitch.tv/videos/2942448177, https://www.twitch.tv/videos/2942559633, https://www.twitch.tv/videos/2943252066",
+   "added": "2026-11-29T01:16:39Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/edit_hasanabi_20261129_011550.mp4",
+   "bytes": 49518239,
+   "asset_updated": "2026-11-29T01:16:41Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1795915006/q1ppbbfwxcemhnnowq3l.mp4",
+   "campaign": ""
+  },
   {
    "hook": "Hasan was NOT ready",
    "quality": 3.89,
