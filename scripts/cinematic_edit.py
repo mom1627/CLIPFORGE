@@ -109,9 +109,11 @@ def render_shot(src: Path, start: float, dur: float, i: int, dest: Path) -> None
           "vignette=PI/4.2,noise=alls=7:allf=t,"
           f"fade=t=in:st=0:d=0.10:color=white,"
           f"boxblur=18:1:enable='gt(t,{max(0.0, dur - 0.12):.3f})',"
-          f"fps={FPS},format=yuv420p")
+          f"fps={FPS},format=yuv420p,setpts=PTS-STARTPTS")
     run(["ffmpeg", "-hide_banner", "-loglevel", "error", "-y", "-ss", f"{start:.2f}", "-i", str(src),
-         "-t", f"{dur:.3f}", "-vf", vf, "-af", f"afade=t=in:d=0.05,afade=t=out:st={max(0, dur - 0.08):.3f}:d=0.08",
+         "-t", f"{dur:.3f}", "-vf", vf,
+         "-af", f"asetpts=PTS-STARTPTS,afade=t=in:d=0.05,afade=t=out:st={max(0, dur - 0.08):.3f}:d=0.08",
+         "-avoid_negative_ts", "make_zero",
          "-c:v", "libx264", "-preset", "veryfast", "-crf", "14", "-c:a", "aac", "-ar", "48000", "-ac", "2",
          "-b:a", "160k", str(dest)])
 
@@ -197,7 +199,8 @@ def assemble(shots: list[Path], lens: list[float], texts: dict, end: Path, music
     (work / "ov.txt").write_text("\n".join(ov) + "\n")
     total = sum(lens) + 1.4
     inputs = ["-i", str(joined), "-f", "concat", "-safe", "0", "-i", str(work / "ov.txt")]
-    fc = "[0:v][1:v]overlay=0:0:eof_action=repeat:format=auto,format=yuv420p[v]"
+    # Zeitstempel neu zählen (Twitch-Clips haben verschobene Startzeiten) -> Overlays bleiben im Takt
+    fc = f"[0:v]setpts=N/{FPS}/TB[b];[b][1:v]overlay=0:0:eof_action=repeat:format=auto,format=yuv420p[v]"
     if music:
         inputs += ["-i", str(music)]
         fc += (f";[2:a]atrim=0:{total:.2f},afade=t=out:st={total - 1.2:.2f}:d=1.2,volume=1.0[m];"
@@ -255,6 +258,15 @@ def top_clips(days: int, want: int) -> list[dict]:
     return rows[:want]
 
 
+def shot_safe(mp4: Path) -> tuple[bool, str]:
+    """Nacktheits-Filter (NudeNet, wie bei allen Clips); ohne NudeNet nicht prüfbar -> unsicher."""
+    try:
+        import safety
+        return safety.check(mp4)
+    except Exception as exc:
+        return False, f"nicht prüfbar ({str(exc)[:60]})"
+
+
 def webcam_in_frame(src: Path) -> bool:
     """Liegt eine Streamer-Webcam in der 9:16-Bildmitte (x 0,36..0,64)? Dann taugt der Clip nicht."""
     try:
@@ -290,6 +302,10 @@ def shots_from_clips(lens: list[float], work: Path) -> tuple[list[Path], list[st
             if ok:
                 dest = work / f"shot{len(shots):02d}.mp4"
                 render_shot(dest_src, t, L, len(shots), dest)
+                safe, why_s = shot_safe(dest)
+                if not safe:
+                    print(f"SHOT {c['broadcaster_name']}: Nacktheits-Filter – {why_s}", flush=True)
+                    dest.unlink(missing_ok=True); continue
                 shots.append(dest); used.append(f"{c['broadcaster_name']}: {c['url']}")
                 break
     return shots, used
