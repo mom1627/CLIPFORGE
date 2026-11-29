@@ -1,7 +1,37 @@
 {
- "updated": "2026-11-29T22:57:00+00:00",
+ "updated": "2026-11-29T23:48:21+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "The way he reacted",
+   "quality": 3.81,
+   "file": "jynxzi_20261127_210450.mp4",
+   "streamer": "jynxzi",
+   "score": 25000.0,
+   "caption": "The way he reacted – Jynxzi\n\nBe honest… 👇\n\n#gta6 #gtavi #viral #jynxzi",
+   "source": "https://www.twitch.tv/videos/2942559633",
+   "added": "2026-11-29T23:47:56Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/jynxzi_20261127_210450.mp4",
+   "bytes": 54132579,
+   "asset_updated": "2026-11-29T23:47:58Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1795996091/uuqmvpen9gvqfc89fv1n.mp4",
+   "campaign": ""
+  },
+  {
+   "hook": "WHAT THE FUCK?",
+   "quality": 5.06,
+   "file": "ohnepixel_20261128_203318.mp4",
+   "streamer": "ohnepixel",
+   "score": 29666.67,
+   "caption": "WHAT THE FUCK? – ohnePixel\n\nFunniest part? 👇\n\n#gta6 #gtavi #viral #ohnepixel",
+   "source": "https://www.twitch.tv/videos/2943252066",
+   "added": "2026-11-29T23:47:51Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/ohnepixel_20261128_203318.mp4",
+   "bytes": 39981369,
+   "asset_updated": "2026-11-29T23:47:53Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1795996099/t7hjie5kuasohqgzblme.mp4",
+   "campaign": ""
+  },
   {
    "hook": "He was NOT ready",
    "quality": 3.17,
@@ -17,18 +47,6 @@
    "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1795985538/rlebob5i2zkv53pmow6w.mp4",
    "campaign": "",
    "source": ""
-  },
-  {
-   "file": "hasanabi_20261128_010833.mp4",
-   "streamer": "hasanabi",
-   "score": 0,
-   "caption": "Hasan can't believe this 😭\n\nWho was right here? 👇\n\n#gta6 #gtavi #viral #hasanabi",
-   "added": "2026-11-29T15:43:35Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/hasanabi_20261128_010833.mp4",
-   "bytes": 39605502,
-   "asset_updated": "2026-11-29T15:43:36Z",
-   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1795983886/m9l1uc6oo5ongp9ugwks.mp4",
-   "campaign": ""
   },
   {
    "hook": "BRO, WE KILLED 750 BAJILLION COPS",
@@ -136,22 +154,6 @@
    "bytes": 38539719,
    "asset_updated": "2026-11-29T01:30:12Z",
    "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1795915866/fygmx35lmvkakwab4d0s.mp4"
-  },
-  {
-   "hook": "Hasan crossed the line",
-   "quality": 6.24,
-   "game": "Grand Theft Auto VI",
-   "file": "clipforge_hasanabi_20261127_230918.mp4",
-   "streamer": "hasanabi",
-   "score": 5.87,
-   "campaign": "",
-   "caption": "Hasan crossed the line\n\nBe honest… 👇\n\n#gta6 #gtavi #viral #hasanabi",
-   "added": "2026-11-27T23:13:27Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_hasanabi_20261127_230918.mp4",
-   "bytes": 54051006,
-   "asset_updated": "2026-11-27T23:13:29Z",
-   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1795833463/qeb9zllmcb5rbuy4nk52.mp4",
-   "source": ""
   }
  ]
 }
