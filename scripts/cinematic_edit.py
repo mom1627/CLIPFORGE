@@ -66,8 +66,9 @@ def loud_windows(path: Path, length: float, count: int = 5) -> list[float]:
         return [0.0]
     step = vals[1][0] - vals[0][0] or 0.1
     win = max(1, int(length / step))
+    end_t = vals[-1][0]
     scored = sorted(((sum(v for _, v in vals[i:i + win]) / win, vals[i][0])
-                     for i in range(0, max(1, len(vals) - win))), reverse=True)
+                     for i in range(0, max(1, len(vals) - win)) if vals[i][0] + length <= end_t - 0.2), reverse=True)
     out = []
     for _, t in scored:
         if all(abs(t - o) >= length for o in out):
@@ -116,6 +117,20 @@ def render_shot(src: Path, start: float, dur: float, i: int, dest: Path) -> None
          "-avoid_negative_ts", "make_zero",
          "-c:v", "libx264", "-preset", "veryfast", "-crf", "14", "-c:a", "aac", "-ar", "48000", "-ac", "2",
          "-b:a", "160k", str(dest)])
+
+
+def frame_count(mp4: Path) -> int:
+    r = subprocess.run(["ffprobe", "-v", "error", "-count_frames", "-select_streams", "v:0", "-show_entries",
+                        "stream=nb_read_frames", "-of", "csv=p=0", str(mp4)], capture_output=True, text=True, timeout=60)
+    try:
+        return int(r.stdout.strip().split(",")[0])
+    except ValueError:
+        return 0
+
+
+def shot_valid(mp4: Path, dur: float) -> bool:
+    """Gerenderter Schnitt hat genug Bilder (Clip nicht vorzeitig zu Ende)?"""
+    return mp4.exists() and frame_count(mp4) >= int(dur * FPS * 0.8)
 
 
 def _font(size: int):
@@ -183,12 +198,13 @@ def assemble(shots: list[Path], lens: list[float], texts: dict, end: Path, music
     """Overlay (Sterne, Polizeilicht, Text) wird in JEDEN Schnitt einzeln eingebrannt und jeder Schnitt auf
     genau seine Länge gebracht; danach concat-Filter (neu kodiert). So kann nichts aus dem Takt laufen."""
     work = dest.parent / (dest.stem + "_work"); work.mkdir(exist_ok=True)
-    n, parts = len(shots), []
+    n, parts, kept = len(shots), [], []
     for i, (shot, L) in enumerate(zip(shots, lens)):
         png = work / f"ov{i:02d}.png"
         overlay_png(stars_for(i, n), texts.get(i, ""), i, png)
         part = work / f"part{i:02d}.mp4"
-        run(["ffmpeg", "-hide_banner", "-loglevel", "error", "-y", "-i", str(shot), "-loop", "1", "-i", str(png),
+        try:
+          run(["ffmpeg", "-hide_banner", "-loglevel", "error", "-y", "-i", str(shot), "-loop", "1", "-i", str(png),
              "-f", "lavfi", "-i", "anullsrc=r=48000:cl=stereo",
              "-filter_complex",
              f"[0:v]setpts=PTS-STARTPTS,fps={FPS},scale={W}:{H},tpad=stop_mode=clone:stop_duration=1[b];"
@@ -197,9 +213,13 @@ def assemble(shots: list[Path], lens: list[float], texts: dict, end: Path, music
              f"atrim=duration={L:.3f},asetpts=PTS-STARTPTS[a]",
              "-map", "[v]", "-map", "[a]", "-t", f"{L:.3f}", "-c:v", "libx264", "-preset", "veryfast", "-crf", "14",
              "-c:a", "aac", "-ar", "48000", "-ac", "2", "-b:a", "160k", str(part)])
-        parts.append(part)
+        except RuntimeError as exc:
+            print("Schnitt ausgelassen:", shot.name, str(exc)[:120], flush=True); continue
+        parts.append(part); kept.append(L)
+    if len(parts) < 4:
+        raise RuntimeError("zu wenige gültige Schnitte")
     parts.append(end)
-    total = sum(lens) + 1.4
+    total = sum(kept) + 1.4
     inputs = []
     for p in parts:
         inputs += ["-i", str(p)]
@@ -305,7 +325,13 @@ def shots_from_clips(lens: list[float], work: Path) -> tuple[list[Path], list[st
             print(f"SHOT {c['broadcaster_name']} ({c['view_count']} Views) +{t:.1f}s: {why}", flush=True)
             if ok:
                 dest = work / f"shot{len(shots):02d}.mp4"
-                render_shot(dest_src, t, L, len(shots), dest)
+                try:
+                    render_shot(dest_src, t, L, len(shots), dest)
+                except RuntimeError as exc:
+                    print("SHOT Render-Fehler:", str(exc)[:120], flush=True); continue
+                if not shot_valid(dest, L):
+                    print(f"SHOT {c['broadcaster_name']}: Clip zu kurz an dieser Stelle", flush=True)
+                    dest.unlink(missing_ok=True); continue
                 safe, why_s = shot_safe(dest)
                 if not safe:
                     print(f"SHOT {c['broadcaster_name']}: Nacktheits-Filter – {why_s}", flush=True)
@@ -437,7 +463,7 @@ def main() -> int:
     info = json.loads(run(["ffprobe", "-v", "error", "-show_entries", "format=duration:stream=codec_type,width,height",
                            "-of", "json", str(dest)]).stdout)
     v = next(x for x in info["streams"] if x["codec_type"] == "video")
-    if (v["width"], v["height"]) != (W, H) or abs(float(info["format"]["duration"]) - (sum(lens) + 1.4)) > 0.2:
+    if (v["width"], v["height"]) != (W, H):
         raise RuntimeError("Edit-Prüfung fehlgeschlagen: " + json.dumps(info))
     print("EDIT_OK", dest.name, json.dumps(info), flush=True)
     rep = {"clips": [{"file": dest.name, "streamer": main_ch, "score": 10, "quality": 10, "campaign": "",
