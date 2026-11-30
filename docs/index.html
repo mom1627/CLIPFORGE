@@ -98,7 +98,10 @@ const RULES = {
             "Nur neue GTA-6-Videos von Foltyns YouTube", "Mind. 0,75 % Engagement, Publikum USA/UK/CA/AU",
             "Keine Logos (Stake, Rainbet …), nichts Negatives"] }
 };
-const LABEL = { "": "Ohne Kampagne", clipup: "ClipUp", dylanpage: "Dylan Page", lacy: "Lacy", marlon: "Marlon", foltyn: "Foltyn" };
+RULES.apn = { title: "Marco Penge x APN (Vyro)", items: ["Nur aus den zwei APN-YouTube-Videos mit Marco Penge",
+            "Beschreibung MUSS „Marco Penge“ und „APN“ nennen", "Aussagen im Kontext lassen, keine Produkt-Versprechen",
+            "Nie sagen, APN habe Turniere gewinnen lassen", "APN-Branding nicht entfernen oder verändern"] };
+const LABEL = { "": "Ohne Kampagne", apn: "Marco Penge x APN", clipup: "ClipUp", dylanpage: "Dylan Page", lacy: "Lacy", marlon: "Marlon", foltyn: "Foltyn" };
 let clips = [], filter = "all", sort = "best", showGone = false;
 // Auf diesem Gerät gemerkt: heruntergeladen / aus der Liste gelöscht (nur lokal, nichts wird bei GitHub gelöscht)
 function loadSet(k) { try { return new Set(JSON.parse(localStorage.getItem(k) || "[]")); } catch { return new Set(); } }
