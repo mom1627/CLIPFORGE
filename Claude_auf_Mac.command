@@ -40,6 +40,11 @@ print("Umleitung entfernt aus ~/.claude/settings.json:", ", ".join(gone) or "-",
 PY
 fi
 
+# 2b) Neuesten CLIPFORGE-Stand holen (Übergabe-Datei, Kampagnen, Skripte) – venv/.env/output bleiben
+if [ -f "$HOME/CLIPFORGE/scripts/mac_helper.py" ]; then
+  /usr/bin/python3 "$HOME/CLIPFORGE/scripts/mac_helper.py" --update | tail -1
+fi
+
 # 3) Claude installieren, falls es fehlt
 if ! command -v claude >/dev/null 2>&1; then
   echo "Claude fehlt – wird installiert …"

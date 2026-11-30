@@ -176,7 +176,14 @@ def main() -> int:
     ap.add_argument("--url", default="https://www.youtube.com/watch?v=MgXKzk8u6ng")
     ap.add_argument("--clips", type=int, default=6)
     ap.add_argument("--check", action="store_true", help="nur prüfen, nichts ändern")
+    ap.add_argument("--update", action="store_true", help="nur neuesten Stand holen (für den Startknopf)")
     a = ap.parse_args()
+    if a.update:
+        try:
+            update_code()
+        except Exception as exc:
+            print("Update übersprungen:", exc)
+        return 0
     try:
         info = check()
         if not a.check:
