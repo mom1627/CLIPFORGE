@@ -116,3 +116,14 @@ class PriorityTest(unittest.TestCase):
         live = {"trymacs": {"viewers": 400, "game": "GTA"}, "xqc": {"viewers": 1000, "game": "GTA"}}
         self.assertEqual(monitor.pick_live(live, ["*"], {}, 0.0, 600), "trymacs")
         os.environ.pop("PRIORITY_CHANNELS")
+
+
+class FreeChannelTest(unittest.TestCase):
+    def test_lacy_any_game(self):
+        live = {"lacy": {"viewers": 10, "game": "Just Chatting"}, "xqc": {"viewers": 900, "game": "Minecraft"}}
+        self.assertEqual(monitor.pick_live(live, ["grand theft auto vi"], {}, 0.0, 600, {"lacy"}), "lacy")
+        self.assertIsNone(monitor.pick_live(live, ["grand theft auto vi"], {}, 0.0, 600, set()))
+
+    def test_free_channels_from_config(self):
+        self.assertIn("lacy", monitor.free_channels(["lacy", "xqc"]))
+        self.assertNotIn("xqc", monitor.free_channels(["lacy", "xqc"]))
