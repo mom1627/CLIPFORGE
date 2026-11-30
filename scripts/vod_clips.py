@@ -483,7 +483,7 @@ def produce(candidate: Candidate, vod: dict, folder: Path, cams: dict) -> dict:
             raise RuntimeError("FFmpeg Untertitel/Hook-Render: " + clean_error(run.stderr))
         verified = verify_mp4(output, width, height)
         import campaign as _cmp
-        if os.getenv("GAMEPLAY_CHECK", "1") == "1":  # immer: Gameplay unten, Streamer oben (sonst falsche Platzierung)
+        if os.getenv("GAMEPLAY_CHECK", "1") == "1" and layout == "split":  # Gameplay unten, Streamer oben (Interviews: entfällt)
             import gameplay_check
             ok, why = gameplay_check.full_check(output)
             print("GAMEPLAY", filename, ok, why, flush=True)
