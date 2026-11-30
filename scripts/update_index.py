@@ -89,6 +89,16 @@ def rank_key(c: dict) -> tuple:
     return (float(c.get("quality") or 0), float(c.get("score") or 0), str(c.get("added", "")))
 
 
+def keep_channels() -> set[str]:
+    """Kanäle aller Kampagnen mit "keep": true (z. B. APN/marcopenge): deren Clips bleiben immer in der App."""
+    out = set()
+    for f in (ROOT / "config/campaigns").glob("*.json"):
+        d = campaign.raw(f.stem)
+        if d.get("keep"):
+            out |= {str(x).lower() for x in d.get("channels") or []}
+    return out
+
+
 def best_only(index: dict, keep: int, hours: float, now: datetime | None = None) -> tuple[dict, list[str]]:
     """Nur die besten 'keep' Clips behalten: aus den letzten 'hours' Stunden die besten; reicht das nicht,
     mit den neuesten auffüllen. Rückgabe: (behaltene Clips, zu löschende Dateinamen)."""
@@ -104,7 +114,8 @@ def best_only(index: dict, keep: int, hours: float, now: datetime | None = None)
             return 10**9
     def protected(c):  # nie automatisch löschen: Edits und Mac-Kampagnen (YouTube, "keep": true)
         camp = str(c.get("campaign") or c.get("streamer") or "")
-        return c.get("kind") == "edit" or str(c.get("file", "")).startswith("edit_") or bool(campaign.raw(camp).get("keep"))
+        return (c.get("kind") == "edit" or str(c.get("file", "")).startswith("edit_") or bool(campaign.raw(camp).get("keep"))
+                or (c.get("streamer") or streamer_of(str(c.get("file", "")))) in keep_channels())
     safe = {k: v for k, v in index.items() if protected(v)}
     index = {k: v for k, v in index.items() if k not in safe}
     if len(index) <= keep:

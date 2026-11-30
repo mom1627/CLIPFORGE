@@ -68,6 +68,17 @@ class BestOnlyTest(unittest.TestCase):
         self.assertEqual(sorted(kept), ["a.mp4", "b.mp4", "c.mp4"])
         self.assertEqual(drop, ["d.mp4"])
 
+    def test_keep_campaign_channel_never_dropped(self):
+        import update_index
+        now = datetime(2026, 11, 26, 12, tzinfo=timezone.utc)
+        iso = (now - timedelta(hours=1)).isoformat()
+        idx = {f"c{i}.mp4": {"file": f"c{i}.mp4", "quality": 5, "added": iso} for i in range(4)}
+        idx["marcopenge_20261008_155650.mp4"] = {"file": "marcopenge_20261008_155650.mp4", "streamer": "marcopenge",
+                                                 "score": 0, "campaign": "", "added": iso}
+        kept, drop = update_index.best_only(idx, 2, 24, now)
+        self.assertIn("marcopenge_20261008_155650.mp4", kept)  # APN-Kanal (keep: true), auch ohne Bericht
+        self.assertNotIn("marcopenge_20261008_155650.mp4", drop)
+
 
 if __name__ == "__main__":
     unittest.main()
