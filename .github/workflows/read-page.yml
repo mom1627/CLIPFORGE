@@ -1,0 +1,32 @@
+name: CLIPFORGE – Seite lesen (Kampagnen-Regeln, YouTube-Infos)
+on:
+  workflow_dispatch:
+    inputs:
+      urls:
+        description: "Links (Leerzeichen/Komma getrennt)"
+        required: true
+permissions:
+  contents: write
+jobs:
+  read:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      URLS: ${{ inputs.urls }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Browser installieren
+        run: |
+          python -m pip install --quiet playwright yt-dlp
+          python -m playwright install --with-deps chromium
+      - name: Seiten lesen
+        run: python -u scripts/read_page.py
+      - name: Screenshots in Release "debug"
+        if: always()
+        run: |
+          gh release view debug >/dev/null 2>&1 || gh release create debug --title debug --notes "Diagnose" --latest=false
+          for f in page_out/*.png; do [ -f "$f" ] && gh release upload debug "$f" --clobber -R "$GITHUB_REPOSITORY" || true; done
