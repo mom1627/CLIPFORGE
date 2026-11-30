@@ -208,6 +208,38 @@ def upload_to_app(files: list[Path]) -> None:
             else "App-Update FEHLER: " + out[-200:])
 
 
+def upload_sources(py: Path, urls: list[str]) -> None:
+    """YouTube-Quellvideos einmal am Mac laden und ins GitHub-Release 'sources' legen (mit .info.json: Titel,
+    Dauer, Meistgesehen-Heatmap). Danach kann der GitHub-Agent jederzeit Clips daraus machen."""
+    gh = which("gh")
+    if not gh or sh([gh, "auth", "status"], 30)[0] != 0:
+        say("Quellen-Upload braucht die GitHub-CLI: brew install gh  und  gh auth login"); return
+    src = TARGET / "sources"; src.mkdir(exist_ok=True)
+    ytdlp = str(py.parent / "yt-dlp")
+    if sh([gh, "release", "view", "sources", "-R", REPO], 30)[0] != 0:
+        sh([gh, "release", "create", "sources", "-R", REPO, "--title", "Quellvideos (vom Mac)",
+            "--notes", "Quellvideos für Kampagnen, die YouTube nutzen (GitHub-Server werden von YouTube blockiert).",
+            "--latest=false"], 60)
+    import json as _j
+    for u in urls:
+        say(f"Lade Quelle: {u}")
+        code, out = sh([ytdlp, "--no-playlist", "-f", "bv*[height<=1080][ext=mp4]+ba[ext=m4a]/b[height<=1080]",
+                        "--merge-output-format", "mp4", "--write-info-json", "-o", str(src / "%(id)s.%(ext)s"), u], 3600)
+        if code:
+            say("Download FEHLER: " + out[-200:]); continue
+        vid = sh([ytdlp, "--no-playlist", "--get-id", u], 120)[1].splitlines()[-1].strip()
+        mp4, info = src / f"{vid}.mp4", src / f"{vid}.info.json"
+        if info.exists():  # nur die nötigen Felder behalten
+            d = _j.loads(info.read_text())
+            keep = {k: d.get(k) for k in ("id", "title", "duration", "heatmap", "channel", "webpage_url", "timestamp")}
+            info.write_text(_j.dumps(keep))
+        for f in (mp4, info):
+            if f.exists():
+                code, out = sh([gh, "release", "upload", "sources", str(f), "--clobber", "-R", REPO], 3600)
+                say(("Hochgeladen: " if code == 0 else "Upload FEHLER: ") + f.name)
+        say(f"Cloud-Quelle: https://github.com/{REPO}/releases/download/sources/{vid}.mp4")
+
+
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--campaign", default="marlon")
@@ -216,6 +248,8 @@ def main() -> int:
     ap.add_argument("--check", action="store_true", help="nur prüfen, nichts ändern")
     ap.add_argument("--update", action="store_true", help="nur neuesten Stand holen (für den Startknopf)")
     ap.add_argument("--no-upload", action="store_true", help="Clips nur lokal behalten (nicht in die App)")
+    ap.add_argument("--upload-source", action="store_true",
+                    help="Quellvideo(s) aus --url (Komma getrennt) für den GitHub-Agenten hochladen")
     ap.add_argument("--only-clips", action="store_true",
                     help="nur Clips machen (für Claude am Mac): kurze Ausgabe, kein Update/keine Installation")
     a = ap.parse_args()
@@ -224,6 +258,10 @@ def main() -> int:
             update_code()
         except Exception as exc:
             print("Update übersprungen:", exc)
+        return 0
+    if a.upload_source:
+        py = TARGET / "venv/bin/python"
+        upload_sources(py, [u.strip() for u in a.url.split(",") if u.strip()])
         return 0
     if a.only_clips:
         py = TARGET / "venv/bin/python"

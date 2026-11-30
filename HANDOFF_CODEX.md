@@ -159,3 +159,7 @@ wird passend zur Kampagne erzeugt (`fix_captions`, Lacy → `#LACY`). Echtes Lö
   https://www.youtube.com/watch?v=e7k-k0-qsHA („MEET MARCO PENGE | The Story Behind One of Golf's Rising Stars“)
 - Am Mac: `python3 scripts/mac_helper.py --only-clips --campaign apn --clips 6 --url "https://www.youtube.com/watch?v=onAoGZr6R4w,https://www.youtube.com/watch?v=e7k-k0-qsHA"`
 - Caption muss Marco Penge + APN nennen (Titel tun das), keine Produkt-Claims, Branding unverändert (layout blur).
+- **Cloud (GitHub-Agent) für YouTube-Kampagnen:** Der Mac lädt die Quellvideos einmal hoch:
+  `python3 scripts/mac_helper.py --upload-source --url "<link1>,<link2>"` → Release `sources` (`<id>.mp4` + `<id>.info.json`
+  mit Heatmap). Kampagnen-Feld `cloud_sources` (Liste der Release-URLs) → `vod_clips` nutzt sie ohne `vod_url`.
+  APN läuft danach alle 3 h in `auto-campaigns.yml` (max. 3 neue Clips, Duplikate werden übersprungen).

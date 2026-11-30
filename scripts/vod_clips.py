@@ -10,6 +10,7 @@ import json
 import math
 import os
 import re
+import shutil
 import statistics
 import subprocess
 import sys
@@ -180,6 +181,22 @@ def vod_section(vod: dict, begin: int, end: int, folder: Path,
                 label: str, high_quality: bool = False) -> Path:
     if begin < 0 or end <= begin:
         raise ValueError("Ungueltiger VOD-Zeitbereich")
+    if vod["url"].split("?")[0].lower().endswith(".mp4"):  # hochgeladene Quelldatei: direkt per ffmpeg ausschneiden
+        dest = folder / (label + ".mp4")
+        cache = Path(tempfile.gettempdir()) / "clipforge_sources" / Path(vod["url"].split("?")[0]).name
+        if not cache.exists() or cache.stat().st_size < 10_000:  # einmal komplett laden, dann lokal schneiden
+            cache.parent.mkdir(parents=True, exist_ok=True)
+            part = cache.with_suffix(".part")
+            with urllib.request.urlopen(vod["url"], timeout=120) as r, open(part, "wb") as f:
+                shutil.copyfileobj(r, f, 1 << 20)
+            part.rename(cache)
+        args = ["ffmpeg", "-hide_banner", "-loglevel", "error", "-y", "-ss", str(begin), "-i", str(cache),
+                "-t", str(end - begin)]
+        args += (["-c:v", "libx264", "-preset", "veryfast", "-crf", "12", "-c:a", "aac", "-b:a", "192k"]
+                 if high_quality else ["-vf", "scale=-2:480", "-c:v", "libx264", "-preset", "ultrafast", "-crf", "30",
+                                       "-c:a", "aac"])
+        cmd(args + [str(dest)], timeout=900)
+        return dest
     fmt = "bv*[height<=1080]+ba/b[height<=1080]/b" if high_quality else "worst[height<=480]/worst"
     prefix = folder / label
     args = ["yt-dlp", "--no-playlist", "--ignore-config", "--no-progress",
@@ -207,8 +224,30 @@ def score_event(db_levels: list[float], end: int, window: int = 8) -> float:
     return round(peak - baseline, 2)
 
 
+def file_vod(url: str, channel: str) -> dict:
+    """Vom Mac hochgeladene Quelldatei (GitHub-Release 'sources'): Metadaten aus <name>.info.json daneben
+    (YouTube-Titel, Dauer, Meistgesehen-Heatmap); Dauer notfalls per ffprobe."""
+    meta = {}
+    try:
+        with urllib.request.urlopen(url[:-4] + ".info.json", timeout=60) as r:
+            meta = json.load(r)
+    except (urllib.error.URLError, ValueError, TimeoutError):
+        pass
+    dur = int(meta.get("duration") or 0)
+    if not dur:
+        out = cmd(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", url], timeout=120).stdout
+        dur = int(float(out.strip() or 0))
+    ts = meta.get("timestamp") or time.time()
+    return {"id": str(meta.get("id") or Path(url).stem), "url": url, "duration": dur,
+            "title": meta.get("title") or Path(url).stem, "channel": channel or "creator",
+            "created_at": datetime.fromtimestamp(ts, timezone.utc).isoformat(),
+            "heatmap": meta.get("heatmap") or [], "source_page": meta.get("webpage_url") or ""}
+
+
 def url_vod(url: str, channel: str) -> dict:
     """Beliebige VOD-URL (z. B. YouTube-Livestream-Aufzeichnung) per yt-dlp-Metadaten."""
+    if url.split("?")[0].lower().endswith(".mp4"):
+        return file_vod(url, channel)
     info = json.loads(cmd(["yt-dlp", "--no-playlist", "--ignore-config", "--no-warnings",
                            "--skip-download", "-J", url], timeout=180).stdout)
     if info.get("is_live"):
@@ -631,6 +670,9 @@ def main() -> int:
         report["channels"] = channels
         vods = []
         vod_urls = [u.strip() for u in os.getenv("VOD_URL", "").split(",") if u.strip()]
+        if not vod_urls:  # Kampagne mit vom Mac hochgeladenen Quelldateien (YouTube blockt GitHub-Server)
+            import campaign as _cs
+            vod_urls = [str(u) for u in _cs.load().get("cloud_sources", [])]
         for u in vod_urls:  # direkte Links (YouTube usw.), Creator = erster freigegebener Kanal
             vods.append(url_vod(u, channels[0] if channels else ""))
         token = helix_token() if not vod_urls else ""
