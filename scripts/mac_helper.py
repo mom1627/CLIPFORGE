@@ -154,14 +154,20 @@ def make_clips(py: Path, campaign: str, url: str, count: int) -> None:
                PATH=os.pathsep.join([str(py.parent), "/opt/homebrew/bin", "/usr/local/bin", os.environ.get("PATH", "")]))
     out = TARGET / "output"
     before = set(out.glob("*.mp4")) if out.exists() else set()
+    out.mkdir(exist_ok=True)
+    log = out / "lauf.log"  # volle Ausgabe nur in die Datei – sonst läuft Claudes Kontextfenster voll
     proc = subprocess.Popen([str(py), "-u", "scripts/vod_clips.py"], cwd=TARGET, env=env,
                             stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True)
-    keep = ("FFPROBE_OK", "UEBERSPRUNGEN", "REAKTION", "Fehler", "ERROR", "Sign in", "VOD-REPORT", "Traceback")
-    for line in proc.stdout:
-        print(line, end="", flush=True)
-        if any(k in line for k in keep):
-            LINES.append(line.rstrip()[:400])
+    keep = ("FFPROBE_OK", "UEBERSPRUNGEN", "Fehler", "ERROR", "Sign in", "Traceback", "Error")
+    shown = 0
+    with open(log, "w", encoding="utf-8") as lf:
+        for line in proc.stdout:
+            lf.write(line)
+            if any(k in line for k in keep) and shown < 40:  # nur kurze, wichtige Zeilen anzeigen
+                short = line.rstrip()[:220]
+                print(short, flush=True); LINES.append(short); shown += 1
     proc.wait()
+    say(f"Volles Protokoll: {log}")
     new = sorted(set(out.glob("*.mp4")) - before) if out.exists() else []
     say(f"\nFertig (Code {proc.returncode}). Neue Clips: {len(new)}")
     for f in new:
@@ -177,12 +183,21 @@ def main() -> int:
     ap.add_argument("--clips", type=int, default=6)
     ap.add_argument("--check", action="store_true", help="nur prüfen, nichts ändern")
     ap.add_argument("--update", action="store_true", help="nur neuesten Stand holen (für den Startknopf)")
+    ap.add_argument("--only-clips", action="store_true",
+                    help="nur Clips machen (für Claude am Mac): kurze Ausgabe, kein Update/keine Installation")
     a = ap.parse_args()
     if a.update:
         try:
             update_code()
         except Exception as exc:
             print("Update übersprungen:", exc)
+        return 0
+    if a.only_clips:
+        py = TARGET / "venv/bin/python"
+        if not py.exists():
+            print("venv fehlt – erst ohne --only-clips ausführen."); return 1
+        make_clips(py, a.campaign, a.url, a.clips)
+        REPORT.write_text("\n".join(LINES) + "\n", encoding="utf-8")
         return 0
     try:
         info = check()
