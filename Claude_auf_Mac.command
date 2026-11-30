@@ -18,19 +18,23 @@ export PATH="$HOME/.local/bin:/opt/homebrew/bin:/usr/local/bin:$HOME/CLIPFORGE/v
 # 2) Umleitungen/Schlüssel abschalten, die "Connection refused" und "API Usage Billing" verursachen
 #    (nur für diese Sitzung; Claude nutzt dann dein normales Claude-Konto)
 unset ANTHROPIC_BASE_URL ANTHROPIC_API_KEY ANTHROPIC_AUTH_TOKEN HTTPS_PROXY HTTP_PROXY https_proxy http_proxy ALL_PROXY all_proxy
+# Modell-Namen der alten Umleitung (z. B. "auto") gibt es im Abo nicht -> Claude-Standard benutzen
+unset ANTHROPIC_MODEL ANTHROPIC_SMALL_FAST_MODEL ANTHROPIC_DEFAULT_OPUS_MODEL ANTHROPIC_DEFAULT_SONNET_MODEL ANTHROPIC_DEFAULT_HAIKU_MODEL
 SET="$HOME/.claude/settings.json"
-if [ -f "$SET" ] && grep -qiE 'ANTHROPIC_BASE_URL|ANTHROPIC_API_KEY|ANTHROPIC_AUTH_TOKEN|HTTPS?_PROXY|apiKeyHelper' "$SET"; then
+if [ -f "$SET" ] && grep -qiE 'ANTHROPIC_|HTTPS?_PROXY|apiKeyHelper|"model": *"auto"' "$SET"; then
   cp "$SET" "$SET.vor-clipforge-$(date +%Y%m%d%H%M%S)"
   /usr/bin/python3 - "$SET" <<'PY'
 import json, sys
 p = sys.argv[1]
 d = json.load(open(p))
 env = d.get("env") or {}
-gone = [k for k in list(env) if k.upper() in ("ANTHROPIC_BASE_URL", "ANTHROPIC_API_KEY", "ANTHROPIC_AUTH_TOKEN", "HTTPS_PROXY", "HTTP_PROXY")]
+gone = [k for k in list(env) if k.upper().startswith("ANTHROPIC_") or k.upper() in ("HTTPS_PROXY", "HTTP_PROXY")]
 for k in gone:
     env.pop(k)
 if "apiKeyHelper" in d:
     d.pop("apiKeyHelper"); gone.append("apiKeyHelper")
+if str(d.get("model", "")).lower() in ("auto", ""):  # "auto" gibt es nur bei der Umleitung
+    d.pop("model", None); gone.append("model=auto")
 json.dump(d, open(p, "w"), indent=2)
 print("Umleitung entfernt aus ~/.claude/settings.json:", ", ".join(gone) or "-", "(Sicherung daneben gespeichert)")
 PY
