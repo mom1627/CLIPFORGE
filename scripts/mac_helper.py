@@ -208,6 +208,31 @@ def upload_to_app(files: list[Path]) -> None:
             else "App-Update FEHLER: " + out[-200:])
 
 
+def campaign_sources() -> list[str]:
+    """Alle YouTube-Quellvideos aktiver Kampagnen, die in der Cloud noch fehlen (Feld youtube_sources)."""
+    import json as _j, re as _re, urllib.request as _u
+    out = []
+    for p in sorted((TARGET / "config/campaigns").glob("*.json")):
+        try:
+            d = _j.loads(p.read_text())
+        except ValueError:
+            continue
+        if not d.get("active"):
+            continue
+        for u in d.get("youtube_sources", []):
+            m = _re.search(r"(?:v=|youtu\.be/|shorts/)([\w-]{11})", u)
+            if not m:
+                continue
+            try:  # schon in der Cloud? dann überspringen
+                _u.urlopen(_u.Request(f"https://github.com/{REPO}/releases/download/sources/{m.group(1)}.mp4",
+                                      method="HEAD"), timeout=30)
+                say(f"Schon in der Cloud: {p.stem} {m.group(1)}"); continue
+            except Exception:
+                out.append(u)
+    say(f"Fehlende Quellvideos: {len(out)}")
+    return out
+
+
 def upload_sources(py: Path, urls: list[str]) -> None:
     """YouTube-Quellvideos einmal am Mac laden und ins GitHub-Release 'sources' legen (mit .info.json: Titel,
     Dauer, Meistgesehen-Heatmap). Danach kann der GitHub-Agent jederzeit Clips daraus machen."""
@@ -253,6 +278,7 @@ def main() -> int:
     ap.add_argument("--only-clips", action="store_true",
                     help="nur Clips machen (für Claude am Mac): kurze Ausgabe, kein Update/keine Installation")
     a = ap.parse_args()
+    a.url_given = any(x == "--url" or x.startswith("--url=") for x in sys.argv[1:])
     if a.update:
         try:
             update_code()
@@ -261,7 +287,9 @@ def main() -> int:
         return 0
     if a.upload_source:
         py = TARGET / "venv/bin/python"
-        upload_sources(py, [u.strip() for u in a.url.split(",") if u.strip()])
+        urls = [u.strip() for u in a.url.split(",") if u.strip()] if a.url_given else campaign_sources()
+        upload_sources(py, urls)
+        REPORT.write_text("\n".join(LINES) + "\n", encoding="utf-8")
         return 0
     if a.only_clips:
         py = TARGET / "venv/bin/python"

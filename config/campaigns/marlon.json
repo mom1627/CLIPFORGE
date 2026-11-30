@@ -22,5 +22,11 @@
   ],
   "rules": "Reach, $0.75/1K Views (TikTok, IG Reels, YT Shorts), ab 10.000 Views, max $300/Clip. Nur Material aus dem Whop-Originals-x-Marlon-Video (youtube.com/watch?v=MgXKzk8u6ng). Marlon im Fokus, Name in Caption/Overlay, #Marlon, nichts Negatives über Marlon/Whop, kein Hate-Farming, keine Logos, keine KI, keine Bots/Reposts/Collabs, Publikum ≥50 % USA/CA/AU/UK/NZ, englische Captions, Link innerhalb 30 min in Whop Content Rewards einreichen. Gesucht: lustige Momente, starke Zitate, Reaktionen. Regeln: https://reachclipping.com/MarlonWHOP",
   "base_tags": "#whop #entrepreneur #viral",
-  "keep": true
+  "keep": true,
+  "youtube_sources": [
+    "https://www.youtube.com/watch?v=MgXKzk8u6ng"
+  ],
+  "cloud_sources": [
+    "https://github.com/mom1627/CLIPFORGE/releases/download/sources/MgXKzk8u6ng.mp4"
+  ]
 }
