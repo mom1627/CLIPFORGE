@@ -136,13 +136,17 @@ def ensure_env(info: dict) -> Path:
     say("Installiere/aktualisiere Pakete (kann beim ersten Mal ein paar Minuten dauern) …")
     code, out = sh([str(py), "-m", "pip", "install", "-q", "--upgrade", "pip", *PKGS], 3600)
     say("Pakete " + ("ok" if code == 0 else "FEHLER: " + out[-400:]))
+    ytdlp = py.parent / "yt-dlp"
+    say(f"yt-dlp: {'ok ' + sh([str(ytdlp), '--version'], 30)[1] if ytdlp.exists() else 'FEHLT im venv'}")
     return py
 
 
 def make_clips(py: Path, campaign: str, url: str, count: int) -> None:
     say(f"\n== Clips machen: Kampagne {campaign} ==\nVideo: {url}")
     env = dict(os.environ, CAMPAIGN=campaign, CLIPFORGE_LOCAL="1", VOD_URL=url, MAX_CLIPS=str(count),
-               VIDEO_WIDTH="1080", CAPTION_STYLE="glow", PATH="/opt/homebrew/bin:/usr/local/bin:" + os.environ.get("PATH", ""))
+               VIDEO_WIDTH="1080", CAPTION_STYLE="glow",
+               # yt-dlp & Co. liegen im CLIPFORGE-venv -> dieser Ordner muss zuerst im PATH stehen
+               PATH=os.pathsep.join([str(py.parent), "/opt/homebrew/bin", "/usr/local/bin", os.environ.get("PATH", "")]))
     out = TARGET / "output"
     before = set(out.glob("*.mp4")) if out.exists() else set()
     proc = subprocess.Popen([str(py), "-u", "scripts/vod_clips.py"], cwd=TARGET, env=env,
