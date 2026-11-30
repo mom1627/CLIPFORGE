@@ -29,4 +29,4 @@ jobs:
         if: always()
         run: |
           gh release view debug >/dev/null 2>&1 || gh release create debug --title debug --notes "Diagnose" --latest=false
-          for f in page_out/*.png; do [ -f "$f" ] && gh release upload debug "$f" --clobber -R "$GITHUB_REPOSITORY" || true; done
+          for f in page_out/*.png page_out/ref_*; do [ -f "$f" ] && gh release upload debug "$f" --clobber -R "$GITHUB_REPOSITORY" || true; done

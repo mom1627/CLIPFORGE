@@ -54,10 +54,26 @@ def page(url: str, n: int) -> None:
         print(f"=== JSON {u} ===\n{t}", flush=True)
 
 
+MEDIA = (".webp", ".png", ".jpg", ".jpeg", ".gif", ".mp4", ".mov", ".webm", ".pdf")
+
+
+def media(url: str, n: int) -> None:
+    """Bild/Video/PDF direkt laden (z. B. Kampagnen-Referenzdateien) -> Release debug."""
+    import urllib.request
+    from urllib.parse import urlparse
+    name = Path(urlparse(url).path).name or f"datei_{n}"
+    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+    data = urllib.request.urlopen(req, timeout=120).read()
+    (OUT / f"ref_{n}_{name}").write_bytes(data)
+    print(f"=== DATEI {n}: {name} ({len(data)} Bytes) ===", flush=True)
+
+
 def main() -> int:
     urls = [u.strip() for u in re.split(r"[\s,]+", os.getenv("URLS", "")) if u.strip()]
     for i, u in enumerate(urls):
         try:
+            if u.lower().split("?")[0].endswith(MEDIA):
+                media(u, i); continue
             if "youtube.com" in u or "youtu.be" in u:
                 youtube(u, i)
             page(u, i)
