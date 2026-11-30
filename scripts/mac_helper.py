@@ -146,7 +146,7 @@ def ensure_env(info: dict) -> Path:
     return py
 
 
-def make_clips(py: Path, campaign: str, url: str, count: int) -> None:
+def make_clips(py: Path, campaign: str, url: str, count: int) -> list:
     say(f"\n== Clips machen: Kampagne {campaign} ==\nVideo: {url}")
     env = dict(os.environ, CAMPAIGN=campaign, CLIPFORGE_LOCAL="1", VOD_URL=url, MAX_CLIPS=str(count),
                VIDEO_WIDTH="1080", CAPTION_STYLE="glow",
@@ -174,6 +174,38 @@ def make_clips(py: Path, campaign: str, url: str, count: int) -> None:
         say(f"  {f}")
     if new:
         sh(["open", str(out)])
+    return new
+
+
+REPO = "mom1627/CLIPFORGE"
+
+
+def upload_to_app(files: list[Path]) -> None:
+    """Fertige Clips ins GitHub-Release 'clips' laden und die Handy-App (ClipForge) aktualisieren.
+    Braucht die GitHub-CLI 'gh' mit einmaliger Anmeldung (gh auth login) – kein Schlüssel im Skript."""
+    if not files:
+        return
+    gh = which("gh")
+    if not gh and which("brew"):
+        say("Installiere GitHub-CLI (gh) …")
+        sh([which("brew"), "install", "gh"], 900)
+        gh = which("gh")
+    if not gh:
+        say("Hochladen übersprungen: GitHub-CLI fehlt (brew install gh).")
+        return
+    if sh([gh, "auth", "status"], 30)[0] != 0:
+        say("Hochladen übersprungen: einmal im Terminal anmelden:  gh auth login   (GitHub.com → HTTPS → Browser)")
+        return
+    ok = []
+    for f in files:
+        code, out = sh([gh, "release", "upload", "clips", str(f), "--clobber", "-R", REPO], 900)
+        say(("Hochgeladen: " if code == 0 else "Upload FEHLER: ") + f.name + ("" if code == 0 else " " + out[-200:]))
+        if code == 0:
+            ok.append(f)
+    if ok:
+        code, out = sh([gh, "workflow", "run", "app-update.yml", "-R", REPO], 60)
+        say("App wird aktualisiert (ca. 3–5 min): https://mom1627.github.io/CLIPFORGE/" if code == 0
+            else "App-Update FEHLER: " + out[-200:])
 
 
 def main() -> int:
@@ -183,6 +215,7 @@ def main() -> int:
     ap.add_argument("--clips", type=int, default=6)
     ap.add_argument("--check", action="store_true", help="nur prüfen, nichts ändern")
     ap.add_argument("--update", action="store_true", help="nur neuesten Stand holen (für den Startknopf)")
+    ap.add_argument("--no-upload", action="store_true", help="Clips nur lokal behalten (nicht in die App)")
     ap.add_argument("--only-clips", action="store_true",
                     help="nur Clips machen (für Claude am Mac): kurze Ausgabe, kein Update/keine Installation")
     a = ap.parse_args()
@@ -196,7 +229,9 @@ def main() -> int:
         py = TARGET / "venv/bin/python"
         if not py.exists():
             print("venv fehlt – erst ohne --only-clips ausführen."); return 1
-        make_clips(py, a.campaign, a.url, a.clips)
+        new = make_clips(py, a.campaign, a.url, a.clips)
+        if not a.no_upload:
+            upload_to_app(new)
         REPORT.write_text("\n".join(LINES) + "\n", encoding="utf-8")
         return 0
     try:
@@ -204,7 +239,9 @@ def main() -> int:
         if not a.check:
             update_code()
             py = ensure_env(info)
-            make_clips(py, a.campaign, a.url, a.clips)
+            new = make_clips(py, a.campaign, a.url, a.clips)
+            if not a.no_upload:
+                upload_to_app(new)
     except SystemExit:
         pass
     except Exception as exc:

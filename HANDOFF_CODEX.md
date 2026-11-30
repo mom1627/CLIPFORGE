@@ -128,6 +128,8 @@ wird passend zur Kampagne erzeugt (`fix_captions`, Lacy → `#LACY`). Echtes Lö
 - **Clips am Mac IMMER so starten** (kurze Ausgabe; der direkte Aufruf von vod_clips.py schreibt Tausende Zeilen und
   füllt das Kontextfenster – „Kontextfenster war voll“):
   `python3 scripts/mac_helper.py --only-clips --campaign marlon --url "https://www.youtube.com/watch?v=MgXKzk8u6ng" --clips 6`
+  Danach lädt der Helfer die Clips ins Release `clips` und startet `app-update.yml` → sie erscheinen in der App
+  (braucht `gh` + einmal `gh auth login` durch den Nutzer; Kampagnen mit `"keep": true` werden nie automatisch gelöscht).
   Volles Protokoll steht in `output/lauf.log` – nur mit `tail -n 40` lesen, nie ganz. Keine großen Dateien komplett lesen.
 - YouTube-Quellen (Marlon, Dylan Page, Foltyn) gehen NUR hier, nicht in der Cloud:
   `CAMPAIGN=<name> CLIPFORGE_LOCAL=1 VOD_URL="<link>" MAX_CLIPS=6 VIDEO_WIDTH=1080 venv/bin/python scripts/vod_clips.py`
