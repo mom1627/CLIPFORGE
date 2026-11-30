@@ -1,6 +1,7 @@
-# CLIPFORGE – Übergabe (Stand 23.11.2026)
+# CLIPFORGE – Übergabe (Stand 30.11.2026)
 
 Lies diese Datei ganz, bevor du etwas änderst. Danach `CLAUDE.md` (Regeln) und `config/campaigns/*.json`.
+**Neue Sitzung? Zuerst Abschnitt 10 (Nutzer, Vorlieben, letzter Stand) lesen.**
 
 ## 1. Ziel
 
@@ -15,7 +16,11 @@ Nutzer spricht Deutsch, will kurze klare Schritte, günstigsten Weg, keine Schl�
 | Teil | Ort | Zweck |
 |---|---|---|
 | Cloud-Clips aus Aufzeichnungen | `.github/workflows/vod-clips.yml` → `scripts/vod_clips.py` | Hauptweg. Nur manuell starten. |
-| Live-Monitor | `.github/workflows/monitor.yml` → `scripts/monitor.py` | alle 6 h automatisch (Repo ist öffentlich); postet nur bei Handstart mit `post=1` bzw. `AUTO_PUBLISH=1` |
+| Live-Monitor **24/7** | `.github/workflows/monitor.yml` → `scripts/monitor.py` | startet sich am Ende selbst neu (Kette, Warteschlange `clipforge-live`, nur nach ≥30 min + grünen Tests); bewertet alle freigegebenen Live-Streamer per Helix (meiste Zuschauer, `PRIORITY_CHANNELS` ohnepixel,trymacs ×3, 40-min-Sitzungen); `CAMPAIGN=auto` (Lacy→lacy, sonst keine); IRL als Vollbild; postet nur mit `AUTO_PUBLISH=1` |
+| Kampagnen-Automatik | `.github/workflows/auto-campaigns.yml` | alle 3 h: vod-clips ohne Kampagne (GTA, 72 h) + lacy |
+| Cinematic-Edit | `.github/workflows/edit.yml` → `scripts/cinematic_edit.py` | Fan-Edit-Stil (Schnitte, Blitze, Wanted-Sterne, Polizeilicht, „MADE BY VOLTA“) aus meistgesehenen GTA-VI-Twitch-Clips der Woche; `SOURCE=` eigene Dateien am Mac |
+| Gesperrte Seiten lesen | `.github/workflows/read-page.yml` → `scripts/read_page.py` | Kampagnen-Seiten (reachclipping.com, Google Docs öffentlich) im Runner-Browser: Text ins Log, Screenshot → Release `debug`. YouTube-Infos nur teilweise (Bot-Check) |
+| Mac-Helfer | `scripts/mac_helper.py`, `Claude_auf_Mac.command` | Bericht, Update nach `~/CLIPFORGE`, Pakete, Clips; Doppelklick-Starter für Claude am Mac (repariert Umleitung/Modell „auto“) |
 | Handy-/Mac-App | `docs/` (GitHub Pages) → https://mom1627.github.io/CLIPFORGE/ | Clips ansehen, herunterladen (1080p), Beschreibung kopieren, „Heruntergeladen“-Markierung, lokal löschen |
 | App-Pflege | `.github/workflows/app-update.yml` → `scripts/update_index.py` | Liste `docs/clips.json`, 540p-Vorschauen (Cloudinary), Clips löschen (`delete_files`, `delete_before`) |
 | Mac-App (lokal) | `app/`, `./start.command` → http://127.0.0.1:8787 | alte lokale Oberfläche; Mac-Kopie ist ZIP ohne git |
@@ -45,7 +50,7 @@ Beispiel: `campaign=clipup, max_clips=8, hours=120, title_filter=""`.
 4. **Webcam**: `config/cams.json` (von Hand: lacy, kaicenat, …) sonst **automatisch** `scripts/facecam.py` (OpenCV-Haar frontal+Profil in voller Auflösung, stabile Position in ≥2 von 8 Bildern). **Ohne Webcam kein Clip** (`REQUIRE_FACECAM=1` in beiden Workflows, `need_facecam` in Kampagnen). NudeNet ist dafür ungeeignet (verkleinert auf 320 px).
 5. Layout (`live_capture.render_vertical`): Facecam max. 2× vergrößert, deblock+hqdn3d+cas, unscharfer Rand; Gameplay 4:5 unten (Kampagne `focus: creator` → Facecam 40 %).
 6. Whisper-Untertitel; Kampagne `require_words` / `reject_words` prüfen (gesprochener Text).
-7. Overlay (`captions.build_overlay_frames`, Pillow): Titel (`pick_hook`: Kampagnen-`title`/`titles` oder Vorlagen mit Anzeigenamen `DISPLAY`), Zitat (`pick_quote`, Schimpfwort-Filter nur mit `clean_quotes`), Logo (`campaign.paste_logo`), Untertitel über dem Logo. **Keine Emojis im Video** (Schrift kann sie nicht), in der Beschreibung schon.
+7. Overlay (`captions.build_overlay_frames`, Pillow). **Standard-Stil `glow`** (Nutzerwunsch): gelbe Comic-Schrift (`config/fonts/LuckiestGuy`) mit schwarzem Rand + rotem Leuchten mittig an der Naht, **keine Kästen**. Hook = stärkster ganzer Satz aus dem Clip (`quote_hook`/`punch`), sonst wechselnde Vorlage ohne Wiederholung (`recent_hooks`); „loses his mind“/„Chat goes crazy“-Wiederholungen hat der Nutzer ausdrücklich bemängelt. Alter Stil `box`: Titel (`pick_hook`: Kampagnen-`title`/`titles` oder Vorlagen mit Anzeigenamen `DISPLAY`), Zitat (`pick_quote`, Schimpfwort-Filter nur mit `clean_quotes`), Logo (`campaign.paste_logo`), Untertitel über dem Logo. **Keine Emojis im Video** (Schrift kann sie nicht), in der Beschreibung schon.
 8. Endkodierung CRF 17 (Zwischenschritt CRF 10), ffprobe-Prüfung 60,0 s / 1800 Frames.
 9. **Gameplay-Prüfung** `scripts/gameplay_check.py` (Bewegung ≥ 6, kein großes Gesicht im Spielbereich), **Nacktheits-Filter** `scripts/safety.py` (NudeNet, an 17 echten Clips eingestellt).
 10. Upload ins Release, `clips.json` ergänzen, App-Liste aktualisieren (Push mit fetch+reset+`--merge`, konfliktfrei).
@@ -70,7 +75,13 @@ Dylan immer im Fokus, keine irreführenden Titel (fester `title`), keine KI-Bild
 **kein Glücksspiel** (`reject_words`), positiv, Webcam Pflicht. Twitch-Login `bendadonnn` **ungeprüft**.
 Risiko: Cannabis-Inhalte verstoßen gegen TikTok/IG-Richtlinien → Nutzer gewarnt (eigenes Konto empfohlen).
 
-Neue Kampagne = neue JSON-Datei; Felder: `channels`, `exclude`, `logo`, `logo_pos`, `logo_width`, `hashtags`, `game`,
+**foltyn** – Foltyn GTA VI ($4.000). Nur NEUE GTA-6-Videos von youtube.com/@FoltynGaming3 (nur Mac). Pflicht-Tag in
+**1. Zeile**: TikTok `@klfoltyn`, IG `@realfoltyn`, YT `@FoltynFamily` (`tag_line`). Kein Logo, nichts Negatives, Flüche-Filter,
+≥0,75 % Engagement, T1-Publikum, keine Sponsor-Logos (Stake/Rainbet/Kalshi) im Clip.
+
+**marlon** – siehe Abschnitt 9 (Whop-Video, nur Mac, `layout: blur`, `base_tags`).
+
+Neue Kampagne = neue JSON-Datei; zusätzlich: `layout` (split/blur/fill), `base_tags` (statt #gta6), `tag_line`, `active`. Felder: `channels`, `exclude`, `logo`, `logo_pos`, `logo_width`, `hashtags`, `game`,
 `language`, `need_facecam`, `focus`, `title`/`titles`, `require_words`, `reject_words`, `clean_quotes`, `rules`.
 
 ## 6. Handy-App (docs/)
@@ -121,3 +132,17 @@ wird passend zur Kampagne erzeugt (`fix_captions`, Lacy → `#LACY`). Echtes Lö
   https://www.youtube.com/watch?v=MgXKzk8u6ng. Marlon im Fokus (jeder Clip muss ihn zeigen), Name im Titel, #Marlon,
   keine Logos, nicht negativ, Englisch, Link ≤30 min nach Posten in Whop Content Rewards. Layout `blur` (Interview).
   Vor dem Melden jeden Clip per Standbild-Leiste prüfen.
+
+## 10. Nutzer, Vorlieben, letzter Stand (für jede neue Sitzung)
+
+- Nutzer: Deutsch, Handy-zuerst, kennt sich mit Terminal/Technik nicht aus → **alles selbst erledigen**, kurze klare
+  Antworten, günstigster Weg. Will **viele neue, lustige/dramatische Clips** mit Reaktionen und Hooks, die Aufmerksamkeit ziehen.
+- Immer: 1080p, genau 60 s, Webcam oben (Gameplay-Kampagnen), keine Logos außer Kampagne verlangt es, vor dem Senden
+  Standbild-Leiste prüfen, schlechte Clips in `docs/hidden.json` (nicht nur löschen, sonst Neuschnitt).
+- TikTok-Auswertung (Metricool, volta_ro, bis 22.11.): ohnePixel/Trymacs am besten (bis 1.439 Views), kurze Beschreibung
+  + Kommentar-Frage + max. 6 Tags; ≥2 h zwischen Posts.
+- Aktive Kampagnen: **lacy**, **marlon**, **foltyn**, dylanpage, bendadonnn. **ClipUp beendet** (kein Logo mehr).
+- Cloud-Sitzung kann den Mac **nicht** per Remote Control nutzen (Ordner „not_available“, Grund unbekannt) → Arbeit,
+  die YouTube braucht, macht die Claude-Sitzung **auf dem Mac** (Abschnitt 9).
+- Offen (30.11.): erste Marlon-Clips am Mac machen und per Standbild prüfen (Marlon im Bild!); Cinematic-Edit: Schärfe-
+  Prüfung und knappe Kleidung aussortieren; Gameplay-Prüfung gegen animierte Lade-/Browser-Bildschirme.
