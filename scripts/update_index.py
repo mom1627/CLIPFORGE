@@ -63,7 +63,9 @@ def fix_captions(index: dict) -> None:
     old = os.environ.get("CAMPAIGN")
     try:
         for c in index.values():
-            camp = c.get("campaign") or ("lacy" if c.get("streamer") == "lacy" else "")
+            st = str(c.get("streamer", ""))
+            # Clip eines Kampagnen-Creators (z. B. marlon_…mp4 vom Mac) gehört zu dessen Kampagne
+            camp = c.get("campaign") or (st if st and campaign.is_active(st) else "")
             if camp and not campaign.is_active(camp):  # beendete Kampagne (z. B. ClipUp): keine Pflicht-Tags mehr
                 camp = ""
             c["campaign"] = camp
@@ -100,11 +102,18 @@ def best_only(index: dict, keep: int, hours: float, now: datetime | None = None)
             return (now - t).total_seconds() / 3600
         except ValueError:
             return 10**9
+    def protected(c):  # nie automatisch löschen: Edits und Mac-Kampagnen (YouTube, "keep": true)
+        camp = str(c.get("campaign") or c.get("streamer") or "")
+        return c.get("kind") == "edit" or str(c.get("file", "")).startswith("edit_") or bool(campaign.raw(camp).get("keep"))
+    safe = {k: v for k, v in index.items() if protected(v)}
+    index = {k: v for k, v in index.items() if k not in safe}
+    if len(index) <= keep:
+        return {**index, **safe}, []
     recent = sorted((c for c in index.values() if age_h(c) <= hours), key=rank_key, reverse=True)
     rest = sorted((c for c in index.values() if age_h(c) > hours), key=lambda c: str(c.get("added", "")), reverse=True)
     kept = (recent + rest)[:keep]
     names = {c["file"] for c in kept}
-    return {k: v for k, v in index.items() if k in names}, [k for k in index if k not in names]
+    return {**{k: v for k, v in index.items() if k in names}, **safe}, [k for k in index if k not in names]
 
 
 def delete_assets(names: list[str]) -> None:
