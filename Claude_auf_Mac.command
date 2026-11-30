@@ -1,16 +1,57 @@
 #!/bin/bash
-# Doppelklick: startet Claude direkt auf diesem Mac im CLIPFORGE-Ordner.
-# Claude kann dann alles hier selbst erledigen (Clips machen, YouTube laden, aktualisieren).
-# Über "remote-control" erscheint die Sitzung auch in der Claude-App auf dem Handy.
+# Doppelklick: startet Claude direkt auf diesem Mac im CLIPFORGE-Ordner und repariert typische Startprobleme selbst.
+RAW="https://raw.githubusercontent.com/mom1627/CLIPFORGE/main/Claude_auf_Mac.command"
+SELF="$HOME/Desktop/Claude auf Mac starten.command"
+
+# 1) Sich selbst aktualisieren (neue Reparaturen kommen so automatisch an)
+if [ -z "$CF_UPDATED" ] && curl -fsSL "$RAW" -o /tmp/cf_starter.command 2>/dev/null; then
+  if ! cmp -s /tmp/cf_starter.command "$0"; then
+    cp /tmp/cf_starter.command "$SELF"; chmod +x "$SELF"
+    cp /tmp/cf_starter.command "$HOME/CLIPFORGE/Claude_auf_Mac.command" 2>/dev/null; chmod +x "$HOME/CLIPFORGE/Claude_auf_Mac.command" 2>/dev/null
+    echo "Startknopf aktualisiert – starte neu …"; CF_UPDATED=1 exec bash "$SELF"
+  fi
+fi
+
 cd "$HOME/CLIPFORGE" || { echo "Ordner ~/CLIPFORGE fehlt – erst clipforge_mac.py ausführen."; read -r; exit 1; }
 export PATH="$HOME/.local/bin:/opt/homebrew/bin:/usr/local/bin:$HOME/CLIPFORGE/venv/bin:$PATH"
+
+# 2) Umleitungen/Schlüssel abschalten, die "Connection refused" und "API Usage Billing" verursachen
+#    (nur für diese Sitzung; Claude nutzt dann dein normales Claude-Konto)
+unset ANTHROPIC_BASE_URL ANTHROPIC_API_KEY ANTHROPIC_AUTH_TOKEN HTTPS_PROXY HTTP_PROXY https_proxy http_proxy ALL_PROXY all_proxy
+SET="$HOME/.claude/settings.json"
+if [ -f "$SET" ] && grep -qiE 'ANTHROPIC_BASE_URL|ANTHROPIC_API_KEY|ANTHROPIC_AUTH_TOKEN|HTTPS?_PROXY|apiKeyHelper' "$SET"; then
+  cp "$SET" "$SET.vor-clipforge-$(date +%Y%m%d%H%M%S)"
+  /usr/bin/python3 - "$SET" <<'PY'
+import json, sys
+p = sys.argv[1]
+d = json.load(open(p))
+env = d.get("env") or {}
+gone = [k for k in list(env) if k.upper() in ("ANTHROPIC_BASE_URL", "ANTHROPIC_API_KEY", "ANTHROPIC_AUTH_TOKEN", "HTTPS_PROXY", "HTTP_PROXY")]
+for k in gone:
+    env.pop(k)
+if "apiKeyHelper" in d:
+    d.pop("apiKeyHelper"); gone.append("apiKeyHelper")
+json.dump(d, open(p, "w"), indent=2)
+print("Umleitung entfernt aus ~/.claude/settings.json:", ", ".join(gone) or "-", "(Sicherung daneben gespeichert)")
+PY
+fi
+
+# 3) Claude installieren, falls es fehlt
 if ! command -v claude >/dev/null 2>&1; then
   echo "Claude fehlt – wird installiert …"
   curl -fsSL https://claude.ai/install.sh | bash
   export PATH="$HOME/.local/bin:$PATH"
 fi
+
+# 4) Verbindung testen
+if curl -s -o /dev/null -m 10 https://api.anthropic.com; then
+  echo "Verbindung zu Claude: ok"
+else
+  echo "Verbindung zu Claude: BLOCKIERT – Firewall/VPN/Little Snitch prüfen oder WLAN wechseln."
+fi
+echo
 echo "Claude startet im Ordner $(pwd)."
-echo "Sobald es läuft, einfach auf Deutsch schreiben, z. B.:  Mach mir Marlon-Clips"
-echo "Zum Steuern vom Handy: im Fenster unten den Link/QR-Code nutzen oder in der Claude-App unter Code nachsehen."
+echo "Falls es nach Anmeldung fragt: /login eingeben und 'Claude-Konto (Abo)' wählen – NICHT API-Schlüssel."
+echo "Dann einfach auf Deutsch schreiben, z. B.:  Mach mir Marlon-Clips"
 echo
 claude remote-control || claude
