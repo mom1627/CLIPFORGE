@@ -107,3 +107,17 @@ wird passend zur Kampagne erzeugt (`fix_captions`, Lacy → `#LACY`). Echtes Lö
 - Nichts als fertig melden ohne echten Lauf + Sichtprüfung.
 - Keine Browser-Automation/inoffiziellen Upload-APIs für TikTok; keine Umgehung von YouTube-Bot-Schutz.
 - Nach größeren Änderungen Stand in XMemo `clipforge_active_task` speichern (siehe CLAUDE.md).
+
+## 9. Am Mac (Claude läuft direkt auf dem Mac, Stand 30.11.2026)
+
+- Ordner: `~/CLIPFORGE` (vom Mac-Helfer `scripts/mac_helper.py` angelegt/aktualisiert; venv in `~/CLIPFORGE/venv`).
+  Der alte Ordner `~/Documents/CLIPFORGE` ist veraltet.
+- Start per Doppelklick: „Claude auf Mac starten.command“ auf dem Schreibtisch.
+- Der Nutzer kennt sich mit Terminal nicht aus: alles selbst ausführen, nur Ergebnis melden.
+- YouTube-Quellen (Marlon, Dylan Page, Foltyn) gehen NUR hier, nicht in der Cloud:
+  `CAMPAIGN=<name> CLIPFORGE_LOCAL=1 VOD_URL="<link>" MAX_CLIPS=6 VIDEO_WIDTH=1080 venv/bin/python scripts/vod_clips.py`
+  (PATH muss `~/CLIPFORGE/venv/bin` enthalten, sonst fehlt yt-dlp). Clips landen in `~/CLIPFORGE/output`.
+- **marlon** – Reach, $0.75/1K, ab 10.000 Views, max $300/Clip. Nur Whop-Originals-Video
+  https://www.youtube.com/watch?v=MgXKzk8u6ng. Marlon im Fokus (jeder Clip muss ihn zeigen), Name im Titel, #Marlon,
+  keine Logos, nicht negativ, Englisch, Link ≤30 min nach Posten in Whop Content Rewards. Layout `blur` (Interview).
+  Vor dem Melden jeden Clip per Standbild-Leiste prüfen.

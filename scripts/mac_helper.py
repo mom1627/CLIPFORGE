@@ -110,9 +110,14 @@ def update_code() -> None:
             dest.parent.mkdir(parents=True, exist_ok=True)
             dest.write_bytes(z.read(name))
             n += 1
-    for f in ("start.command", "setup_mac.sh", "install_mac.command"):
+    for f in ("start.command", "setup_mac.sh", "install_mac.command", "Claude_auf_Mac.command"):
         if (TARGET / f).exists():
             (TARGET / f).chmod(0o755)
+    starter = TARGET / "Claude_auf_Mac.command"
+    if starter.exists():  # Verknüpfung auf den Schreibtisch: Doppelklick startet Claude auf diesem Mac
+        desk = HOME / "Desktop" / "Claude auf Mac starten.command"
+        shutil.copy2(starter, desk); desk.chmod(0o755)
+        say(f"Startknopf auf dem Schreibtisch: {desk}")
     say(f"{n} Dateien nach {TARGET} aktualisiert (venv, .env, output unverändert).")
 
 
