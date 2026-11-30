@@ -204,8 +204,10 @@ def game_ok(game: str | None, allowed: list[str]) -> bool:
     return lc.game_allowed(game, allowed)
 
 
-def still_in_game(channel: str, allowed: list[str]) -> bool:
+def still_in_game(channel: str, allowed: list[str], free: set | None = None) -> bool:
     """Direkt vor dem Schnitt: spielt der Streamer noch das erlaubte Spiel? (Kategorie-Wechsel abfangen)"""
+    if channel in (free or set()):
+        return True
     info = lc.live_streams([channel])
     if info is None:  # API nicht erreichbar: nur ohne festes Spiel weitermachen
         return not os.getenv("STRICT_GAME", "").strip()
@@ -247,13 +249,20 @@ def kick_vod_search(now: float) -> bool:
     return r.returncode == 0
 
 
-def pick_live(live: dict, allowed: list[str], last_seen: dict, now: float, cooldown: float) -> str | None:
+def free_channels(channels: list[str]) -> set:
+    """Creator mit eigener aktiver Kampagne OHNE Spiel-Pflicht (z. B. Lacy-Pool): jedes Spiel/IRL erlaubt."""
+    import campaign
+    return {c for c in channels if campaign.is_active(c) and not campaign.raw(c).get("game")}
+
+
+def pick_live(live: dict, allowed: list[str], last_seen: dict, now: float, cooldown: float,
+              free: set | None = None) -> str | None:
     """Bester Live-Streamer: meiste Zuschauer, passendes Spiel; wer gerade dran war, pausiert 'cooldown'
     Sekunden, damit nacheinander alle Live-Streamer bewertet werden (außer es ist sonst keiner live)."""
     prio = {c.strip().lower() for c in os.getenv("PRIORITY_CHANNELS", "ohnepixel,trymacs").split(",") if c.strip()}
     # Bevorzugte Streamer (laut TikTok-Auswertung die meisten Aufrufe) zählen dreifach
     ok = [(v["viewers"] * (3 if c in prio else 1), c) for c, v in live.items()
-          if game_ok(v.get("game") or None, allowed)]
+          if c in (free or set()) or game_ok(v.get("game") or None, allowed)]
     if not ok:
         return None
     fresh = [x for x in ok if now - last_seen.get(x[1], 0) >= cooldown]
@@ -285,7 +294,8 @@ def main() -> int:
             allowed = [campaign.game().lower()]
         camp = campaign.channels()  # Kampagnen-Creator zuerst (bei Kampagne mit festen Creatorn nur diese)
         channels = [c for c in (camp or lc.channels()) if c not in campaign.excluded()]
-    print("Überwache:", ", ".join(channels), flush=True)
+    free = free_channels(channels)
+    print("Überwache:", ", ".join(channels), "| jedes Spiel:", ", ".join(sorted(free)) or "-", flush=True)
     last_seen: dict = {}
     report = {"started": datetime.now(timezone.utc).isoformat(), "sessions": [], "clips": []}
     clips = 0
@@ -296,7 +306,7 @@ def main() -> int:
         if info is not None:
             print("Live jetzt:", ", ".join(f"{c} ({v['viewers']}, {v['game']})" for c, v in
                                          sorted(info.items(), key=lambda x: -x[1]["viewers"])) or "keiner", flush=True)
-            live = pick_live(info, allowed, last_seen, time.time(), cooldown)
+            live = pick_live(info, allowed, last_seen, time.time(), cooldown, free)
             game = info[live]["game"] if live else None
         else:
             for c in channels:
@@ -337,7 +347,7 @@ def main() -> int:
                 for end in list(pending):
                     if recorded >= clip_range(end, pre)[1]:
                         pending.remove(end)
-                        if not still_in_game(live, allowed):
+                        if not still_in_game(live, allowed, free):
                             print(f"{live} spielt nicht mehr {strict or 'ein erlaubtes Spiel'} – kein Clip, Wechsel.", flush=True)
                             session_end = 0
                             break
