@@ -20,3 +20,5 @@ Lies zuerst `HANDOFF_CODEX.md` (vollständiger Stand, offene Punkte, Regeln). Ku
 - Nach jeder größeren Änderung (Merge, neue Kampagne, Lauf-Ergebnis) den Stand in XMemo speichern:
   `update_state` mit `state_key: clipforge_active_task` (verifizierter Stand, Kampagnen, offene Punkte, nächster Schritt).
   Zu Beginn einer Sitzung diesen Stand zuerst lesen. Keine Schlüssel/Tokens speichern.
+- **Am Mac:** Clips nur mit `python3 scripts/mac_helper.py --only-clips --campaign <name> --url "<link>"` starten
+  (kurze Ausgabe). Logs nur mit `tail -n 40` lesen – sonst läuft das Kontextfenster voll.
