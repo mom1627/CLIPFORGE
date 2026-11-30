@@ -1,7 +1,22 @@
 {
- "updated": "2026-11-30T13:28:40+00:00",
+ "updated": "2026-11-30T13:50:06+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "This went way too far",
+   "quality": 4.48,
+   "file": "ohnepixel_20261128_183418.mp4",
+   "streamer": "ohnepixel",
+   "score": 26666.67,
+   "caption": "This went way too far – ohnePixel\n\nFunniest part? 👇\n\n#gta6 #gtavi #viral #ohnepixel",
+   "source": "https://www.twitch.tv/videos/2943252066",
+   "added": "2026-11-30T13:49:51Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/ohnepixel_20261128_183418.mp4",
+   "bytes": 56160898,
+   "asset_updated": "2026-11-30T13:49:53Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796046604/son4hthtfisdftsn8kh7.mp4",
+   "campaign": ""
+  },
   {
    "hook": "The ending is insane",
    "quality": 3.45,
@@ -185,21 +200,6 @@
    "bytes": 107470863,
    "asset_updated": "2026-11-29T01:30:06Z",
    "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1795915847/k6am9bjzpf8ruu5xm1z5.mp4"
-  },
-  {
-   "hook": "How did this even happen",
-   "quality": 6.11,
-   "file": "hasanabi_20261127_232319.mp4",
-   "streamer": "hasanabi",
-   "score": 21600.0,
-   "campaign": "",
-   "caption": "How did this even happen – Hasan\n\nWould you have done the same? 👇\n\n#gta6 #gtavi #viral #hasanabi",
-   "source": "https://www.twitch.tv/videos/2942448177",
-   "added": "2026-11-28T13:01:39Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/hasanabi_20261127_232319.mp4",
-   "bytes": 38539719,
-   "asset_updated": "2026-11-29T01:30:12Z",
-   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1795915866/fygmx35lmvkakwab4d0s.mp4"
   }
  ]
 }
