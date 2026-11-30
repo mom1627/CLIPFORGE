@@ -401,15 +401,17 @@ def produce(candidate: Candidate, vod: dict, folder: Path, cams: dict) -> dict:
         offset = candidate.start_s - section_begin
         if duration - offset < 59.5:
             raise RuntimeError(f"VOD-Teilstueck zu kurz ({duration-offset:.2f}s); kein verkuerztes Video")
-        os.environ["VIDEO_FIT"] = "split"
         import campaign
         c = campaign.load()
+        # Interview/YouTube-Video ohne Webcam (z. B. Marlon x Whop): ganzes Bild mittig, unscharfer Rand
+        layout = str(c.get("layout") or "split")
+        os.environ["VIDEO_FIT"] = layout
         # Kampagnen mit "Creator muss im Fokus sein": größere Facecam (40 % statt 30 % der Höhe)
         os.environ["GAMEPLAY_ASPECT"] = "" if c.get("focus") == "creator" else "4:5"
         if c.get("language"):
             os.environ["CAPTION_LANG"] = c["language"]
         box = cams.get(candidate.channel)  # von Hand eingetragen hat Vorrang
-        if box is None:
+        if box is None and layout == "split":
             import facecam
             box = facecam.find(source, offset, 60)
             print("FACECAM", filename, box, flush=True)
