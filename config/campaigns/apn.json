@@ -26,5 +26,9 @@
   "cloud_sources": [
     "https://github.com/mom1627/CLIPFORGE/releases/download/sources/onAoGZr6R4w.mp4",
     "https://github.com/mom1627/CLIPFORGE/releases/download/sources/e7k-k0-qsHA.mp4"
+  ],
+  "youtube_sources": [
+    "https://www.youtube.com/watch?v=onAoGZr6R4w",
+    "https://www.youtube.com/watch?v=e7k-k0-qsHA"
   ]
 }

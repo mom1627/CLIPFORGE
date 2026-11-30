@@ -45,6 +45,12 @@ if [ -f "$HOME/CLIPFORGE/scripts/mac_helper.py" ]; then
   /usr/bin/python3 "$HOME/CLIPFORGE/scripts/mac_helper.py" --update | tail -1
 fi
 
+# 2c) Fehlende YouTube-Quellvideos der Kampagnen im Hintergrund für den GitHub-Agenten hochladen (einmalig je Video)
+if [ -x "$HOME/CLIPFORGE/venv/bin/python" ] && command -v gh >/dev/null 2>&1 && gh auth status >/dev/null 2>&1; then
+  mkdir -p "$HOME/CLIPFORGE/output"; ( /usr/bin/python3 "$HOME/CLIPFORGE/scripts/mac_helper.py" --upload-source > "$HOME/CLIPFORGE/output/quellen_upload.log" 2>&1 & )
+  echo "Quellvideos für die Cloud werden im Hintergrund geprüft/hochgeladen (Log: output/quellen_upload.log)."
+fi
+
 # 3) Claude installieren, falls es fehlt
 if ! command -v claude >/dev/null 2>&1; then
   echo "Claude fehlt – wird installiert …"

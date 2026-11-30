@@ -22,3 +22,4 @@ jobs:
           gh workflow run vod-clips.yml -R "$REPO" -f campaign=lacy -f hours=24 -f max_clips=4
           # APN: Quellvideos liegen im Release "sources" (vom Mac hochgeladen); ohne Dateien endet der Lauf einfach
           gh workflow run vod-clips.yml -R "$REPO" -f campaign=apn -f max_clips=3 || true
+          gh workflow run vod-clips.yml -R "$REPO" -f campaign=marlon -f max_clips=3 || true

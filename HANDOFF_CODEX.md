@@ -163,3 +163,6 @@ wird passend zur Kampagne erzeugt (`fix_captions`, Lacy → `#LACY`). Echtes Lö
   `python3 scripts/mac_helper.py --upload-source --url "<link1>,<link2>"` → Release `sources` (`<id>.mp4` + `<id>.info.json`
   mit Heatmap). Kampagnen-Feld `cloud_sources` (Liste der Release-URLs) → `vod_clips` nutzt sie ohne `vod_url`.
   APN läuft danach alle 3 h in `auto-campaigns.yml` (max. 3 neue Clips, Duplikate werden übersprungen).
+- Alle fehlenden Quellvideos aktiver Kampagnen (Feld `youtube_sources`) auf einmal: `python3 scripts/mac_helper.py --upload-source`
+  (ohne --url). Der Startknopf macht das bei jedem Start automatisch im Hintergrund (braucht `gh auth login`).
+  Marlon und APN laufen danach alle 3 h in der Cloud (`auto-campaigns.yml`).
