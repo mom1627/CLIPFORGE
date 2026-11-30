@@ -152,3 +152,10 @@ wird passend zur Kampagne erzeugt (`fix_captions`, Lacy → `#LACY`). Echtes Lö
   die YouTube braucht, macht die Claude-Sitzung **auf dem Mac** (Abschnitt 9).
 - Offen (30.11.): erste Marlon-Clips am Mac machen und per Standbild prüfen (Marlon im Bild!); Cinematic-Edit: Schärfe-
   Prüfung und knappe Kleidung aussortieren; Gameplay-Prüfung gegen animierte Lade-/Browser-Bildschirme.
+
+## 11. Marco Penge x APN (Vyro, Stand 30.11.2026)
+- Quelle NUR diese zwei Videos vom Kanal @AthletePerformanceNutrition (keine fremden Shorts!):
+  https://www.youtube.com/watch?v=onAoGZr6R4w („MARCO PENGE ON APN | How It Started & Why He Uses It“)
+  https://www.youtube.com/watch?v=e7k-k0-qsHA („MEET MARCO PENGE | The Story Behind One of Golf's Rising Stars“)
+- Am Mac: `python3 scripts/mac_helper.py --only-clips --campaign apn --clips 6 --url "https://www.youtube.com/watch?v=onAoGZr6R4w,https://www.youtube.com/watch?v=e7k-k0-qsHA"`
+- Caption muss Marco Penge + APN nennen (Titel tun das), keine Produkt-Claims, Branding unverändert (layout blur).
