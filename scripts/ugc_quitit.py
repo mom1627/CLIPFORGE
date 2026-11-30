@@ -21,18 +21,20 @@ ROOT = Path(__file__).resolve().parent.parent
 OUT = Path(os.getenv("CLIPFORGE_OUTPUT", "output"))
 W, H, FPS = 1080, 1920, 30
 BOLD = ROOT / "config/fonts/Anton-Regular.ttf"
+ICON = ROOT / "config/quitit/icon.png"  # offizielles App-Symbol aus den Kampagnen-Referenzen
+MINT, DARK, ORANGE = (82, 214, 160), (14, 30, 26), (240, 162, 60)  # App-Farben
 
 # (Sekunden, Hauptzeile, Unterzeile, Akzent) – nur Gefühle/Alltag/Geld, keine Gesundheitsversprechen
 SCENES = [
-    (2.6, "3:12 PM.", "The craving hits.", (255, 120, 80)),
-    (2.8, "I open Quit It", "instead of the pack.", (120, 200, 255)),
-    (3.0, "Breathe.", "Wait it out.", (160, 230, 170)),
+    (2.6, "3:12 PM.", "The craving hits.", ORANGE),
+    (2.8, "I open Quit It", "instead of the pack.", MINT),
+    (3.0, "Breathe.", "Wait it out.", MINT),
     (2.6, "It passed.", "No cigarette.", (255, 255, 255)),
-    (3.0, "A nudge", "right when I needed it.", (255, 210, 90)),
-    (3.0, "Day 12", "and counting.", (160, 230, 170)),
-    (3.2, "$84", "back in my pocket.", (120, 220, 140)),
+    (3.0, "A nudge", "right when I needed it.", ORANGE),
+    (3.0, "Day 12", "and counting.", MINT),
+    (3.2, "$84", "back in my pocket.", MINT),
     (3.0, "Proud of", "every single day.", (255, 255, 255)),
-    (3.4, "Quit It", "free to download", (120, 200, 255)),
+    (3.4, "Quit It", "free to download", MINT),
 ]
 
 
@@ -47,7 +49,7 @@ def font(size: int):
 def frame(main: str, sub: str, accent, t: float, dur: float, shot: Path | None):
     """Ein Bild: dunkler Verlauf, große Zeile mit Einblende-Bewegung, Unterzeile, optional App-Bild als Handy."""
     from PIL import Image, ImageDraw, ImageFilter
-    img = Image.new("RGB", (W, H), (14, 16, 22))
+    img = Image.new("RGB", (W, H), DARK)
     d = ImageDraw.Draw(img)
     for y in range(0, H, 8):  # sanfter Verlauf in Akzentfarbe
         k = y / H
@@ -65,7 +67,7 @@ def frame(main: str, sub: str, accent, t: float, dur: float, shot: Path | None):
         img.paste(frame_img, ((W - frame_img.width) // 2, y0))
         ty = int(H * 0.16)
     else:
-        ty = int(H * 0.38)
+        ty = int(H * (0.46 if main == "Quit It" else 0.38))  # Endkarte: Text unter dem großen App-Symbol
     f1, f2 = font(150 if len(main) < 10 else 118), font(70)
     dy = int((1 - ease) * 60)
     glow = Image.new("RGB", (W, H), (0, 0, 0))
@@ -78,6 +80,13 @@ def frame(main: str, sub: str, accent, t: float, dur: float, shot: Path | None):
     d.text(((W - w1) // 2, ty + dy), main, font=f1, fill=(255, 255, 255))
     w2 = d.textlength(sub, font=f2)
     d.text(((W - w2) // 2, ty + 200 + dy), sub, font=f2, fill=(220, 224, 232))
+    last = main == "Quit It"
+    if ICON.exists():  # App-Symbol: klein oben, auf der Endkarte groß über dem Namen
+        ic = Image.open(ICON).convert("RGBA")
+        size = int(W * (0.36 if last else 0.11))
+        ic = ic.resize((size, size))
+        pos = ((W - size) // 2, int(H * (0.18 if last else 0.06)) - (0 if last else 0))
+        img.paste(ic, pos, ic)
     # Fortschrittsbalken unten (Story-Gefühl)
     d.rounded_rectangle([90, H - 170, W - 90, H - 150], radius=10, fill=(40, 44, 54))
     return img, ease
