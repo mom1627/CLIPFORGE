@@ -146,7 +146,12 @@ def build_caption(channel: str, hook: str = "", tags: str | None = None) -> str:
     if channel and name.lower() not in head.lower():
         head = f"{head} – {name}"  # Name für Suche und Kampagnen-Regeln (z. B. Lacy)
     import zlib
-    cta = CTA[zlib.crc32(head.encode()) % len(CTA)]
+    try:
+        import campaign as _cc
+        pool = [str(x) for x in _cc.load().get("cta") or []] or CTA  # Kampagne kann eigene Schlusszeilen vorgeben
+    except ImportError:
+        pool = CTA
+    cta = pool[zlib.crc32(head.encode()) % len(pool)]
     if tag and tag.lower() not in head.lower():
         head = f"{tag} {head}"  # Kampagnen-Regel: Creator-Tag in der ersten Zeile
     return "\n\n".join(p for p in (head, cta, tags) if p)[:2200]
