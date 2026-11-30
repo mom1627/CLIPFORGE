@@ -110,7 +110,14 @@ def host_video(video: Path) -> str:
 # ---------- Beschreibung ----------
 def build_caption(channel: str, hook: str = "", tags: str | None = None) -> str:
     """Beschreibung mit Hook, Quelle (Streamer) und Hashtags; max. 2200 Zeichen (TikTok)."""
-    tags = (tags if tags is not None else os.getenv("CAPTION_TAGS", DEFAULT_TAGS)).strip()
+    if tags is None:
+        try:
+            import campaign as _cb
+            base = _cb.load().get("base_tags")  # z. B. Nicht-GTA-Kampagne: eigene Grund-Tags statt #gta6
+        except ImportError:
+            base = None
+        tags = base if base is not None else os.getenv("CAPTION_TAGS", DEFAULT_TAGS)
+    tags = tags.strip()
     try:
         import campaign  # Pflicht-Hashtags der aktiven Kampagne immer vorne
         need = [t for t in campaign.hashtags().split() if t.lower() not in tags.lower().split()]
