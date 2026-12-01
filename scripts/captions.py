@@ -3,17 +3,21 @@ from __future__ import annotations
 import os, subprocess, zlib
 from pathlib import Path
 
-HOOKS = {  # nur Fallback, wenn im Clip kein starkes Zitat fällt; wechseln sich ab (keine Wiederholung)
+HOOKS = {  # nur Fallback, wenn kein starker Satz fällt: Schock/Neugier, damit man bis zum Ende schaut; keine Wiederholung
     "de": ["Das hat keiner kommen sehen", "Warte bis zum Ende", "{s} hat das wirklich gemacht",
            "Der Chat konnte es nicht glauben", "Das ist komplett eskaliert", "Wie kann das passieren",
            "{s} war nicht bereit", "Das Ende ist unglaublich", "Niemand hat damit gerechnet",
-           "Diese Reaktion von {s}", "Das darf nicht wahr sein", "{s} hat es übertrieben"],
+           "Diese Reaktion von {s}", "Das darf nicht wahr sein", "{s} hat es übertrieben",
+           "Das ging komplett schief", "Er hat es wirklich gesagt", "Damit hat {s} alles zerstört"],
     "en": ["Nobody saw this coming", "Wait for the ending", "{s} actually did this",
            "This went way too far", "He was NOT ready", "The way he reacted",
            "This can't be real", "Watch till the end", "{s} crossed the line",
            "How did this even happen", "This escalated fast", "{s} had no idea",
            "Chat could not believe it", "The ending is insane", "{s} was NOT ready",
-           "He really said that", "This is why we watch {s}", "Instant regret"],
+           "He really said that", "This is why we watch {s}", "Instant regret",
+           "This got out of hand FAST", "{s} just ruined everything", "I can't believe he did this",
+           "Things went wrong so fast", "Chat went silent after this", "{s} should NOT have done that",
+           "He did NOT just say that", "Everyone is talking about this", "This changed everything"],
 }
 DISPLAY = {  # Twitch-Login -> Name, den Zuschauer kennen
     "montanablack88": "Monte", "kaicenat": "Kai Cenat", "xqc": "xQc", "trymacs": "Trymacs",
@@ -62,7 +66,9 @@ def pick_hook(channel: str, seed: str, lang: str, fresh: bool = True) -> str:
 PUNCH = ("no way", "what the", "oh my god", "oh my gosh", "are you serious", "you're joking", "let's go", "holy",
          "bro", "dude", "wtf", "why", "how", "never", "nobody", "insane", "crazy", "wait", "stop", "shut up",
          "i can't", "what?", "what!", "are you kidding", "help", "run", "oh no", "yo", "dead", "kill", "caught",
-         "scared", "screaming", "lying", "worst", "best", "can't believe", "look at", "did you see", "hell")
+         "scared", "screaming", "lying", "worst", "best", "can't believe", "look at", "did you see", "hell",
+         "what the fuck", "oh hell no", "i'm done", "no shot", "bruh", "i'm shaking", "that's crazy", "fight",
+         "police", "banned", "crying", "he did not", "she did not", "get out", "are you crazy", "ruined")
 FILLER = {"yeah", "yes", "okay", "ok", "um", "uh", "like", "so", "and", "the", "a", "i", "you", "it", "is", "that"}
 
 

@@ -450,6 +450,15 @@ def produce(candidate: Candidate, vod: dict, folder: Path, cams: dict) -> dict:
         if c.get("language"):
             os.environ["CAPTION_LANG"] = c["language"]
         box = cams.get(candidate.channel)  # von Hand eingetragen hat Vorrang
+        if layout == "split" and box is None and str(vod.get("url", "")).startswith("https://www.twitch.tv"):
+            try:  # IRL-Teil des Streams (Twitch-Kapitel)? Dann ganzes Bild als Hochformat, keine Webcam nötig
+                chs = chat_probe.game_chapters(vod["id"], vod["duration"]) or []
+                here = next((g for a, b, g in chs if a <= candidate.start_s < b), "")
+                if monitor.is_irl(here):
+                    layout = "fill"; os.environ["VIDEO_FIT"] = "fill"
+                    print("IRL-Kapitel:", here, "-> Vollbild", flush=True)
+            except Exception:
+                pass
         if box is None and layout == "split":
             import facecam
             box = facecam.find(source, offset, 60)

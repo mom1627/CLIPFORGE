@@ -101,7 +101,9 @@ wird passend zur Kampagne erzeugt (`fix_captions`, Lacy → `#LACY`). Echtes Lö
 
 ## 7a. Qualitätsregeln (seit 26.11.2026, nach Nutzer-Beschwerde)
 
-- **Nur GTA VI**: Live-Monitor `STRICT_GAME=Grand Theft Auto VI` (unbekannte Kategorie = nein), Kategorie wird direkt
+- **Seit 01.12.2026 wieder ALLE Spiele + IRL** (Nutzer will Kanal wachsen lassen): `STRICT_GAME` leer; IRL-Kategorien
+  als Vollbild ohne Gameplay-/Webcam-Prüfung (nur Nacktheits-Filter), auch in VODs über Twitch-Kapitel. Hooks: Schock/
+  Neugier-Vorlagen + mehr Drama-Wörter für Zitat-Hooks. (Alt: Nur GTA VI: Live-Monitor `STRICT_GAME=Grand Theft Auto VI` (unbekannte Kategorie = nein), Kategorie wird direkt
   vor jedem Schnitt erneut geprüft (Wechsel zu Just Chatting → kein Clip). VOD: ohne Twitch-Kapitel reicht der Titel
   nur noch bei Einzel-Kampagnen (Lacy, Dylan, Ben), nicht bei ClipUp (Hasan-Fall).
 - **Platzierung**: Facecam braucht Gesicht in ≥4 von 8 Bildern; fertiger Clip muss oben in ≥40 % der Bilder ein

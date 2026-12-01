@@ -215,9 +215,10 @@ def still_in_game(channel: str, allowed: list[str], free: set | None = None) -> 
     return bool(v) and game_ok(v.get("game") or None, allowed)
 
 
-def quality_ok(mp4: Path) -> tuple[bool, str]:
-    """Pflicht-Prüfungen am fertigen Clip: Gameplay unten, Streamer oben in der Webcam, keine Nacktheit."""
-    if os.getenv("GAMEPLAY_CHECK", "1") == "1":
+def quality_ok(mp4: Path, irl: bool = False) -> tuple[bool, str]:
+    """Pflicht-Prüfungen am fertigen Clip: Gameplay unten, Streamer oben in der Webcam, keine Nacktheit.
+    IRL (Vollbild): nur Nacktheits-Filter – dort gibt es kein Gameplay und keine Webcam-Box."""
+    if os.getenv("GAMEPLAY_CHECK", "1") == "1" and not irl:
         import gameplay_check
         ok, why = gameplay_check.full_check(mp4)
         if not ok:
@@ -364,7 +365,7 @@ def main() -> int:
                                     continue
                             else:
                                 fun = 0.0
-                            good, why = quality_ok(mp4)
+                            good, why = quality_ok(mp4, irl=irl)
                             print(f"PRÜFUNG {mp4.name}: {why}", flush=True)
                             if not good:
                                 mp4.unlink(missing_ok=True)
