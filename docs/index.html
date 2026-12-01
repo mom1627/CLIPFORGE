@@ -67,8 +67,10 @@
   .rules b { color: var(--text); }
   .rules ul { margin: 6px 0 0; padding-left: 18px; color: var(--muted); }
   .toast { position: fixed; left: 50%; bottom: calc(20px + env(safe-area-inset-bottom)); transform: translateX(-50%);
-           background: var(--text); color: var(--bg); padding: 8px 14px; border-radius: 999px; font-size: 14px; opacity: 0; transition: opacity .2s; }
-  .toast.show { opacity: 1; }
+           background: var(--text); color: var(--bg); padding: 8px 14px; border-radius: 999px; font-size: 14px; opacity: 0; transition: opacity .2s; pointer-events: none; }
+  .toast.show { opacity: 1; pointer-events: auto; }
+  .toast .undo { margin-left: 12px; border: 0; background: transparent; color: var(--accent); font-weight: 700;
+                 font-size: 14px; cursor: pointer; padding: 4px 2px; }
 </style>
 </head>
 <body>
@@ -115,7 +117,17 @@ function saveSet(k, set) { try { localStorage.setItem(k, JSON.stringify([...set]
 const done = loadSet("cf_downloaded"), gone = loadSet("cf_deleted");
 const $ = s => document.querySelector(s);
 function campOf(c) { return c.campaign || (c.streamer === "lacy" ? "lacy" : ""); }
-function toast(t) { const el = $("#toast"); el.textContent = t; el.classList.add("show"); setTimeout(() => el.classList.remove("show"), 1600); }
+let toastTimer = null;
+function toast(t, undo) {  // undo: Funktion für den Knopf "Rückgängig" (statt confirm(), das in der Mac-App nicht erscheint)
+  const el = $("#toast"); el.textContent = t;
+  if (undo) {
+    const b = document.createElement("button"); b.className = "undo"; b.textContent = "Rückgängig";
+    b.onclick = () => { undo(); el.classList.remove("show"); };
+    el.appendChild(b);
+  }
+  el.classList.add("show"); clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => el.classList.remove("show"), undo ? 5000 : 1600);
+}
 function fmtDate(s) { try { return new Date(s).toLocaleString("de-DE", { dateStyle: "short", timeStyle: "short" }); } catch { return ""; } }
 function mb(b) { return b ? (b / 1048576).toFixed(1) + " MB" : ""; }
 function buildFilters() {
@@ -157,7 +169,10 @@ function render() {
     card.querySelector("a.dl").addEventListener("click", () => { done.add(c.file); saveSet("cf_downloaded", done); setTimeout(render, 300); });
     card.querySelector("button.del").onclick = () => {
       if (gone.has(c.file)) { gone.delete(c.file); toast("Wiederhergestellt"); }
-      else { if (!confirm("Clip aus deiner Liste löschen?")) return; gone.add(c.file); toast("Gelöscht"); }
+      else {
+        gone.add(c.file);
+        toast("Gelöscht", () => { gone.delete(c.file); saveSet("cf_deleted", gone); render(); toast("Wiederhergestellt"); });
+      }
       saveSet("cf_deleted", gone); render();
     };
     card.querySelector("button.copy").onclick = async () => {
