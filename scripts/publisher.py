@@ -28,9 +28,9 @@ MAX_BYTES = 100 * 1024 * 1024
 # Laut Metricool (volta_ro, Nov 2026): Top-Videos hatten 4-5 kurze Tags (#gta6 #gtavi #viral + Streamer)
 DEFAULT_TAGS = "#gta6 #gtavi #viral"
 MAX_TAGS = 6
-# Kommentare fehlten fast ganz (0 bei allen Clips) -> Frage am Ende lädt zum Kommentieren ein
-CTA = ["Would you have done the same? 👇", "Rate this 1-10 👇", "Who was right here? 👇",
-       "What would you do? 👇", "Funniest part? 👇", "Did he deserve that? 👇", "Be honest… 👇"]
+# Kommentare blieben auch mit Fragen bei 0 (Metricool bis 30.11.) -> Meinungs-/Lager-Fragen, die zum Widersprechen reizen
+CTA = ["Who's wrong here? 👇", "Was he right or wrong? 👇", "Type 🔥 if you saw it coming",
+       "Would you forgive him? 👇", "Rate this 1-10 👇", "Tag someone who would do this", "Be honest… 👇"]
 
 
 class PublishError(RuntimeError):

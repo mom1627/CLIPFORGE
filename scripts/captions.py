@@ -19,6 +19,9 @@ HOOKS = {  # nur Fallback, wenn kein starker Satz fällt: Schock/Neugier, damit 
            "Things went wrong so fast", "Chat went silent after this", "{s} should NOT have done that",
            "He did NOT just say that", "Everyone is talking about this", "This changed everything"],
 }
+# Metricool volta_ro (bis 30.11.): diese Hooks holten die meisten Aufrufe/Likes -> bevorzugt, wenn nicht kürzlich benutzt
+PROVEN = ["Watch till the end", "The way he reacted", "{s} was NOT ready", "Nobody saw this coming",
+          "Warte bis zum Ende", "Diese Reaktion von {s}"]
 DISPLAY = {  # Twitch-Login -> Name, den Zuschauer kennen
     "montanablack88": "Monte", "kaicenat": "Kai Cenat", "xqc": "xQc", "trymacs": "Trymacs",
     "papaplatte": "Papaplatte", "eliasn97": "Eli", "knossi": "Knossi", "revedtv": "Reved",
@@ -58,7 +61,13 @@ def pick_hook(channel: str, seed: str, lang: str, fresh: bool = True) -> str:
         return pool[zlib.crc32(seed.encode()) % len(pool)]
     used = recent_hooks()
     avail = [h for h in pool if h.lower() not in used] or pool
-    hook = avail[zlib.crc32(seed.encode()) % len(avail)]
+    proven = [p.format(s=display_name(channel)) for p in PROVEN]
+    best = [h for h in avail if h in proven]
+    h32 = zlib.crc32(seed.encode())
+    if best and not custom and h32 % 10 < 6:  # in 6 von 10 Fällen ein bewährter Hook (Daten: bis 3x mehr Aufrufe)
+        hook = best[h32 % len(best)]
+    else:
+        hook = avail[h32 % len(avail)]
     _USED.add(hook.lower())
     return hook
 

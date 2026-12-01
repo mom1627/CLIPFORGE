@@ -168,3 +168,12 @@ wird passend zur Kampagne erzeugt (`fix_captions`, Lacy → `#LACY`). Echtes Lö
 - Alle fehlenden Quellvideos aktiver Kampagnen (Feld `youtube_sources`) auf einmal: `python3 scripts/mac_helper.py --upload-source`
   (ohne --url). Der Startknopf macht das bei jedem Start automatisch im Hintergrund (braucht `gh auth login`).
   Marlon und APN laufen danach alle 3 h in der Cloud (`auto-campaigns.yml`).
+
+## 12. TikTok-Auswertung 2 (Metricool bis 30.11.2026) → umgesetzt 02.12.
+- Mit Hook im Bild ~700 Aufrufe, ohne ~220. Beste Hooks: „Watch till the end“ (Kai 1.360), „The way he reacted“ (Jynxzi,
+  40 Likes) → `captions.PROVEN` werden in 6 von 10 Fällen bevorzugt.
+- Marlon-Interview-Clips: höchste Like-Quote (8,8 %, 1.744 Aufrufe) → Business/Geld-Interviews lohnen.
+- Kai Cenat/Jynxzi stark → `PRIORITY_CHANNELS` ohnepixel,trymacs,kaicenat,jynxzi.
+- **Lacy-Clips: 0–49 Aufrufe (7 Posts)** – vermutlich „nicht original“ (viele Clipper, gleiche Szenen) + 3 Posts in 30 min nachts.
+  Nutzer gewarnt; Lacy nur mit eigenem Schnitt/Hook, einzeln, ≥2 h Abstand.
+- Kommentare weiter 0 → CTA auf Meinungs-Fragen umgestellt.
