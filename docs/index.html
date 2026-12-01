@@ -32,6 +32,11 @@
   header { position: sticky; top: 0; z-index: 5; background: var(--bg);
            padding: calc(10px + env(safe-area-inset-top)) 16px 10px; border-bottom: 1px solid var(--line); }
   h1 { font-size: 20px; margin: 0 0 2px; }
+  .head { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+  .refresh { border: 0; background: var(--accent); color: var(--accent-text); padding: 8px 14px; border-radius: 999px;
+             font-size: 14px; font-weight: 600; cursor: pointer; white-space: nowrap; }
+  .refresh[disabled] { opacity: .6; cursor: default; }
+  .newbadge { background: var(--ok); color: #fff; border-radius: 999px; padding: 1px 8px; font-size: 12px; margin-left: 6px; }
   .sub { color: var(--muted); font-size: 13px; }
   .bar { display: flex; gap: 8px; overflow-x: auto; padding: 10px 0 2px; scrollbar-width: none; }
   .bar::-webkit-scrollbar { display: none; }
@@ -68,7 +73,8 @@
 </head>
 <body>
 <header>
-  <h1>ClipForge Clips</h1>
+  <div class="head"><h1>ClipForge Clips</h1>
+    <button class="refresh" id="refresh" aria-label="Neue Clips laden">↻ Aktualisieren</button></div>
   <div class="sub" id="status">Lade Clips …</div>
   <div class="bar" id="filters" role="toolbar" aria-label="Filter"></div>
   <div class="bar" role="toolbar" aria-label="Sortierung">
@@ -165,11 +171,35 @@ $("#showGone").onclick = () => { showGone = !showGone; $("#showGone").setAttribu
 document.querySelectorAll("[data-sort]").forEach(b => b.onclick = () => {
   sort = b.dataset.sort; document.querySelectorAll("[data-sort]").forEach(x => x.setAttribute("aria-pressed", String(x === b))); render();
 });
-fetch("clips.json?ts=" + Date.now()).then(r => r.json()).then(d => {
-  clips = (d.clips || []).filter(c => c.url);
-  $("#status").textContent = clips.length + " Clips · aktualisiert " + fmtDate(d.updated);
-  buildFilters(); render();
-}).catch(() => { $("#status").textContent = "Clip-Liste konnte nicht geladen werden."; });
+// Neue Clips laden ohne App neu zu starten: Knopf "Aktualisieren" + automatisch alle 2 Minuten
+let lastUpdated = null, known = null;
+function playing() { return [...document.querySelectorAll("video")].some(v => !v.paused && !v.ended); }
+async function load(manual) {
+  const btn = $("#refresh");
+  if (manual) { btn.disabled = true; btn.textContent = "Lädt …"; }
+  try {
+    const d = await (await fetch("clips.json?ts=" + Date.now(), { cache: "no-store" })).json();
+    const fresh = (d.clips || []).filter(c => c.url);
+    const names = new Set(fresh.map(c => c.file));
+    const added = known ? fresh.filter(c => !known.has(c.file)).length : 0;
+    known = names;
+    if (manual || d.updated !== lastUpdated) {
+      if (!manual && playing()) return;            // läuft gerade ein Video: nicht dazwischenfunken
+      lastUpdated = d.updated; clips = fresh;
+      buildFilters(); render();
+    }
+    $("#status").innerHTML = clips.length + " Clips · aktualisiert " + fmtDate(d.updated) +
+      (added ? ' <span class="newbadge">' + added + " neu</span>" : "");
+  } catch {
+    $("#status").textContent = "Clip-Liste konnte nicht geladen werden – Internet prüfen.";
+  } finally {
+    if (manual) { btn.disabled = false; btn.textContent = "↻ Aktualisieren"; }
+  }
+}
+$("#refresh").onclick = () => load(true);
+setInterval(() => { if (document.visibilityState === "visible") load(false); }, 120000);
+document.addEventListener("visibilitychange", () => { if (document.visibilityState === "visible") load(false); });
+load(true);
 </script>
 </body>
 </html>
