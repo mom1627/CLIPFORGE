@@ -58,6 +58,17 @@ def merge(index: dict, rows: list[dict], assets: dict, camp_name: str) -> None:
         index[f] = e
 
 
+def campaign_of_channel(streamer: str) -> str:
+    """Aktive Kampagne, deren "channels" diesen Streamer enthält (z. B. marcopenge -> apn)."""
+    st = streamer.lower()
+    if not st:
+        return ""
+    for f in sorted((ROOT / "config/campaigns").glob("*.json")):
+        if campaign.is_active(f.stem) and st in {str(x).lower() for x in campaign.raw(f.stem).get("channels") or []}:
+            return f.stem
+    return ""
+
+
 def fix_captions(index: dict) -> None:
     """Beschreibung immer passend zur Kampagne (Pflicht-Hashtags); Lacy-Clips gehören zur Lacy-Kampagne."""
     old = os.environ.get("CAMPAIGN")
@@ -65,7 +76,7 @@ def fix_captions(index: dict) -> None:
         for c in index.values():
             st = str(c.get("streamer", ""))
             # Clip eines Kampagnen-Creators (z. B. marlon_…mp4 vom Mac) gehört zu dessen Kampagne
-            camp = c.get("campaign") or (st if st and campaign.is_active(st) else "")
+            camp = c.get("campaign") or (st if st and campaign.is_active(st) else "") or campaign_of_channel(st)
             if camp and not campaign.is_active(camp):  # beendete Kampagne (z. B. ClipUp): keine Pflicht-Tags mehr
                 camp = ""
             c["campaign"] = camp
