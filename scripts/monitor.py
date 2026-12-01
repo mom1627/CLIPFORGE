@@ -260,7 +260,7 @@ def pick_live(live: dict, allowed: list[str], last_seen: dict, now: float, coold
               free: set | None = None) -> str | None:
     """Bester Live-Streamer: meiste Zuschauer, passendes Spiel; wer gerade dran war, pausiert 'cooldown'
     Sekunden, damit nacheinander alle Live-Streamer bewertet werden (außer es ist sonst keiner live)."""
-    prio = {c.strip().lower() for c in os.getenv("PRIORITY_CHANNELS", "ohnepixel,trymacs").split(",") if c.strip()}
+    prio = {c.strip().lower() for c in os.getenv("PRIORITY_CHANNELS", "ohnepixel,trymacs,kaicenat,jynxzi").split(",") if c.strip()}
     # Bevorzugte Streamer (laut TikTok-Auswertung die meisten Aufrufe) zählen dreifach
     ok = [(v["viewers"] * (3 if c in prio else 1), c) for c, v in live.items()
           if c in (free or set()) or game_ok(v.get("game") or None, allowed)]
