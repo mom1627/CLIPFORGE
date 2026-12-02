@@ -29,7 +29,7 @@ PROVEN = ["Watch till the end", "The way he reacted", "{s} was NOT ready", "Nobo
 DISPLAY = {  # Twitch-Login -> Name, den Zuschauer kennen
     "montanablack88": "Monte", "kaicenat": "Kai Cenat", "xqc": "xQc", "trymacs": "Trymacs",
     "papaplatte": "Papaplatte", "eliasn97": "Eli", "knossi": "Knossi", "revedtv": "Reved",
-    "jynxzi": "Jynxzi", "lacy": "Lacy", "stableronaldo": "StableRonaldo", "summit1g": "summit1g", "dylanpage": "Dylan Page", "bendadonnn": "BenDaDonnn", "caseoh_": "CaseOh", "ohnepixel": "ohnePixel", "hasanabi": "Hasan", "foltyn": "Foltyn", "marlon": "Marlon", "marcopenge": "Marco Penge", "behzinga": "Behzinga", "jinnytty": "Jinny", "39daph": "Daph", "peter": "Peter", "sneakylol": "Sneaky", "loya": "Loya", "singsing": "SingSing", "kelo": "Kelo",
+    "jynxzi": "Jynxzi", "lacy": "Lacy", "stableronaldo": "StableRonaldo", "summit1g": "summit1g", "dylanpage": "Dylan Page", "bendadonnn": "BenDaDonnn", "caseoh_": "CaseOh", "ohnepixel": "ohnePixel", "hasanabi": "Hasan", "foltyn": "Foltyn", "marlon": "Marlon", "tjr": "TJR", "marcopenge": "Marco Penge", "behzinga": "Behzinga", "jinnytty": "Jinny", "39daph": "Daph", "peter": "Peter", "sneakylol": "Sneaky", "loya": "Loya", "singsing": "SingSing", "kelo": "Kelo",
 }
 
 
