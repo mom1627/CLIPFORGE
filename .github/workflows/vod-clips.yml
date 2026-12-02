@@ -58,7 +58,7 @@ jobs:
     env:
       # STRICT allowlist. Never replace this with user-supplied channels.
       # CAMPAIGN_CHANNELS: Streamer offizieller Clipping-Kampagnen, denen der Nutzer beigetreten ist (z. B. lacy / Reach Clipping).
-      APPROVED_CHANNELS: ${{ vars.CAMPAIGN_CHANNELS || 'lacy' }},${{ vars.APPROVED_CHANNELS }}
+      APPROVED_CHANNELS: kaicenat,ishowspeed,xqc,jynxzi,hasanabi,caseoh_,zackrawrr,stableronaldo,ohnepixel,trymacs,montanablack88,papaplatte,summit1g,shroud,tarik,sketch,lacy,${{ vars.APPROVED_CHANNELS }}   # bekannteste Streamer + eigene Liste
       VOD_STREAMERS: ${{ inputs.streamers || (github.event_name == 'push' && (vars.CAMPAIGN_CHANNELS || 'lacy')) || '' }}
       VOD_HOURS: ${{ inputs.hours || '96' }}
       MAX_CLIPS: ${{ inputs.max_clips || '7' }}

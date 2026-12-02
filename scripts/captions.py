@@ -17,10 +17,14 @@ HOOKS = {  # nur Fallback, wenn kein starker Satz fällt: Schock/Neugier, damit 
            "He really said that", "This is why we watch {s}", "Instant regret",
            "This got out of hand FAST", "{s} just ruined everything", "I can't believe he did this",
            "Things went wrong so fast", "Chat went silent after this", "{s} should NOT have done that",
-           "He did NOT just say that", "Everyone is talking about this", "This changed everything"],
+           "He did NOT just say that", "Everyone is talking about this", "This changed everything",
+           "Should {s} get banned for this?", "Is this even allowed on stream?", "Did {s} go too far?",
+           "Why did nobody stop him?", "Was this planned?", "Would you forgive {s}?",
+           "Is {s} wrong for this?", "How is this not illegal?", "Did he really mean that?"],
 }
 # Metricool volta_ro (bis 30.11.): diese Hooks holten die meisten Aufrufe/Likes -> bevorzugt, wenn nicht kürzlich benutzt
 PROVEN = ["Watch till the end", "The way he reacted", "{s} was NOT ready", "Nobody saw this coming",
+          "Did {s} go too far?", "Should {s} get banned for this?", "Is this even allowed on stream?",
           "Warte bis zum Ende", "Diese Reaktion von {s}"]
 DISPLAY = {  # Twitch-Login -> Name, den Zuschauer kennen
     "montanablack88": "Monte", "kaicenat": "Kai Cenat", "xqc": "xQc", "trymacs": "Trymacs",

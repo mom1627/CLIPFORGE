@@ -1,5 +1,5 @@
 {
-  "active": true,
+  "active": false,
   "name": "Foltyn GTA VI ($4,000)",
   "channels": [
     "foltyn"
@@ -28,5 +28,6 @@
   ],
   "source": "https://www.youtube.com/@FoltynGaming3/videos",
   "rules": "Nur NEUE GTA-6-Videos von Foltyns YouTube (kein GTA 5). Foltyn in der 1. Zeile taggen (TT @klfoltyn, IG @realfoltyn, YT @FoltynFamily). Mind. 0,75 % Engagement. Nichts Negatives über Foltyn, kein Story-Share/Collab, keine fremden Logos (Stake, Rainbet, Kalshi), keine doppelten/geklauten Clips oder Captions, T1-Publikum (US/UK/CA/AU), gute Bild-/Tonqualität, Flüche prüfen. Regeln: https://docs.google.com/document/d/1Ty8QZVEyLbMRrT0X9doqrSs2DLACPbEEa3GGtRdsYzo",
-  "keep": true
+  "keep": true,
+  "ended": "2026-12-02 (Nutzer: nur noch beste Streamer-Clips)"
 }

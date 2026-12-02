@@ -90,12 +90,19 @@ class BestOnlyTest(unittest.TestCase):
         self.assertNotIn("#APN", idx[f]["caption"])
 
     def test_active_campaign_channel_gets_campaign_caption(self):
-        import update_index
-        f = "foltyn_20261008_155650.mp4"  # Foltyn-Kampagne ist noch aktiv
-        idx = {f: {"file": f, "streamer": "foltyn", "campaign": "", "caption": ""}}
-        update_index.fix_captions(idx)
-        self.assertEqual(idx[f]["campaign"], "foltyn")
-        self.assertIn("#Foltyn", idx[f]["caption"])
+        """Aktive Kampagne (hier zum Test kurz angelegt): Clip des Creators bekommt deren Pflicht-Hashtags."""
+        import json, update_index
+        from pathlib import Path
+        cfg = Path(update_index.ROOT) / "config/campaigns/testkamp.json"
+        cfg.write_text(json.dumps({"active": True, "channels": ["testkamp"], "hashtags": "#TestKamp"}))
+        try:
+            f = "testkamp_20261008_155650.mp4"
+            idx = {f: {"file": f, "streamer": "testkamp", "campaign": "", "caption": ""}}
+            update_index.fix_captions(idx)
+            self.assertEqual(idx[f]["campaign"], "testkamp")
+            self.assertIn("#TestKamp", idx[f]["caption"])
+        finally:
+            cfg.unlink()
 
 
 if __name__ == "__main__":

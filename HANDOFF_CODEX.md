@@ -184,3 +184,7 @@ wird passend zur Kampagne erzeugt (`fix_captions`, Lacy → `#LACY`). Echtes Lö
 - Kampagnen mit `cloud_sources`: fehlende Quellvideos → Lauf endet ohne Fehler.
 - **Lacy-Kampagne beendet (02.12.)** → `active: false`. Es läuft KEINE Kampagne mehr: Monitor (alle Spiele + IRL) und
   `auto-campaigns.yml` (alle 3 h, 8 Clips, ohne Kampagne) holen einfach die besten Streamer-Momente. Lacy bleibt als Streamer.
+- **Ab 02.12.: KEINE Kampagne aktiv** (auch Foltyn, Dylan Page, BenDaDonnn aus). Ziel: Kanal wachsen, >1.000 Aufrufe.
+  Streamer-Basisliste fest in monitor.yml/vod-clips.yml: kaicenat, ishowspeed, xqc, jynxzi, hasanabi, caseoh_, zackrawrr,
+  stableronaldo, ohnepixel, trymacs, montanablack88, papaplatte, summit1g, shroud, tarik, sketch, lacy (+ Variable).
+  Frage-Hooks („Did {s} go too far?“, „Should {s} get banned for this?“ …) – nur Fragen, keine falschen Behauptungen.

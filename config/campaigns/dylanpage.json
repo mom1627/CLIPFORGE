@@ -1,5 +1,5 @@
 {
-  "active": true,
+  "active": false,
   "name": "Dylan Page GTA 6 Marathon (ab 19.11.2026)",
   "channels": [
     "dylanpage"
@@ -12,5 +12,6 @@
   "rules": "Nur TikTok/Reels/X/Shorts, 9:16, Dylan immer im Fokus, #DylanPage, Englisch, keine fremden Logos/Wasserzeichen, keine irreführenden Titel, eigene Edits, kein KI-Material, Thumbnails einzigartig",
   "focus": "creator",
   "need_facecam": true,
-  "keep": true
+  "keep": true,
+  "ended": "2026-12-02 (Nutzer: nur noch beste Streamer-Clips)"
 }
