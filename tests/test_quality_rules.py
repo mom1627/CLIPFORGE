@@ -79,19 +79,23 @@ class BestOnlyTest(unittest.TestCase):
         self.assertIn("marcopenge_20261008_155650.mp4", kept)  # APN-Kanal (keep: true), auch ohne Bericht
         self.assertNotIn("marcopenge_20261008_155650.mp4", drop)
 
-    def test_campaign_channel_gets_campaign_caption(self):
+    def test_ended_campaign_has_no_campaign_tags(self):
+        """APN wurde am 02.12.2026 beendet: Clips des Creators bekommen keine Kampagnen-Pflichttags mehr."""
         import update_index
         f = "marcopenge_20261008_155650.mp4"
         idx = {f: {"file": f, "streamer": "marcopenge", "campaign": "",
                    "caption": "Marco Penge can't believe this 😭\n\n#gta6 #gtavi #viral #marcopenge"}}
         update_index.fix_captions(idx)
-        cap = idx[f]["caption"]
-        self.assertEqual(idx[f]["campaign"], "apn")
-        self.assertIn("Marco Penge", cap)
-        self.assertIn("APN", cap)
-        self.assertIn("#APN", cap)
-        self.assertNotIn("#gta6", cap.lower())
-        self.assertNotIn("Who was right", cap)  # eigene APN-Schlusszeile statt GTA-Frage
+        self.assertEqual(idx[f]["campaign"], "")
+        self.assertNotIn("#APN", idx[f]["caption"])
+
+    def test_active_campaign_channel_gets_campaign_caption(self):
+        import update_index
+        f = "lacy_20261008_155650.mp4"
+        idx = {f: {"file": f, "streamer": "lacy", "campaign": "", "caption": ""}}
+        update_index.fix_captions(idx)
+        self.assertEqual(idx[f]["campaign"], "lacy")
+        self.assertIn("#Lacy", idx[f]["caption"])
 
 
 if __name__ == "__main__":

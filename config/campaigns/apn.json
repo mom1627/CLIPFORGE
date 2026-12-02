@@ -1,5 +1,5 @@
 {
-  "active": true,
+  "active": false,
   "keep": true,
   "name": "Marco Penge x APN (Vyro)",
   "channels": [
@@ -35,5 +35,6 @@
     "Follow for more from Marco on Tour ⛳",
     "More from Marco x APN soon 👀",
     "Follow Marco's season with APN ⛳"
-  ]
+  ],
+  "ended": "2026-12-02 (Nutzer: weglassen)"
 }

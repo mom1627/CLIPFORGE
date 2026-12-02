@@ -681,7 +681,17 @@ def main() -> int:
         vod_urls = [u.strip() for u in os.getenv("VOD_URL", "").split(",") if u.strip()]
         if not vod_urls:  # Kampagne mit vom Mac hochgeladenen Quelldateien (YouTube blockt GitHub-Server)
             import campaign as _cs
-            vod_urls = [str(u) for u in _cs.load().get("cloud_sources", [])]
+            vod_urls = []
+            for u in _cs.load().get("cloud_sources", []):  # nur Quellen, die der Mac schon hochgeladen hat
+                try:
+                    urllib.request.urlopen(urllib.request.Request(str(u), method="HEAD"), timeout=30)
+                    vod_urls.append(str(u))
+                except Exception:
+                    print("Quellvideo noch nicht hochgeladen (Mac):", u, flush=True)
+            if _cs.load().get("cloud_sources") and not vod_urls:
+                report["warnings"].append("Quellvideos fehlen noch – einmal am Mac hochladen (mac_helper --upload-source)")
+                print("VOD-REPORT", json.dumps({"vods_found": 0, "published": 0, "note": "Quellen fehlen"}), flush=True)
+                return 0
         for u in vod_urls:  # direkte Links (YouTube usw.), Creator = erster freigegebener Kanal
             vods.append(url_vod(u, channels[0] if channels else ""))
         token = helix_token() if not vod_urls else ""

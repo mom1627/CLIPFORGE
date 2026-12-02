@@ -177,3 +177,8 @@ wird passend zur Kampagne erzeugt (`fix_captions`, Lacy → `#LACY`). Echtes Lö
 - **Lacy-Clips: 0–49 Aufrufe (7 Posts)** – vermutlich „nicht original“ (viele Clipper, gleiche Szenen) + 3 Posts in 30 min nachts.
   Nutzer gewarnt; Lacy nur mit eigenem Schnitt/Hook, einzeln, ≥2 h Abstand.
 - Kommentare weiter 0 → CTA auf Meinungs-Fragen umgestellt.
+
+## 13. Stand 02.12.2026
+- **APN und Marlon beendet** (Nutzer: weglassen) → `active: false`, nicht mehr in auto-campaigns.
+- App behält bis zu **40 Clips aus 72 h** (vorher 10/48 h: neue Clips wurden sofort wieder gelöscht) und sortiert **„Neueste zuerst“**.
+- Kampagnen mit `cloud_sources`: fehlende Quellvideos → Lauf endet ohne Fehler.
