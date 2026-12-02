@@ -224,6 +224,31 @@ def score_event(db_levels: list[float], end: int, window: int = 8) -> float:
     return round(peak - baseline, 2)
 
 
+def kick_vods(slug: str, hours: int, limit: int) -> list[str]:
+    """Neueste öffentliche Kick-Aufzeichnungen eines Kanals (offizielle Kick-Web-API) als yt-dlp-Links."""
+    req = urllib.request.Request(f"https://kick.com/api/v2/channels/{slug}/videos",
+                                 headers={"User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 14_0) AppleWebKit/537.36 "
+                                                        "(KHTML, like Gecko) Chrome/126 Safari/537.36",
+                                          "Accept": "application/json"})
+    with urllib.request.urlopen(req, timeout=30) as r:
+        rows = json.load(r)
+    cutoff = datetime.now(timezone.utc) - timedelta(hours=hours)
+    out = []
+    for v in rows:
+        try:
+            started = datetime.strptime(str(v.get("start_time") or v.get("created_at"))[:19], "%Y-%m-%d %H:%M:%S").replace(tzinfo=timezone.utc)
+        except ValueError:
+            continue
+        uuid = (v.get("video") or {}).get("uuid") or v.get("uuid")
+        if v.get("is_live") or not uuid or started < cutoff:
+            continue
+        out.append(f"https://kick.com/video/{uuid}")
+        if len(out) >= limit:
+            break
+    print(f"Kick {slug}: {len(out)} Aufzeichnungen", flush=True)
+    return out
+
+
 def file_vod(url: str, channel: str) -> dict:
     """Vom Mac hochgeladene Quelldatei (GitHub-Release 'sources'): Metadaten aus <name>.info.json daneben
     (YouTube-Titel, Dauer, Meistgesehen-Heatmap); Dauer notfalls per ffprobe."""
@@ -692,6 +717,15 @@ def main() -> int:
                 report["warnings"].append("Quellvideos fehlen noch – einmal am Mac hochladen (mac_helper --upload-source)")
                 print("VOD-REPORT", json.dumps({"vods_found": 0, "published": 0, "note": "Quellen fehlen"}), flush=True)
                 return 0
+        if not vod_urls:  # Kampagne mit Kick-Kanal (z. B. TJR): neueste Kick-Aufzeichnungen
+            import campaign as _ck
+            kick = ((_ck.load().get("sources") or {}).get("kick") or "").rstrip("/").split("/")[-1]
+            if kick:
+                try:
+                    vod_urls = kick_vods(kick, hours, vod_count)
+                except Exception as exc:
+                    report["warnings"].append("Kick nicht erreichbar: " + str(exc)[:120])
+                    print("Kick nicht erreichbar:", exc, flush=True)
         for u in vod_urls:  # direkte Links (YouTube usw.), Creator = erster freigegebener Kanal
             vods.append(url_vod(u, channels[0] if channels else ""))
         token = helix_token() if not vod_urls else ""
