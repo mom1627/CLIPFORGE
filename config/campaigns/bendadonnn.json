@@ -1,5 +1,5 @@
 {
-  "active": true,
+  "active": false,
   "name": "BenDaDonnn x Puffco GTA 6",
   "channels": [
     "bendadonnn"
@@ -41,5 +41,6 @@
     "roulette",
     "bet"
   ],
-  "rules": "Nur Bens Puffco-GTA-Stream; Puffco (Gerät/Jar/Shoutout) muss vorkommen; positiv; kein Glücksspiel; keine alten Posts; keine Bots"
+  "rules": "Nur Bens Puffco-GTA-Stream; Puffco (Gerät/Jar/Shoutout) muss vorkommen; positiv; kein Glücksspiel; keine alten Posts; keine Bots",
+  "ended": "2026-12-02 (Nutzer: nur noch beste Streamer-Clips)"
 }
