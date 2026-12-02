@@ -242,7 +242,9 @@ def kick_vods(slug: str, hours: int, limit: int) -> list[str]:
         uuid = (v.get("video") or {}).get("uuid") or v.get("uuid")
         if v.get("is_live") or not uuid or started < cutoff:
             continue
-        out.append(f"https://kick.com/video/{uuid}")
+        src = str(v.get("source") or "")
+        # yt-dlp kennt Kick-Aufzeichnungen als kick.com/<kanal>/videos/<uuid>; sonst direkter HLS-Stream
+        out.append(src if src.startswith("http") and ".m3u8" in src else f"https://kick.com/{slug}/videos/{uuid}")
         if len(out) >= limit:
             break
     print(f"Kick {slug}: {len(out)} Aufzeichnungen", flush=True)
