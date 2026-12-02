@@ -1,5 +1,5 @@
 {
-  "active": true,
+  "active": false,
   "name": "Lacy Pool (Reach, $30K + $5K X, bis 21.12.2026)",
   "channels": [
     "lacy"
@@ -26,5 +26,6 @@
     "Peak Lacy content 🔥"
   ],
   "base_tags": "#lacyclips #twitchclips #viral",
-  "keep": true
+  "keep": true,
+  "ended": "2026-12-02 (Kampagne vorbei)"
 }

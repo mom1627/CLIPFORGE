@@ -91,11 +91,11 @@ class BestOnlyTest(unittest.TestCase):
 
     def test_active_campaign_channel_gets_campaign_caption(self):
         import update_index
-        f = "lacy_20261008_155650.mp4"
-        idx = {f: {"file": f, "streamer": "lacy", "campaign": "", "caption": ""}}
+        f = "foltyn_20261008_155650.mp4"  # Foltyn-Kampagne ist noch aktiv
+        idx = {f: {"file": f, "streamer": "foltyn", "campaign": "", "caption": ""}}
         update_index.fix_captions(idx)
-        self.assertEqual(idx[f]["campaign"], "lacy")
-        self.assertIn("#Lacy", idx[f]["caption"])
+        self.assertEqual(idx[f]["campaign"], "foltyn")
+        self.assertIn("#Foltyn", idx[f]["caption"])
 
 
 if __name__ == "__main__":
