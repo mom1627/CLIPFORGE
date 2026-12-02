@@ -1,7 +1,52 @@
 {
- "updated": "2026-12-02T22:00:14+00:00",
+ "updated": "2026-12-02T22:34:41+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "WHAT THE FUCK?",
+   "quality": 6.07,
+   "file": "ohnepixel_20261201_172659.mp4",
+   "streamer": "ohnepixel",
+   "score": 25000.0,
+   "caption": "WHAT THE FUCK? – ohnePixel\n\nRate this 1-10 👇\n\n#gta6 #gtavi #viral #ohnepixel",
+   "source": "https://www.twitch.tv/videos/2946140806",
+   "added": "2026-12-02T22:33:54Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/ohnepixel_20261201_172659.mp4",
+   "bytes": 77531527,
+   "asset_updated": "2026-12-02T22:33:57Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796250854/upnzyy2burjurc88kqpx.mp4",
+   "campaign": ""
+  },
+  {
+   "hook": "Watch till the end",
+   "quality": 3.29,
+   "file": "ohnepixel_20261201_173038.mp4",
+   "streamer": "ohnepixel",
+   "score": 31000.0,
+   "caption": "Watch till the end – ohnePixel\n\nWho's wrong here? 👇\n\n#gta6 #gtavi #viral #ohnepixel",
+   "source": "https://www.twitch.tv/videos/2946140806",
+   "added": "2026-12-02T22:33:50Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/ohnepixel_20261201_173038.mp4",
+   "bytes": 79848189,
+   "asset_updated": "2026-12-02T22:33:53Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796250870/gnh7mtwoapd8ozfst2cx.mp4",
+   "campaign": ""
+  },
+  {
+   "hook": "Nobody saw this coming",
+   "quality": 3.32,
+   "file": "ohnepixel_20261202_153938.mp4",
+   "streamer": "ohnepixel",
+   "score": 50000.0,
+   "caption": "Nobody saw this coming – ohnePixel\n\nWho's wrong here? 👇\n\n#gta6 #gtavi #viral #ohnepixel",
+   "source": "https://www.twitch.tv/videos/2947078955",
+   "added": "2026-12-02T22:33:48Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/ohnepixel_20261202_153938.mp4",
+   "bytes": 27643787,
+   "asset_updated": "2026-12-02T22:33:49Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796250879/l2djtf9qocruxotbuoye.mp4",
+   "campaign": ""
+  },
   {
    "hook": "Wait for the ending",
    "quality": 3.2,
