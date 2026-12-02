@@ -189,9 +189,9 @@ def campaign_for(channel: str, game: str | None, mode: str) -> str:
     if mode != "auto":
         return mode
     ch = channel.lower()
-    if ch == "lacy":
-        return "lacy"
     import campaign
+    if ch == "lacy" and campaign.is_active("lacy"):
+        return "lacy"  # nur solange die Lacy-Kampagne läuft (beendet am 02.12.2026)
     if (game or "").strip().lower() == GTA and campaign.is_active("clipup"):
         return "clipup"  # nur solange die ClipUp-Kampagne läuft (beendet am 29.11.2026)
     return ""

@@ -96,7 +96,7 @@ if __name__ == "__main__":
 
 class LiveChoiceTest(unittest.TestCase):
     def test_campaign_auto(self):
-        self.assertEqual(monitor.campaign_for("lacy", "Grand Theft Auto VI", "auto"), "lacy")
+        self.assertEqual(monitor.campaign_for("lacy", "Grand Theft Auto VI", "auto"), "")  # Lacy-Kampagne beendet
         self.assertEqual(monitor.campaign_for("xqc", "Grand Theft Auto VI", "auto"), "")  # ClipUp beendet
         self.assertEqual(monitor.campaign_for("xqc", "Just Chatting", "auto"), "")
         self.assertEqual(monitor.campaign_for("xqc", "Just Chatting", "clipup"), "clipup")
@@ -125,5 +125,6 @@ class FreeChannelTest(unittest.TestCase):
         self.assertIsNone(monitor.pick_live(live, ["grand theft auto vi"], {}, 0.0, 600, set()))
 
     def test_free_channels_from_config(self):
-        self.assertIn("lacy", monitor.free_channels(["lacy", "xqc"]))
+        # Lacy-Kampagne beendet (02.12.2026): keine Sonderregel mehr, alle Streamer gleich
+        self.assertNotIn("lacy", monitor.free_channels(["lacy", "xqc"]))
         self.assertNotIn("xqc", monitor.free_channels(["lacy", "xqc"]))

@@ -1,4 +1,4 @@
-name: CLIPFORGE – Kampagnen automatisch (GTA ohne Logo + Lacy)
+name: CLIPFORGE – Beste Clips automatisch (alle 3 h, ohne Kampagne)
 # Startet regelmäßig vod-clips.yml für die Kampagnen. Schon geschnittene Clips werden übersprungen,
 # es entstehen also nur neue. GitHub kann geplante Läufe verzögern; mehrere Zeiten fangen das ab.
 on:
@@ -18,5 +18,5 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           REPO: ${{ github.repository }}
         run: |
-          gh workflow run vod-clips.yml -R "$REPO" -f campaign= -f hours=72 -f max_clips=6 -f title_filter=   # ClipUp beendet: ohne Logo
-          gh workflow run vod-clips.yml -R "$REPO" -f campaign=lacy -f hours=24 -f max_clips=4
+          # Keine Kampagnen mehr (ClipUp, Lacy, Marlon, APN beendet): einfach die besten Momente aller Streamer
+          gh workflow run vod-clips.yml -R "$REPO" -f campaign= -f hours=72 -f max_clips=8 -f title_filter=

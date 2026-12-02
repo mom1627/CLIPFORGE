@@ -182,3 +182,5 @@ wird passend zur Kampagne erzeugt (`fix_captions`, Lacy → `#LACY`). Echtes Lö
 - **APN und Marlon beendet** (Nutzer: weglassen) → `active: false`, nicht mehr in auto-campaigns.
 - App behält bis zu **40 Clips aus 72 h** (vorher 10/48 h: neue Clips wurden sofort wieder gelöscht) und sortiert **„Neueste zuerst“**.
 - Kampagnen mit `cloud_sources`: fehlende Quellvideos → Lauf endet ohne Fehler.
+- **Lacy-Kampagne beendet (02.12.)** → `active: false`. Es läuft KEINE Kampagne mehr: Monitor (alle Spiele + IRL) und
+  `auto-campaigns.yml` (alle 3 h, 8 Clips, ohne Kampagne) holen einfach die besten Streamer-Momente. Lacy bleibt als Streamer.
