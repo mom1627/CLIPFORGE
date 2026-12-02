@@ -1,5 +1,5 @@
 {
-  "active": true,
+  "active": false,
   "name": "Marlon x Whop ($1,700, Reach)",
   "channels": [
     "marlon"
@@ -28,5 +28,6 @@
   ],
   "cloud_sources": [
     "https://github.com/mom1627/CLIPFORGE/releases/download/sources/MgXKzk8u6ng.mp4"
-  ]
+  ],
+  "ended": "2026-12-02 (Nutzer: weglassen)"
 }

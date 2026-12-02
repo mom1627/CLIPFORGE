@@ -80,8 +80,8 @@
   <div class="sub" id="status">Lade Clips …</div>
   <div class="bar" id="filters" role="toolbar" aria-label="Filter"></div>
   <div class="bar" role="toolbar" aria-label="Sortierung">
-    <button class="chip" data-sort="best" aria-pressed="true">Beste zuerst</button>
-    <button class="chip" data-sort="new" aria-pressed="false">Neueste zuerst</button>
+    <button class="chip" data-sort="best" aria-pressed="false">Beste zuerst</button>
+    <button class="chip" data-sort="new" aria-pressed="true">Neueste zuerst</button>
     <button class="chip" id="showGone" aria-pressed="false">Gelöschte zeigen</button>
   </div>
 </header>
@@ -110,7 +110,7 @@ RULES.apn = { title: "Marco Penge x APN (Vyro)", items: ["Nur aus den zwei APN-Y
             "Beschreibung MUSS „Marco Penge“ und „APN“ nennen", "Aussagen im Kontext lassen, keine Produkt-Versprechen",
             "Nie sagen, APN habe Turniere gewinnen lassen", "APN-Branding nicht entfernen oder verändern"] };
 const LABEL = { "": "Ohne Kampagne", apn: "Marco Penge x APN", clipup: "ClipUp", dylanpage: "Dylan Page", lacy: "Lacy", marlon: "Marlon", foltyn: "Foltyn" };
-let clips = [], filter = "all", sort = "best", showGone = false;
+let clips = [], filter = "all", sort = "new", showGone = false;  // Neueste zuerst: neue Clips sofort oben
 // Auf diesem Gerät gemerkt: heruntergeladen / aus der Liste gelöscht (nur lokal, nichts wird bei GitHub gelöscht)
 function loadSet(k) { try { return new Set(JSON.parse(localStorage.getItem(k) || "[]")); } catch { return new Set(); } }
 function saveSet(k, set) { try { localStorage.setItem(k, JSON.stringify([...set])); } catch {} }
