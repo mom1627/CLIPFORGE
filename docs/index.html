@@ -109,7 +109,10 @@ const RULES = {
 RULES.apn = { title: "Marco Penge x APN (Vyro)", items: ["Nur aus den zwei APN-YouTube-Videos mit Marco Penge",
             "Beschreibung MUSS „Marco Penge“ und „APN“ nennen", "Aussagen im Kontext lassen, keine Produkt-Versprechen",
             "Nie sagen, APN habe Turniere gewinnen lassen", "APN-Branding nicht entfernen oder verändern"] };
-const LABEL = { "": "Ohne Kampagne", apn: "Marco Penge x APN", clipup: "ClipUp", dylanpage: "Dylan Page", lacy: "Lacy", marlon: "Marlon", foltyn: "Foltyn" };
+RULES.tjr = { title: "TJR ($0,65 / 1.000 Aufrufe)", items: ["Nur TikTok, Reels, Shorts; ab 5.000 Aufrufen, max. $500 pro Clip",
+            "TJR muss im Clip sein, #TJR in der Beschreibung", "Keine Logos, nichts Negatives, kein Hate-Farming",
+            "Publikum mind. 50 % USA/UK/CA/AU/NZ, Trading/Business-Nische", "Link innerhalb 30 min in Content Rewards einreichen"] };
+const LABEL = { "": "Ohne Kampagne", tjr: "TJR", apn: "Marco Penge x APN", clipup: "ClipUp", dylanpage: "Dylan Page", lacy: "Lacy", marlon: "Marlon", foltyn: "Foltyn" };
 let clips = [], filter = "all", sort = "new", showGone = false;  // Neueste zuerst: neue Clips sofort oben
 // Auf diesem Gerät gemerkt: heruntergeladen / aus der Liste gelöscht (nur lokal, nichts wird bei GitHub gelöscht)
 function loadSet(k) { try { return new Set(JSON.parse(localStorage.getItem(k) || "[]")); } catch { return new Set(); } }
