@@ -81,7 +81,11 @@ PUNCH = ("no way", "what the", "oh my god", "oh my gosh", "are you serious", "yo
          "i can't", "what?", "what!", "are you kidding", "help", "run", "oh no", "yo", "dead", "kill", "caught",
          "scared", "screaming", "lying", "worst", "best", "can't believe", "look at", "did you see", "hell",
          "what the fuck", "oh hell no", "i'm done", "no shot", "bruh", "i'm shaking", "that's crazy", "fight",
-         "police", "banned", "crying", "he did not", "she did not", "get out", "are you crazy", "ruined")
+         "police", "banned", "crying", "he did not", "she did not", "get out", "are you crazy", "ruined",
+         # Deutsch (Trymacs, Papaplatte, Monte …): sonst galten deutsche Clips immer als „langweilig“
+         "alter", "digga", "junge", "krass", "boah", "nein", "was zur", "was geht", "oh mein gott", "bruder",
+         "safe", "ehrlich", "hä", "warum", "wieso", "abgefahren", "geisteskrank", "unfassbar", "scheiße",
+         "lass mich", "hör auf", "auf keinen fall", "niemals", "ich kann nicht", "was machst du", "lol", "hilfe")
 FILLER = {"yeah", "yes", "okay", "ok", "um", "uh", "like", "so", "and", "the", "a", "i", "you", "it", "is", "that"}
 
 

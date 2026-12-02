@@ -41,7 +41,7 @@ on:
       min_fun:
         description: "Mindest-Reaktion im Clip (Sprechtempo + Reaktionswörter); höher = nur starke Reaktionen"
         required: false
-        default: "3"
+        default: "2.2"
         type: string
 
 permissions:
@@ -63,7 +63,8 @@ jobs:
       VOD_HOURS: ${{ inputs.hours || '96' }}
       MAX_CLIPS: ${{ inputs.max_clips || '7' }}
       TITLE_FILTER: ${{ inputs.title_filter || 'GTA' }}
-      MIN_FUN: ${{ inputs.min_fun || vars.MIN_FUN || '3' }}
+      MIN_FUN: ${{ inputs.min_fun || '2.2' }}
+      GAMEPLAY_MAX_FLAT: "0.40"
       VODS_PER_STREAMER: "2"
       VOD_ROTATE: ${{ github.event_name == 'workflow_dispatch' && inputs.streamers == '' && '1' || '0' }}
       SCAN_WINDOWS: "2"
