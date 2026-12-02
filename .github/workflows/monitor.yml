@@ -56,7 +56,8 @@ jobs:
       REQUIRE_FACECAM: "1"
       KEEP_BEST: ${{ vars.KEEP_BEST || '40' }}   # App zeigt bis zu 40 Clips (letzte 72 h); vorher 10 -> neue Clips wurden sofort wieder gelöscht
       KEEP_HOURS: "72"
-      MIN_FUN: ${{ vars.MIN_FUN || '3' }}   # nur Clips mit deutlicher Reaktion des Streamers
+      MIN_FUN: "2.2"   # fest (alte Variable MIN_FUN=4 verwarf fast alles)
+      GAMEPLAY_MAX_FLAT: "0.40"   # vorher 0.33: ohnePixel-Clips mit Overlays fielen durch
       STRICT_GAME: ${{ vars.STRICT_GAME || '' }}   # leer = alle Spiele + IRL (Nutzerwunsch 01.12.: Kanal wachsen lassen)
       MAX_CLIPS: ${{ inputs.max_clips || '12' }}
       CAPTIONS: "1"
