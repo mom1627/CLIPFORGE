@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-03T21:14:10+00:00",
+ "updated": "2026-12-03T21:19:18+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "Er hat es wirklich gesagt",
+   "quality": 2.73,
+   "game": "Clear the Snow",
+   "file": "clipforge_trymacs_20261203_211420.mp4",
+   "streamer": "trymacs",
+   "score": 5.51,
+   "caption": "Er hat es wirklich gesagt – Trymacs\n\nBe honest… 👇\n\n#trymacs",
+   "added": "2026-12-03T21:18:57Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_trymacs_20261203_211420.mp4",
+   "bytes": 72653681,
+   "asset_updated": "2026-12-03T21:19:01Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796332756/ilf6zqwtrv61nxts87bn.mp4",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "Das darf nicht wahr sein",
    "quality": 2.49,
