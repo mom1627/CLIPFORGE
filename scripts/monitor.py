@@ -64,8 +64,48 @@ def per_second_db(path: Path) -> list[float]:
     return out
 
 
+KICK_UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 14_0) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126 Safari/537.36"
+KICK_URLS: dict = {}  # Kick-Kanal -> aktueller HLS-Link (playback_url) des Livestreams
+
+
+def kick_channels() -> list[str]:
+    """Kick-Streamer (z. B. TJR) – der Agent prüft sie zusätzlich zu Twitch."""
+    return [c.strip().lower() for c in os.getenv("KICK_CHANNELS", "tjr").split(",") if c.strip()]
+
+
+def kick_live(slugs: list[str]) -> dict:
+    """Wer davon ist gerade auf Kick live? -> {kanal: {viewers, game, kick: True}} (offizielle Kick-Web-API)."""
+    import urllib.request
+    out = {}
+    for slug in slugs:
+        try:
+            req = urllib.request.Request(f"https://kick.com/api/v2/channels/{slug}",
+                                         headers={"User-Agent": KICK_UA, "Accept": "application/json"})
+            with urllib.request.urlopen(req, timeout=20) as r:
+                d = json.load(r)
+        except Exception as exc:  # Kick nicht erreichbar: Twitch läuft normal weiter
+            print(f"Kick {slug}: nicht abrufbar ({exc})", flush=True)
+            continue
+        ls = d.get("livestream") or {}
+        url = d.get("playback_url") or ""
+        if ls and ls.get("is_live", True) and url:
+            cats = ls.get("categories") or []
+            game = (cats[0].get("name") if cats and isinstance(cats[0], dict) else "") or "Just Chatting"
+            out[slug] = {"viewers": int(ls.get("viewer_count") or 0), "game": game, "kick": True}
+            KICK_URLS[slug] = url
+    return out
+
+
 def start_recorder(channel: str, folder: Path):
     folder.mkdir(parents=True, exist_ok=True)
+    if channel in KICK_URLS:  # Kick: HLS-Livestream direkt mit FFmpeg mitschneiden
+        ff = subprocess.Popen(["ffmpeg", "-hide_banner", "-loglevel", "error", "-y", "-user_agent", KICK_UA,
+                               "-reconnect", "1", "-reconnect_streamed", "1", "-reconnect_delay_max", "10",
+                               "-i", KICK_URLS[channel], "-map", "0:v:0", "-map", "0:a?", "-c", "copy",
+                               "-f", "segment", "-segment_time", str(SEG), "-reset_timestamps", "1",
+                               str(folder / "seg_%05d.ts")],
+                              stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, start_new_session=True)
+        return ff, ff
     src = subprocess.Popen(["streamlink", "--stdout", "--retry-open", "1", "--twitch-disable-ads",
                             f"https://www.twitch.tv/{channel}", "best"],
                            stdout=subprocess.PIPE, stderr=subprocess.DEVNULL, start_new_session=True)
@@ -192,6 +232,8 @@ def campaign_for(channel: str, game: str | None, mode: str) -> str:
     import campaign
     if ch == "lacy" and campaign.is_active("lacy"):
         return "lacy"  # nur solange die Lacy-Kampagne läuft (beendet am 02.12.2026)
+    if ch != "clipup" and campaign.is_active(ch) and not campaign.raw(ch).get("game"):
+        return ch  # Creator mit eigener laufender Kampagne (z. B. TJR auf Kick) -> deren Hashtags/Regeln
     if (game or "").strip().lower() == GTA and campaign.is_active("clipup"):
         return "clipup"  # nur solange die ClipUp-Kampagne läuft (beendet am 29.11.2026)
     return ""
@@ -206,7 +248,7 @@ def game_ok(game: str | None, allowed: list[str]) -> bool:
 
 def still_in_game(channel: str, allowed: list[str], free: set | None = None) -> bool:
     """Direkt vor dem Schnitt: spielt der Streamer noch das erlaubte Spiel? (Kategorie-Wechsel abfangen)"""
-    if channel in (free or set()):
+    if channel in (free or set()) or channel in KICK_URLS:
         return True
     info = lc.live_streams([channel])
     if info is None:  # API nicht erreichbar: nur ohne festes Spiel weitermachen
@@ -295,7 +337,7 @@ def main() -> int:
             allowed = [campaign.game().lower()]
         camp = campaign.channels()  # Kampagnen-Creator zuerst (bei Kampagne mit festen Creatorn nur diese)
         channels = [c for c in (camp or lc.channels()) if c not in campaign.excluded()]
-    free = free_channels(channels)
+    free = free_channels(channels) | set(kick_channels())  # Kick-Streamer (TJR): jede Kategorie
     print("Überwache:", ", ".join(channels), "| jedes Spiel:", ", ".join(sorted(free)) or "-", flush=True)
     last_seen: dict = {}
     report = {"started": datetime.now(timezone.utc).isoformat(), "sessions": [], "clips": []}
@@ -304,6 +346,9 @@ def main() -> int:
         kick_vod_search(time.time())
         live, game = None, None
         info = lc.live_streams(channels)
+        kick = kick_live(kick_channels())
+        if kick:
+            info = {**(info or {}), **kick}
         if info is not None:
             print("Live jetzt:", ", ".join(f"{c} ({v['viewers']}, {v['game']})" for c, v in
                                          sorted(info.items(), key=lambda x: -x[1]["viewers"])) or "keiner", flush=True)
@@ -316,7 +361,7 @@ def main() -> int:
                     if not game_ok(g, allowed):
                         continue
                     live, game = c, g; break
-        if live and not lc.available(live):  # Helix sagt live, Stream aber nicht abrufbar -> nächsten nehmen
+        if live and live not in kick and not lc.available(live):  # Helix sagt live, Stream aber nicht abrufbar -> nächsten nehmen
             last_seen[live] = time.time(); live = None
         if not live:
             print("Kein freigegebener Streamer live/passend. Warte 60 s.", flush=True)
@@ -352,7 +397,7 @@ def main() -> int:
                             print(f"{live} spielt nicht mehr {strict or 'ein erlaubtes Spiel'} – kein Clip, Wechsel.", flush=True)
                             session_end = 0
                             break
-                        irl = is_irl(game)
+                        irl = is_irl(game) or live in kick  # Kick (TJR, Trading): Vollbild, keine Gameplay-Prüfung
                         mp4 = build_clip(folder, end, pre, post, out, live, irl=irl)
                         if mp4:
                             if os.getenv("CAPTIONS", "1") == "1":
