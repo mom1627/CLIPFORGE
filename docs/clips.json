@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-03T21:19:18+00:00",
+ "updated": "2026-12-03T21:24:44+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "Damit hat Trymacs alles zerstört",
+   "quality": 3.68,
+   "game": "Clear the Snow",
+   "file": "clipforge_trymacs_20261203_211927.mp4",
+   "streamer": "trymacs",
+   "score": 6.23,
+   "caption": "Damit hat Trymacs alles zerstört\n\nWho's wrong here? 👇\n\n#trymacs",
+   "added": "2026-12-03T21:24:21Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_trymacs_20261203_211927.mp4",
+   "bytes": 78529970,
+   "asset_updated": "2026-12-03T21:24:25Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796333082/l1nh2qal0xgypu0mre3n.mp4",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "Er hat es wirklich gesagt",
    "quality": 2.73,
