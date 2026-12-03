@@ -1,7 +1,52 @@
 {
- "updated": "2026-12-03T07:32:58+00:00",
+ "updated": "2026-12-03T10:37:22+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "Did Hasan go too far?",
+   "quality": 3.57,
+   "file": "hasanabi_20261202_023009.mp4",
+   "streamer": "hasanabi",
+   "score": 27500.0,
+   "caption": "Did Hasan go too far?\n\nTag someone who would do this\n\n#gta6 #gtavi #viral #hasanabi",
+   "source": "https://www.twitch.tv/videos/2946378346",
+   "added": "2026-12-03T10:36:44Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/hasanabi_20261202_023009.mp4",
+   "bytes": 49107427,
+   "asset_updated": "2026-12-03T10:36:45Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796294215/ibcxpziyp5y5sqg1jcdx.mp4",
+   "campaign": ""
+  },
+  {
+   "hook": "I'LL CHECK OFF STREAM BRO",
+   "quality": 5.44,
+   "file": "ohnepixel_20261202_185002.mp4",
+   "streamer": "ohnepixel",
+   "score": 31000.0,
+   "caption": "I'LL CHECK OFF STREAM BRO – ohnePixel\n\nWho's wrong here? 👇\n\n#gta6 #gtavi #viral #ohnepixel",
+   "source": "https://www.twitch.tv/videos/2947078955",
+   "added": "2026-12-03T10:36:40Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/ohnepixel_20261202_185002.mp4",
+   "bytes": 87048076,
+   "asset_updated": "2026-12-03T10:36:43Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796294227/i7qvofyorlhemkltoh7s.mp4",
+   "campaign": ""
+  },
+  {
+   "hook": "Did ohnePixel go too far?",
+   "quality": 2.25,
+   "file": "ohnepixel_20261202_193738.mp4",
+   "streamer": "ohnepixel",
+   "score": 46000.0,
+   "caption": "Did ohnePixel go too far?\n\nBe honest… 👇\n\n#gta6 #gtavi #viral #ohnepixel",
+   "source": "https://www.twitch.tv/videos/2947078955",
+   "added": "2026-12-03T10:36:37Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/ohnepixel_20261202_193738.mp4",
+   "bytes": 53498353,
+   "asset_updated": "2026-12-03T10:36:39Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796294239/ppapwqkdkgdnont393bt.mp4",
+   "campaign": ""
+  },
   {
    "hook": "Nobody saw this coming",
    "quality": 2.73,
