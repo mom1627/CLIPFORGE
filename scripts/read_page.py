@@ -24,20 +24,25 @@ def youtube(url: str, n: int) -> None:
 
 def page(url: str, n: int) -> None:
     from playwright.sync_api import sync_playwright
-    jsons = []
+    jsons, streams = [], []
     with sync_playwright() as p:
         b = p.chromium.launch()
         pg = b.new_page(viewport={"width": 1280, "height": 2000},
                         user_agent="Mozilla/5.0 (Macintosh; Intel Mac OS X 14_0) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126 Safari/537.36")
 
         def on_resp(resp):
+            if ".m3u8" in resp.url and resp.url not in streams:  # Videolinks (z. B. Kick-Aufzeichnung)
+                streams.append(resp.url)
             try:
                 if "json" in (resp.headers.get("content-type") or "") and len(jsons) < 30:
                     jsons.append((resp.url, resp.text()[:6000]))
             except Exception:
                 pass
         pg.on("response", on_resp)
-        pg.goto(url, wait_until="networkidle", timeout=60000)
+        try:
+            pg.goto(url, wait_until="networkidle", timeout=60000)
+        except Exception:  # Videoseiten werden nie "still" – Inhalt ist trotzdem da
+            pass
         pg.wait_for_timeout(4000)
         for sel in ("text=Requirements", "text=Rules", "text=Read more", "text=Show more"):
             try:
@@ -50,6 +55,8 @@ def page(url: str, n: int) -> None:
         b.close()
     print(f"=== SEITE {n}: {url} ===\n{text[:15000]}", flush=True)
     print(f"=== LINKS {n} ===\n" + "\n".join(links[:80]), flush=True)
+    for u in streams[:10]:
+        print(f"=== STREAM {u}", flush=True)
     for u, t in jsons:
         print(f"=== JSON {u} ===\n{t}", flush=True)
 
