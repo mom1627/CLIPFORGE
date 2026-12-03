@@ -105,3 +105,41 @@ def find(src: Path, start: float = 0.0, length: float = 60.0, detect=None) -> li
             return cam_from_faces(faces(imgs, detect))
         except ImportError:
             return None
+
+
+def crop_x_from_faces(per_frame, src_aspect: float = 16 / 9, out_aspect: float = 9 / 16) -> float | None:
+    """CROP_X (0..1) für das Vollbild-Hochformat, damit das größte Gesicht (der Streamer) mittig sitzt.
+    Median der Gesichtsmitten über alle Bilder; None, wenn kein Gesicht gefunden wurde."""
+    xs = []
+    for boxes in per_frame:
+        if boxes:
+            x, _y, w, _h = max(boxes, key=lambda b: b[2] * b[3])
+            xs.append(x + w / 2)
+    if not xs:
+        return None
+    xs.sort()
+    fx = xs[len(xs) // 2]
+    win = out_aspect / src_aspect  # sichtbarer Anteil der Bildbreite (16:9 -> 9:16 ≈ 0.316)
+    if win >= 1:
+        return 0.5
+    return round(min(1.0, max(0.0, (fx - win / 2) / (1 - win))), 3)
+
+
+def fill_crop_x(src: Path, start: float = 0.0, length: float = 60.0, detect=None) -> float | None:
+    """Wie find(), aber für Layout 'fill': wohin der 9:16-Ausschnitt geschoben werden muss."""
+    if detect is None:
+        try:
+            import cv2  # noqa: F401
+            detect = detect_cv
+        except ImportError:
+            return None
+    with tempfile.TemporaryDirectory(prefix="fx_") as t:
+        imgs = frames(src, Path(t), start, length)
+        if not imgs:
+            return None
+        try:
+            from PIL import Image
+            W, H = Image.open(imgs[0]).size
+            return crop_x_from_faces(faces(imgs, detect), W / H)
+        except ImportError:
+            return None
