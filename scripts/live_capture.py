@@ -218,7 +218,14 @@ def render_vertical(source: Path, dest: Path, start: float, clip_seconds: int, d
         )
     else:  # 'fill': echtes Vollbild-Hochformat, Bild wird auf 9:16 zugeschnitten (CROP_X 0..1 = Ausschnitt links..rechts)
         cx = min(1.0, max(0.0, float(os.getenv("CROP_X", "0.5") or 0.5)))
-        filt = (f"[0:v]scale=-2:{height}:flags=lanczos,crop={width}:{height}:(iw-{width})*{cx}:0,"
+        xexpr = str(cx)
+        path = [p.split(":") for p in os.getenv("CROP_PATH", "").split(";") if ":" in p]
+        if len(path) > 1:  # Sprecher-Schnitt: harte Schnitte zwischen den Personen
+            xexpr = str(min(1.0, max(0.0, float(path[-1][1]))))
+            for s_, x_ in reversed(path[:-1]):
+                nxt = path[path.index([s_, x_]) + 1][0]
+                xexpr = f"if(lt(t,{float(nxt)}),{min(1.0, max(0.0, float(x_)))},{xexpr})"
+        filt = (f"[0:v]scale=-2:{height}:flags=lanczos,crop={width}:{height}:'(iw-{width})*{xexpr}':0,"
                 "format=yuv420p,tpad=stop_mode=clone:stop_duration=2[v]")
     cmd = ["ffmpeg", "-hide_banner", "-loglevel", "error", "-y", "-ss", str(start),
            "-i", str(source), "-t", str(min(clip_seconds, duration - start)),
