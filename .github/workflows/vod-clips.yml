@@ -24,7 +24,7 @@ on:
         default: ""
         type: string
       vod_url:
-        description: "Direkter Link zur Aufzeichnung (z. B. YouTube); leer = Twitch-VODs der Streamer"
+        description: "Video-URL oder direkter MP4-Link (z. B. GitHub-Release-Asset); leer = Twitch-VODs der Streamer"
         required: false
         default: ""
         type: string
@@ -109,7 +109,11 @@ jobs:
       - name: Voraussetzungen und Abgrenzung pruefen
         run: |
           test -n "$APPROVED_CHANNELS" || test -n "$CAMPAIGN" || { echo "::error::GitHub-Variable APPROVED_CHANNELS fehlt. Nur freigegebene Twitch-Kanaele duerfen verarbeitet werden."; exit 1; }
-          test -n "$TWITCH_CLIENT_ID" && test -n "$TWITCH_CLIENT_SECRET" || { echo "::error::Twitch-Helix-Secrets TWITCH_CLIENT_ID und TWITCH_CLIENT_SECRET fehlen."; exit 1; }
+          if [ -z "$VOD_URL" ]; then
+            test -n "$TWITCH_CLIENT_ID" && test -n "$TWITCH_CLIENT_SECRET" || { echo "::error::Für automatische Twitch-VOD-Suche fehlen TWITCH_CLIENT_ID und TWITCH_CLIENT_SECRET. Bei einer direkten Video-/MP4-URL sind diese Secrets nicht erforderlich."; exit 1; }
+          else
+            echo "Direkte Videoquelle angegeben: Twitch-Helix-Secrets werden für diesen Lauf nicht benötigt."
+          fi
           echo "Nur oeffentliche VODs; keine Umgehung von Login, Abo oder geloeschten Videos."
       - name: FFmpeg, yt-dlp und faster-whisper installieren
         run: |
