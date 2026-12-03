@@ -1,7 +1,22 @@
 {
- "updated": "2026-12-03T13:05:04+00:00",
+ "updated": "2026-12-03T16:03:34+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "This went way too far",
+   "quality": 2.51,
+   "file": "hasanabi_20261202_003939.mp4",
+   "streamer": "hasanabi",
+   "score": 23000.0,
+   "caption": "This went way too far – Hasan\n\nWould you forgive him? 👇\n\n#gta6 #gtavi #viral #hasanabi",
+   "source": "https://www.twitch.tv/videos/2946378346",
+   "added": "2026-12-03T16:03:20Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/hasanabi_20261202_003939.mp4",
+   "bytes": 53719213,
+   "asset_updated": "2026-12-03T16:03:22Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796313812/bavqbdooemjod88i1vjd.mp4",
+   "campaign": ""
+  },
   {
    "hook": "Hasan was NOT ready",
    "quality": 3.6,
