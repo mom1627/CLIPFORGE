@@ -43,6 +43,11 @@ on:
         required: false
         default: "2.2"
         type: string
+      starts:
+        description: "Feste Startzeiten in Sekunden (z. B. 345,765,1165) – schneidet genau diese 60-s-Abschnitte"
+        required: false
+        default: ""
+        type: string
 
 permissions:
   contents: write
@@ -64,6 +69,7 @@ jobs:
       MAX_CLIPS: ${{ inputs.max_clips || '7' }}
       TITLE_FILTER: ${{ inputs.title_filter || 'GTA' }}
       MIN_FUN: ${{ inputs.min_fun || '2.2' }}
+      VOD_STARTS: ${{ inputs.starts || '' }}
       GAMEPLAY_MAX_FLAT: "0.40"
       VODS_PER_STREAMER: "2"
       VOD_ROTATE: ${{ github.event_name == 'workflow_dispatch' && inputs.streamers == '' && '1' || '0' }}

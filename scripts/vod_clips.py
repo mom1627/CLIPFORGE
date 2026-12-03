@@ -805,6 +805,12 @@ def main() -> int:
                 if time.monotonic() - started > 30 * 60:
                     report["warnings"].append("Zeitbudget erreicht: weitere VODs ausgelassen")
                     break
+                fixed = [int(x) for x in re.split(r"[ ,;]+", os.getenv("VOD_STARTS", "").strip()) if x.isdigit()]
+                if fixed:  # vom Nutzer vorgegebene Startzeiten (Sekunden): genau diese Abschnitte schneiden
+                    for i, st in enumerate(fixed):
+                        if st + 60 <= vod["duration"]:
+                            candidates.append(Candidate(vod["channel"], vod["id"], st, st + 30, 10.0 - i * 0.1, 0.0, 0.0, vod["title"]))
+                    continue
                 if vod.get("kick_clip"):  # Kick-Clip = schon ein Highlight; der Moment liegt meist am Ende
                     start = max(0, vod["duration"] - 60)
                     candidates.append(Candidate(vod["channel"], vod["id"], start, vod["duration"] - 3,
@@ -862,7 +868,7 @@ def main() -> int:
                     kept.append(c)
                 candidates = kept
             skip_start = bounded_int("VOD_SKIP_START", 900, 0, 7200)  # Stream-Anfang (Einrichtung, Dashboard) auslassen
-            candidates = [c for c in candidates if c.start_s >= skip_start or by_id[c.vod_id].get("kick_clip")]
+            candidates = [c for c in candidates if c.start_s >= skip_start or by_id[c.vod_id].get("kick_clip") or os.getenv("VOD_STARTS")]
             existing = existing_clip_names()  # schon vorhandene/ausgeblendete Clips nicht erneut schneiden
             candidates = [c for c in candidates if clip_filename(c, by_id[c.vod_id]) not in existing]
             # Mehr Kandidaten als Ziel-Clips prüfen: viele fallen durch (Reaktion, Gameplay, Webcam);
