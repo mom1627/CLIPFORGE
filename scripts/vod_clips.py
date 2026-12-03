@@ -526,11 +526,12 @@ def produce(candidate: Candidate, vod: dict, folder: Path, cams: dict) -> dict:
         if layout == "fill" and not os.getenv("CROP_X_FIXED"):  # Streamer mittig statt fester Bildmitte
             import facecam
             try:
-                cx = facecam.fill_crop_x(source, offset, 60)
+                path = facecam.fill_crop_path(source, offset, 60)
             except Exception as e:
-                cx = None; print("CROP_X Fehler:", e, flush=True)
-            os.environ["CROP_X"] = str(cx if cx is not None else 0.5)
-            print("CROP_X", filename, cx, flush=True)
+                path = None; print("CROP_X Fehler:", e, flush=True)
+            os.environ["CROP_X"] = str(path[0][1] if path else 0.5)
+            os.environ["CROP_PATH"] = facecam.crop_path_env(path) if path and len(path) > 1 else ""
+            print("CROP_X", filename, path, flush=True)
         if box is None and layout == "split":
             import facecam
             box = facecam.find(source, offset, 60)

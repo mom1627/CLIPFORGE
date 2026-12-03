@@ -143,3 +143,115 @@ def fill_crop_x(src: Path, start: float = 0.0, length: float = 60.0, detect=None
             return crop_x_from_faces(faces(imgs, detect), W / H)
         except ImportError:
             return None
+
+
+# --- Sprecher-Schnitt: Ausschnitt springt zu der Person, die gerade redet (Mundbewegung) ---
+SPK_FPS = float(os.getenv("SPEAKER_FPS", "4"))
+SPK_MIN_SHOT = float(os.getenv("SPEAKER_MIN_SHOT", "1.5"))  # kürzere Einstellungen = Zappeln
+
+
+def _tracks(per_frame, tol: float = 0.08) -> list[float]:
+    """Feste Sitzpositionen (x-Mitte) der Personen: Gesichter, die in vielen Bildern an derselben Stelle sind."""
+    centers = []
+    for boxes in per_frame:
+        for x, _y, w, _h in boxes:
+            centers.append(x + w / 2)
+    centers.sort()
+    groups: list[list[float]] = []
+    for c in centers:
+        if groups and c - groups[-1][-1] <= tol:
+            groups[-1].append(c)
+        else:
+            groups.append([c])
+    need = max(2, len(per_frame) // 6)  # Person in mind. ~1/6 der Bilder
+    return [sum(g) / len(g) for g in groups if len(g) >= need]
+
+
+def speaker_segments(activity: list[list[float]], times: list[float], min_shot: float = SPK_MIN_SHOT) -> list[tuple[float, int]]:
+    """activity[i][k] = Mundbewegung von Person k im Bild i. Liefert [(start_s, person)], geglättet."""
+    if not activity:
+        return []
+    raw = []
+    win = max(1, int(round(SPK_FPS)))  # 1-s-Fenster
+    for i in range(0, len(activity), win):
+        chunk = activity[i:i + win]
+        sums = [sum(r[k] for r in chunk) for k in range(len(chunk[0]))]
+        best = max(range(len(sums)), key=lambda k: sums[k])
+        raw.append((times[i], best if sums[best] > 0 else None))
+    segs: list[tuple[float, int]] = []
+    for t, k in raw:
+        if k is None:
+            continue
+        if not segs:
+            segs.append((0.0, k))
+        elif k != segs[-1][1]:
+            segs.append((t, k))
+    # zu kurze Einstellungen der vorherigen zuschlagen
+    out: list[tuple[float, int]] = []
+    end = times[-1] + 1 / SPK_FPS
+    for i, (t, k) in enumerate(segs):
+        nxt = segs[i + 1][0] if i + 1 < len(segs) else end
+        if out and nxt - t < min_shot:
+            continue
+        if out and out[-1][1] == k:
+            continue
+        out.append((t, k))
+    return out
+
+
+def _mouth_motion(prev, cur, box, W, H) -> float:
+    """Bewegung im Mundbereich minus Bewegung im Augenbereich (Kopfbewegung herausrechnen)."""
+    import numpy as np
+    x, y, w, h = box
+    x0, x1 = int(x * W), int((x + w) * W)
+    m0, m1 = int((y + h * 0.62) * H), int(min(1.0, y + h * 1.05) * H)
+    e0, e1 = int((y + h * 0.2) * H), int((y + h * 0.45) * H)
+    if x1 - x0 < 4 or m1 - m0 < 3 or e1 - e0 < 3:
+        return 0.0
+    d = np.abs(cur.astype(np.int16) - prev.astype(np.int16))
+    return max(0.0, float(d[m0:m1, x0:x1].mean()) - float(d[e0:e1, x0:x1].mean()))
+
+
+def fill_crop_path(src: Path, start: float = 0.0, length: float = 60.0) -> list[tuple[float, float]] | None:
+    """[(start_s, crop_x)] für Layout 'fill'. Eine Person -> ein Eintrag; mehrere -> Schnitt auf den Sprecher."""
+    try:
+        import cv2
+    except ImportError:
+        return None
+    with tempfile.TemporaryDirectory(prefix="sp_") as t:
+        subprocess.run(["ffmpeg", "-hide_banner", "-loglevel", "error", "-y", "-ss", str(start), "-t", str(length),
+                        "-i", str(src), "-vf", f"fps={SPK_FPS},scale=960:-2", str(Path(t) / "s_%04d.jpg")],
+                       check=False, timeout=300)
+        imgs = sorted(Path(t).glob("s_*.jpg"))
+        if not imgs:
+            return None
+        per = faces(imgs, detect_cv)
+        gray = [cv2.cvtColor(cv2.imread(str(p)), cv2.COLOR_BGR2GRAY) for p in imgs]
+    H, W = gray[0].shape
+    tracks = _tracks(per)
+    if len(tracks) <= 1:
+        cx = crop_x_from_faces(per, W / H)
+        return None if cx is None else [(0.0, cx)]
+    win = (9 / 16) / (W / H)
+    to_cx = lambda fx: round(min(1.0, max(0.0, (fx - win / 2) / (1 - win))), 3)
+    activity, times = [], []
+    last_box = [None] * len(tracks)
+    for i in range(1, len(gray)):
+        row = [0.0] * len(tracks)
+        for b in per[i]:
+            k = min(range(len(tracks)), key=lambda j: abs(tracks[j] - (b[0] + b[2] / 2)))
+            if abs(tracks[k] - (b[0] + b[2] / 2)) <= 0.1:
+                last_box[k] = b
+        for k, b in enumerate(last_box):
+            if b is not None:
+                row[k] = _mouth_motion(gray[i - 1], gray[i], b, W, H)
+        activity.append(row)
+        times.append(i / SPK_FPS)
+    segs = speaker_segments(activity, times)
+    if not segs:
+        return [(0.0, to_cx(tracks[0]))]
+    return [(round(s, 2), to_cx(tracks[k])) for s, k in segs]
+
+
+def crop_path_env(path) -> str:
+    return ";".join(f"{s}:{x}" for s, x in path)

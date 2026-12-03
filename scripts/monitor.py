@@ -181,10 +181,11 @@ def build_clip(folder: Path, end_s: int, pre: int, post: int, dest_dir: Path, ch
     if irl:  # IRL: keine Webcam-Box, ganzes Bild als Hochformat
         try:  # Ausschnitt auf den Streamer schieben (sonst nur halb im Bild)
             import facecam
-            cx = facecam.fill_crop_x(joined, float(off), length)
-            os.environ["CROP_X"] = str(cx if cx is not None else 0.5)
+            path = facecam.fill_crop_path(joined, float(off), length)
+            os.environ["CROP_X"] = str(path[0][1] if path else 0.5)
+            os.environ["CROP_PATH"] = facecam.crop_path_env(path) if path and len(path) > 1 else ""
         except Exception:
-            os.environ["CROP_X"] = "0.5"
+            os.environ["CROP_X"] = "0.5"; os.environ["CROP_PATH"] = ""
         lc.render_vertical(joined, dest, float(off), length, off + length + 5, fit="fill")
         joined.unlink(missing_ok=True)
         return dest
