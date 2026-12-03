@@ -523,6 +523,14 @@ def produce(candidate: Candidate, vod: dict, folder: Path, cams: dict) -> dict:
                     print("IRL-Kapitel:", here, "-> Vollbild", flush=True)
             except Exception:
                 pass
+        if layout == "fill" and not os.getenv("CROP_X_FIXED"):  # Streamer mittig statt fester Bildmitte
+            import facecam
+            try:
+                cx = facecam.fill_crop_x(source, offset, 60)
+            except Exception as e:
+                cx = None; print("CROP_X Fehler:", e, flush=True)
+            os.environ["CROP_X"] = str(cx if cx is not None else 0.5)
+            print("CROP_X", filename, cx, flush=True)
         if box is None and layout == "split":
             import facecam
             box = facecam.find(source, offset, 60)
