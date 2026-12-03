@@ -850,7 +850,7 @@ def main() -> int:
                     kept.append(c)
                 candidates = kept
             skip_start = bounded_int("VOD_SKIP_START", 900, 0, 7200)  # Stream-Anfang (Einrichtung, Dashboard) auslassen
-            candidates = [c for c in candidates if c.start_s >= skip_start]
+            candidates = [c for c in candidates if c.start_s >= skip_start or by_id[c.vod_id].get("kick_clip")]
             existing = existing_clip_names()  # schon vorhandene/ausgeblendete Clips nicht erneut schneiden
             candidates = [c for c in candidates if clip_filename(c, by_id[c.vod_id]) not in existing]
             # Mehr Kandidaten als Ziel-Clips prüfen: viele fallen durch (Reaktion, Gameplay, Webcam);
