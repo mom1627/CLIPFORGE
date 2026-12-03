@@ -1,7 +1,52 @@
 {
- "updated": "2026-12-03T02:54:09+00:00",
+ "updated": "2026-12-03T05:01:35+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "Should Hasan get banned for this?",
+   "quality": 3.39,
+   "file": "hasanabi_20261202_212156.mp4",
+   "streamer": "hasanabi",
+   "score": 25500.0,
+   "caption": "Should Hasan get banned for this?\n\nRate this 1-10 👇\n\n#gta6 #gtavi #viral #hasanabi",
+   "source": "https://www.twitch.tv/videos/2947320566",
+   "added": "2026-12-03T05:01:00Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/hasanabi_20261202_212156.mp4",
+   "bytes": 31785851,
+   "asset_updated": "2026-12-03T05:01:01Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796274071/ryy8p077vd6c1orgwl6r.mp4",
+   "campaign": ""
+  },
+  {
+   "hook": "ohnePixel was NOT ready",
+   "quality": 3.63,
+   "file": "ohnepixel_20261201_145454.mp4",
+   "streamer": "ohnepixel",
+   "score": 26500.0,
+   "caption": "ohnePixel was NOT ready\n\nWould you forgive him? 👇\n\n#gta6 #gtavi #viral #ohnepixel",
+   "source": "https://www.twitch.tv/videos/2946140806",
+   "added": "2026-12-03T05:00:58Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/ohnepixel_20261201_145454.mp4",
+   "bytes": 46129252,
+   "asset_updated": "2026-12-03T05:00:59Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796274080/mwxzcha3xk947gunha3w.mp4",
+   "campaign": ""
+  },
+  {
+   "hook": "Warte bis zum Ende",
+   "quality": 4.24,
+   "file": "ohnepixel_20261201_152632.mp4",
+   "streamer": "ohnepixel",
+   "score": 32000.0,
+   "caption": "Warte bis zum Ende – ohnePixel\n\nType 🔥 if you saw it coming\n\n#gta6 #gtavi #viral #ohnepixel",
+   "source": "https://www.twitch.tv/videos/2946140806",
+   "added": "2026-12-03T05:00:54Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/ohnepixel_20261201_152632.mp4",
+   "bytes": 92096527,
+   "asset_updated": "2026-12-03T05:00:57Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796274093/hvyv0pezhcrtz6mlgnof.mp4",
+   "campaign": ""
+  },
   {
    "file": "tjr_20261130_152021.mp4",
    "streamer": "tjr",
