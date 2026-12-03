@@ -243,11 +243,48 @@ def kick_vods(slug: str, hours: int, limit: int) -> list[str]:
         if v.get("is_live") or not uuid or started < cutoff:
             continue
         src = str(v.get("source") or "")
-        # yt-dlp kennt Kick-Aufzeichnungen als kick.com/<kanal>/videos/<uuid>; sonst direkter HLS-Stream
-        out.append(src if src.startswith("http") and ".m3u8" in src else f"https://kick.com/{slug}/videos/{uuid}")
+        if not (src.startswith("http") and ".m3u8" in src):
+            continue  # Aufzeichnung nicht öffentlich (Kick gibt keinen Videolink) -> öffentliche Clips nutzen
+        out.append(src)
         if len(out) >= limit:
             break
     print(f"Kick {slug}: {len(out)} Aufzeichnungen", flush=True)
+    return out
+
+
+NO_GO = ("blackjack", "slots", "slot ", "casino", "stake", "gambl", "roulette", "n word", "n-word", "nword")
+
+
+def kick_clips(slug: str, hours: int, limit: int, min_dur: int = 60) -> list[dict]:
+    """Öffentliche Kick-Clips eines Kanals (offizielle Kick-Web-API), mind. 60 s lang, ohne Glücksspiel/Beleidigung.
+    Zuschauer-Clips aus den letzten Streams = schon vorgefilterte Highlights; daraus schneiden wir genau 60 s."""
+    req = urllib.request.Request(f"https://kick.com/api/v2/channels/{slug}/clips?sort=date&time=all",
+                                 headers={"User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 14_0) AppleWebKit/537.36 "
+                                                        "(KHTML, like Gecko) Chrome/126 Safari/537.36",
+                                          "Accept": "application/json"})
+    with urllib.request.urlopen(req, timeout=30) as r:
+        rows = json.load(r).get("clips") or []
+    cutoff = datetime.now(timezone.utc) - timedelta(hours=hours)
+    out, seen = [], set()
+    for c in rows:
+        try:
+            made = datetime.fromisoformat(str(c.get("created_at"))[:19]).replace(tzinfo=timezone.utc)
+        except ValueError:
+            continue
+        cat = str((c.get("category") or {}).get("name") or "")
+        text = (str(c.get("title") or "") + " " + cat).lower()
+        url = str(c.get("clip_url") or c.get("video_url") or "")
+        dur = int(c.get("duration") or 0)
+        if made < cutoff or dur < min_dur or ".m3u8" not in url or any(w in text for w in NO_GO) or url in seen:
+            continue
+        seen.add(url)
+        out.append({"id": str(c.get("id") or Path(url).parent.name), "url": url, "duration": dur,
+                    "title": str(c.get("title") or slug), "channel": slug,
+                    "created_at": made.isoformat(), "heatmap": [], "source_page": f"https://kick.com/{slug}",
+                    "kick_clip": True, "views": int(c.get("view_count") or c.get("views") or 0)})
+        if len(out) >= limit:
+            break
+    print(f"Kick {slug}: {len(out)} öffentliche Clips ab {min_dur} s", flush=True)
     return out
 
 
@@ -725,14 +762,16 @@ def main() -> int:
             if kick:
                 try:
                     vod_urls = kick_vods(kick, hours, vod_count)
+                    if not vod_urls:  # Aufzeichnungen nicht öffentlich: öffentliche Zuschauer-Clips nehmen
+                        vods.extend(kick_clips(kick, hours, max(vod_count, max_clips * 2)))
                 except Exception as exc:
                     report["warnings"].append("Kick nicht erreichbar: " + str(exc)[:120])
                     print("Kick nicht erreichbar:", exc, flush=True)
         for u in vod_urls:  # direkte Links (YouTube usw.), Creator = erster freigegebener Kanal
             vods.append(url_vod(u, channels[0] if channels else ""))
-        token = helix_token() if not vod_urls else ""
+        token = helix_token() if not (vod_urls or vods) else ""
         cutoff = datetime.now(timezone.utc) - timedelta(hours=hours)
-        for channel in ([] if vod_urls else channels):
+        for channel in ([] if (vod_urls or vods) else channels):
             try:
                 recent = list_recent_vods(channel, token, cutoff, vod_count, title_filter)
                 if not recent:
@@ -754,6 +793,11 @@ def main() -> int:
                 if time.monotonic() - started > 30 * 60:
                     report["warnings"].append("Zeitbudget erreicht: weitere VODs ausgelassen")
                     break
+                if vod.get("kick_clip"):  # Kick-Clip = schon ein Highlight; der Moment liegt meist am Ende
+                    start = max(0, vod["duration"] - 60)
+                    candidates.append(Candidate(vod["channel"], vod["id"], start, vod["duration"] - 3,
+                                      round(5 + min(vod.get("views", 0), 50000) / 5000, 2), 0.0, 0.0, vod["title"]))
+                    continue
                 if vod.get("heatmap"):  # YouTube: Meistgesehen-Spitzen als Highlights
                     hp = heatmap_peaks(vod["heatmap"], vod["duration"], max(4, max_clips * 2), min_gap=gap,
                                        skip_start=bounded_int("VOD_SKIP_START", 900, 0, 7200))
