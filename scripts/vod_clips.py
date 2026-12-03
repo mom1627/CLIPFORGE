@@ -567,6 +567,9 @@ def produce(candidate: Candidate, vod: dict, folder: Path, cams: dict) -> dict:
         height = int(round(width * 16 / 9)) // 2 * 2
         seam = height - (width * 5 // 4 // 2 * 2)
         subtitle_y = min(height - 220, seam + max(100, int(height * 0.16)))
+        if layout == "fill":  # Vollbild: Hook unter das Gesicht (Brusthöhe), nicht über den Kopf
+            seam = round(height * float(os.getenv("HOOK_Y_FILL", "0.60")))
+            subtitle_y = round(height * 0.78)
         master = ["-af", "apad,atrim=duration=60,asetpts=N/SR/TB",
                   "-frames:v", "1800", "-t", "60",
                   "-c:v", "libx264", "-preset", "medium", "-crf", os.getenv("CRF", "17"),
