@@ -58,7 +58,15 @@ def pick_hook(channel: str, seed: str, lang: str, fresh: bool = True) -> str:
         return campaign.title()
     titles = campaign.load().get("titles") or []
     if titles:  # Kampagne gibt neutrale Titel vor (z. B. nicht negativ darstellen)
-        return str(titles[zlib.crc32(seed.encode()) % len(titles)]).format(s=display_name(channel))
+        pool = [str(t).format(s=display_name(channel)) for t in titles]
+        k = zlib.crc32(seed.encode())
+        if not fresh:
+            return pool[k % len(pool)]
+        used = recent_hooks()  # jeder Clip ein eigener Hook, solange die Liste reicht
+        avail = [t for t in pool if t.lower() not in used] or pool
+        hook = avail[k % len(avail)]
+        _USED.add(hook.lower())
+        return hook
     custom = [h.strip() for h in os.getenv("HOOKS", "").split("|") if h.strip()]
     pool = [h.format(s=display_name(channel)) for h in (custom or HOOKS.get(lang[:2], HOOKS["en"]))]
     if not fresh:
@@ -490,7 +498,7 @@ def build_overlay_frames(words, hook: str, width: int, height: int, duration: fl
             img = Image.new("RGBA", (width, height), (0, 0, 0, 0))
             d = ImageDraw.Draw(img)
             if hook_on and style == "glow":
-                draw_glow_hook(img, hook, width, seam_y if seam_y else round(height * 0.297))
+                draw_glow_hook(img, hook, width, seam_y if seam_y else round(height * float(os.getenv("HOOK_Y_FILL", "0.60"))))
                 d = ImageDraw.Draw(img)
             elif hook_on and style == "box":
                 top = round(height * (0.31 if split else 0.18))
