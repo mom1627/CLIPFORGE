@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-04T01:29:49+00:00",
+ "updated": "2026-12-04T01:33:43+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "He really said that",
+   "quality": 2.96,
+   "game": "just volleyball",
+   "file": "clipforge_xqc_20261204_012956.mp4",
+   "streamer": "xqc",
+   "score": 7.32,
+   "caption": "He really said that – xQc\n\nType 🔥 if you saw it coming\n\n#xqc",
+   "added": "2026-12-04T01:33:26Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_xqc_20261204_012956.mp4",
+   "bytes": 85686215,
+   "asset_updated": "2026-12-04T01:33:28Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796348021/ukhwdvlttmiuafasm2q9.mp4",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "Did he really mean that?",
    "quality": 5.95,
