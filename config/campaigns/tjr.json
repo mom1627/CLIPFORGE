@@ -43,5 +43,6 @@
     "tiktok": "https://www.tiktok.com/@tylerjrichez"
   },
   "rules": "Reach: $0.65/1K (TikTok, IG Reels, YT Shorts), ab 5.000 Views, max $500/Clip, Budget $100K. Jedes Material mit TJR (YouTube, Kick, IG, TikTok). TJR muss im Clip sein, #TJR, nicht negativ, kein Hate-Farming, keine Logos, keine Bots/Reposts/Collabs, keine japanischen Captions, eigene Thumbnails, Publikum ≥50 % USA/CA/AU/UK/NZ, passende Nische (Trading/Business). Gesucht: lustige Momente, Zitate, Reaktionen. Link ≤30 min in Content Rewards. Regeln: reachclipping.com/TJR",
-  "layout": "fill"
+  "layout": "fill",
+  "quote_hooks": true
 }
