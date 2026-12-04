@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-04T04:09:45+00:00",
+ "updated": "2026-12-04T04:19:47+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "xQc crossed the line",
+   "quality": 4.67,
+   "game": "ROB RUN",
+   "file": "clipforge_xqc_20261204_041608.mp4",
+   "streamer": "xqc",
+   "score": 6.3,
+   "caption": "xQc crossed the line\n\nTag someone who would do this\n\n#xqc",
+   "added": "2026-12-04T04:19:31Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_xqc_20261204_041608.mp4",
+   "bytes": 67872715,
+   "asset_updated": "2026-12-04T04:19:33Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796357985/s0or8umlqco7nocegsnn.mp4",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "He did NOT just say that",
    "quality": 2.5,
