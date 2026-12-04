@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-04T05:42:13+00:00",
+ "updated": "2026-12-04T05:45:49+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "xQc was NOT ready",
+   "quality": 3.69,
+   "game": "ROB RUN",
+   "file": "clipforge_xqc_20261204_054221.mp4",
+   "streamer": "xqc",
+   "score": 6.31,
+   "caption": "xQc was NOT ready\n\nWould you forgive him? 👇\n\n#xqc",
+   "added": "2026-12-04T05:45:32Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_xqc_20261204_054221.mp4",
+   "bytes": 63532339,
+   "asset_updated": "2026-12-04T05:45:35Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796363147/iybyc4vugowbk34au3zt.mp4",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "Why did nobody stop him?",
    "quality": 3.11,
@@ -687,21 +703,6 @@
    "bytes": 31794431,
    "asset_updated": "2026-12-01T06:26:30Z",
    "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796106418/iznhhvwzrhaz1aomp0cy.mp4",
-   "campaign": ""
-  },
-  {
-   "hook": "How did this even happen",
-   "quality": 4.61,
-   "file": "ohnepixel_20261130_140021.mp4",
-   "streamer": "ohnepixel",
-   "score": 23000.0,
-   "caption": "How did this even happen – ohnePixel\n\nRate this 1-10 👇\n\n#ohnepixel",
-   "source": "https://www.twitch.tv/videos/2945234870",
-   "added": "2026-12-01T03:26:50Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/ohnepixel_20261130_140021.mp4",
-   "bytes": 31572407,
-   "asset_updated": "2026-12-01T03:26:52Z",
-   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796095627/utydxvdkiz3aptsbypei.mp4",
    "campaign": ""
   },
   {
