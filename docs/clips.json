@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-04T04:02:35+00:00",
+ "updated": "2026-12-04T04:06:27+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "This escalated fast",
+   "quality": 2.31,
+   "game": "ROB RUN",
+   "file": "clipforge_xqc_20261204_040243.mp4",
+   "streamer": "xqc",
+   "score": 7.17,
+   "caption": "This escalated fast – xQc\n\nWas he right or wrong? 👇\n\n#xqc",
+   "added": "2026-12-04T04:06:10Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_xqc_20261204_040243.mp4",
+   "bytes": 74965200,
+   "asset_updated": "2026-12-04T04:06:12Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796357185/lyqweclvebwifcbohgcz.mp4",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "THAT'S LIKE SO CRAZY",
    "quality": 2.31,
