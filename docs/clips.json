@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-04T06:44:38+00:00",
+ "updated": "2026-12-04T08:01:31+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "Watch till the end",
+   "quality": 4.38,
+   "game": "Subnautica 2",
+   "file": "clipforge_39daph_20261204_075751.mp4",
+   "streamer": "39daph",
+   "score": 6.27,
+   "caption": "Watch till the end – Daph\n\nType 🔥 if you saw it coming\n\n#39daph",
+   "added": "2026-12-04T08:01:14Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_39daph_20261204_075751.mp4",
+   "bytes": 56753439,
+   "asset_updated": "2026-12-04T08:01:17Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796371289/gda74kdxapczinzywi1j.mp4",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "How did this even happen",
    "quality": 5.82,
@@ -455,21 +471,6 @@
    "bytes": 87048076,
    "asset_updated": "2026-12-03T10:36:43Z",
    "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796294227/i7qvofyorlhemkltoh7s.mp4",
-   "campaign": ""
-  },
-  {
-   "hook": "Did ohnePixel go too far?",
-   "quality": 2.25,
-   "file": "ohnepixel_20261202_193738.mp4",
-   "streamer": "ohnepixel",
-   "score": 46000.0,
-   "caption": "Did ohnePixel go too far?\n\nBe honest… 👇\n\n#ohnepixel",
-   "source": "https://www.twitch.tv/videos/2947078955",
-   "added": "2026-12-03T10:36:37Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/ohnepixel_20261202_193738.mp4",
-   "bytes": 53498353,
-   "asset_updated": "2026-12-03T10:36:39Z",
-   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796294239/ppapwqkdkgdnont393bt.mp4",
    "campaign": ""
   },
   {
