@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-04T04:48:48+00:00",
+ "updated": "2026-12-04T04:54:55+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "Should CaseOh get banned for this?",
+   "quality": 6.35,
+   "game": "Games + Demos",
+   "file": "clipforge_caseoh__20261204_045132.mp4",
+   "streamer": "caseoh_",
+   "score": 5.77,
+   "caption": "Should CaseOh get banned for this?\n\nType 🔥 if you saw it coming\n\n#caseoh_",
+   "added": "2026-12-04T04:54:41Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_caseoh__20261204_045132.mp4",
+   "bytes": 47787607,
+   "asset_updated": "2026-12-04T04:54:43Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796360093/ttgwb7n23tdvofke6avi.mp4",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "xQc crossed the line",
    "quality": 4.67,
