@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-04T05:38:26+00:00",
+ "updated": "2026-12-04T05:42:13+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "Why did nobody stop him?",
+   "quality": 3.11,
+   "game": "ROB RUN",
+   "file": "clipforge_xqc_20261204_053835.mp4",
+   "streamer": "xqc",
+   "score": 5.81,
+   "caption": "Why did nobody stop him? – xQc\n\nWho's wrong here? 👇\n\n#xqc",
+   "added": "2026-12-04T05:41:55Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_xqc_20261204_053835.mp4",
+   "bytes": 65166756,
+   "asset_updated": "2026-12-04T05:41:58Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796362931/ze102jdn1trdc1lottge.mp4",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "Should xQc get banned for this?",
    "quality": 3.17,
@@ -686,21 +702,6 @@
    "bytes": 31572407,
    "asset_updated": "2026-12-01T03:26:52Z",
    "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796095627/utydxvdkiz3aptsbypei.mp4",
-   "campaign": ""
-  },
-  {
-   "hook": "WATCH IF I DON'T WHEELIE BRO",
-   "quality": 4.48,
-   "file": "ohnepixel_20261129_194633.mp4",
-   "streamer": "ohnepixel",
-   "score": 23666.67,
-   "caption": "WATCH IF I DON'T WHEELIE BRO – ohnePixel\n\nWas he right or wrong? 👇\n\n#ohnepixel",
-   "source": "https://www.twitch.tv/videos/2944253931",
-   "added": "2026-12-01T03:26:45Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/ohnepixel_20261129_194633.mp4",
-   "bytes": 99759765,
-   "asset_updated": "2026-12-01T03:26:49Z",
-   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796095646/ipxcaqymjxvcznywli9x.mp4",
    "campaign": ""
   },
   {
