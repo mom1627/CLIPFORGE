@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-04T08:01:31+00:00",
+ "updated": "2026-12-04T08:04:48+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "I can't believe he did this",
+   "quality": 2.55,
+   "game": "Subnautica 2",
+   "file": "clipforge_39daph_20261204_080139.mp4",
+   "streamer": "39daph",
+   "score": 7.04,
+   "caption": "I can't believe he did this – Daph\n\nTag someone who would do this\n\n#39daph",
+   "added": "2026-12-04T08:04:33Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_39daph_20261204_080139.mp4",
+   "bytes": 39669533,
+   "asset_updated": "2026-12-04T08:04:36Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796371486/msgjol50mpmwpcogqicg.mp4",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "Watch till the end",
    "quality": 4.38,
@@ -205,22 +221,6 @@
    "bytes": 74965200,
    "asset_updated": "2026-12-04T04:06:12Z",
    "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796357185/lyqweclvebwifcbohgcz.mp4",
-   "campaign": "",
-   "source": ""
-  },
-  {
-   "hook": "THAT'S LIKE SO CRAZY",
-   "quality": 2.31,
-   "game": "ROB RUN",
-   "file": "clipforge_xqc_20261204_035827.mp4",
-   "streamer": "xqc",
-   "score": 6.02,
-   "caption": "THAT'S LIKE SO CRAZY – xQc\n\nWho's wrong here? 👇\n\n#xqc",
-   "added": "2026-12-04T04:01:48Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_xqc_20261204_035827.mp4",
-   "bytes": 60061541,
-   "asset_updated": "2026-12-04T04:01:51Z",
-   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796356921/r2azqfly9kvogqul3ywg.mp4",
    "campaign": "",
    "source": ""
   },
