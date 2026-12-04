@@ -84,7 +84,9 @@ def fix_captions(index: dict) -> None:
             head = (c.get("caption") or "").split("\n\n")[0]
             if "rastet" in head or not head.strip():
                 head = ""
-            if camp:
+            if c.get("hook"):  # Beschreibung beginnt mit dem Hook, der im Video steht
+                head = str(c["hook"]).split(" | ")[0]
+            elif camp:
                 import captions
                 head = captions.pick_hook(c.get("streamer", ""), c["file"], "en", fresh=False)
             c["caption"] = publisher.build_caption(c.get("streamer", ""), head)
@@ -209,6 +211,8 @@ def main() -> int:
     if len(sys.argv) > 2 and sys.argv[1] == "--merge":  # eigene Einträge (z. B. nach Push-Konflikt) übernehmen
         for c in json.loads(Path(sys.argv[2]).read_text(encoding="utf-8")).get("clips", []):
             old = dict(index.get(c["file"], {}))
+            if str(old.get("asset_updated") or "") > str(c.get("asset_updated") or ""):
+                continue  # anderer Lauf hat den Clip inzwischen neu geschnitten: veralteten Eintrag nicht zurückschreiben
             if c.get("asset_updated") and c.get("asset_updated") != old.get("asset_updated"):
                 old.pop("preview", None)  # neu geschnittene Datei: alte Vorschau verwerfen
             index[c["file"]] = {**old, **{k: v for k, v in c.items() if v not in ("", None)}}
