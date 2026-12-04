@@ -1,7 +1,22 @@
 {
- "updated": "2026-12-04T22:18:03+00:00",
+ "updated": "2026-12-04T23:21:21+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "This can't be real",
+   "quality": 4.99,
+   "file": "zackrawrr_20261204_193326.mp4",
+   "streamer": "zackrawrr",
+   "score": 18000.0,
+   "caption": "This can't be real – zackrawrr\n\nRate this 1-10 👇\n\n#gta6 #gtavi #viral #zackrawrr",
+   "source": "https://www.twitch.tv/videos/2949106274",
+   "added": "2026-12-04T23:21:05Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/zackrawrr_20261204_193326.mp4",
+   "bytes": 40341493,
+   "asset_updated": "2026-12-04T23:21:07Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796426479/ibxwybuq5p6lvmmofsjr.mp4",
+   "campaign": ""
+  },
   {
    "file": "tjr_20261111_191125.mp4",
    "streamer": "tjr",
@@ -170,22 +185,6 @@
    "asset_updated": "2026-12-04T08:47:13Z",
    "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796374052/nojiqldz0hzddosnuxsv.mp4",
    "campaign": ""
-  },
-  {
-   "hook": "I can't believe he did this",
-   "quality": 2.55,
-   "game": "Subnautica 2",
-   "file": "clipforge_39daph_20261204_080139.mp4",
-   "streamer": "39daph",
-   "score": 7.04,
-   "caption": "I can't believe he did this – Daph\n\nTag someone who would do this\n\n#gta6 #gtavi #viral #39daph",
-   "added": "2026-12-04T08:04:33Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_39daph_20261204_080139.mp4",
-   "bytes": 39669533,
-   "asset_updated": "2026-12-04T08:04:36Z",
-   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796371486/msgjol50mpmwpcogqicg.mp4",
-   "campaign": "",
-   "source": ""
   },
   {
    "hook": "Watch till the end",
