@@ -1,7 +1,37 @@
 {
- "updated": "2026-12-04T14:14:20+00:00",
+ "updated": "2026-12-04T15:35:42+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "Was this planned?",
+   "quality": 2.85,
+   "file": "ohnepixel_20261202_174526.mp4",
+   "streamer": "ohnepixel",
+   "score": 28000.0,
+   "caption": "Was this planned? – ohnePixel\n\nTag someone who would do this\n\n#gta6 #gtavi #viral #ohnepixel",
+   "source": "https://www.twitch.tv/videos/2947078955",
+   "added": "2026-12-04T15:35:17Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/ohnepixel_20261202_174526.mp4",
+   "bytes": 28352246,
+   "asset_updated": "2026-12-04T15:35:18Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796398530/htaraxc00pqledyrt6fv.mp4",
+   "campaign": ""
+  },
+  {
+   "hook": "Did ohnePixel go too far?",
+   "quality": 3.71,
+   "file": "ohnepixel_20261202_172502.mp4",
+   "streamer": "ohnepixel",
+   "score": 34000.0,
+   "caption": "Did ohnePixel go too far?\n\nBe honest… 👇\n\n#gta6 #gtavi #viral #ohnepixel",
+   "source": "https://www.twitch.tv/videos/2947078955",
+   "added": "2026-12-04T15:35:14Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/ohnepixel_20261202_172502.mp4",
+   "bytes": 47688906,
+   "asset_updated": "2026-12-04T15:35:16Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796398540/xlviglpafzsm1srljsrt.mp4",
+   "campaign": ""
+  },
   {
    "hook": "OH MEIN GOTT",
    "quality": 2.91,
@@ -224,22 +254,6 @@
    "source": ""
   },
   {
-   "hook": "He did NOT just say that",
-   "quality": 2.5,
-   "game": "ROB RUN",
-   "file": "clipforge_xqc_20261204_040629.mp4",
-   "streamer": "xqc",
-   "score": 5.93,
-   "caption": "He did NOT just say that – xQc\n\nTag someone who would do this\n\n#gta6 #gtavi #viral #xqc",
-   "added": "2026-12-04T04:09:31Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_xqc_20261204_040629.mp4",
-   "bytes": 46997656,
-   "asset_updated": "2026-12-04T04:09:33Z",
-   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796357383/yarwqlaqrmrneh14flqm.mp4",
-   "campaign": "",
-   "source": ""
-  },
-  {
    "hook": "He really said that",
    "quality": 2.96,
    "game": "just volleyball",
@@ -411,21 +425,6 @@
    "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796318999/oi78hflxvyfkubeurrul.mp4",
    "campaign": "",
    "source": ""
-  },
-  {
-   "hook": "This went way too far",
-   "quality": 2.51,
-   "file": "hasanabi_20261202_003939.mp4",
-   "streamer": "hasanabi",
-   "score": 23000.0,
-   "caption": "This went way too far – Hasan\n\nWould you forgive him? 👇\n\n#gta6 #gtavi #viral #hasanabi",
-   "source": "https://www.twitch.tv/videos/2946378346",
-   "added": "2026-12-03T16:03:20Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/hasanabi_20261202_003939.mp4",
-   "bytes": 53719213,
-   "asset_updated": "2026-12-03T16:03:22Z",
-   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796313812/bavqbdooemjod88i1vjd.mp4",
-   "campaign": ""
   },
   {
    "hook": "Hasan was NOT ready",
