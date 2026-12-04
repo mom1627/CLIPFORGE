@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-04T04:54:55+00:00",
+ "updated": "2026-12-04T04:59:32+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "This changed everything",
+   "quality": 2.66,
+   "game": "Games + Demos",
+   "file": "clipforge_caseoh__20261204_045629.mp4",
+   "streamer": "caseoh_",
+   "score": 5.54,
+   "caption": "This changed everything – CaseOh\n\nType 🔥 if you saw it coming\n\n#caseoh_",
+   "added": "2026-12-04T04:59:17Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_caseoh__20261204_045629.mp4",
+   "bytes": 45519820,
+   "asset_updated": "2026-12-04T04:59:20Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796360370/irlxvd2oygmkpjegne8t.mp4",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "Should CaseOh get banned for this?",
    "quality": 6.35,
