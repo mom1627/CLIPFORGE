@@ -585,7 +585,7 @@ def produce(candidate: Candidate, vod: dict, folder: Path, cams: dict) -> dict:
             quote = captions.pick_quote(words, around=float(os.getenv("HIGHLIGHT_AT", "30")))
             lst = captions.build_overlay_frames(words, title, width, height, 60.0, tmp / "ov",
                                                 split=True, quote=quote, style=os.getenv("CAPTION_STYLE", "glow"),
-                                                seam_y=seam)
+                                                seam_y=seam if layout == "split" else round(height * 0.12))
             hook = title + (" | " + quote if quote else "")
             subprocess_cmd = ["ffmpeg", "-hide_banner", "-loglevel", "error", "-y",
                  "-i", str(Path(prelim).resolve()),
