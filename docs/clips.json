@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-04T04:06:27+00:00",
+ "updated": "2026-12-04T04:09:45+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "He did NOT just say that",
+   "quality": 2.5,
+   "game": "ROB RUN",
+   "file": "clipforge_xqc_20261204_040629.mp4",
+   "streamer": "xqc",
+   "score": 5.93,
+   "caption": "He did NOT just say that – xQc\n\nTag someone who would do this\n\n#xqc",
+   "added": "2026-12-04T04:09:31Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_xqc_20261204_040629.mp4",
+   "bytes": 46997656,
+   "asset_updated": "2026-12-04T04:09:33Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796357383/yarwqlaqrmrneh14flqm.mp4",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "This escalated fast",
    "quality": 2.31,
