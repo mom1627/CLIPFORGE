@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-05T19:49:57+00:00",
+ "updated": "2026-12-05T20:29:51+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "ohnePixel actually did this",
+   "quality": 4.08,
+   "game": "Fortnite",
+   "file": "clipforge_ohnepixel_20261205_202625.mp4",
+   "streamer": "ohnepixel",
+   "score": 8.73,
+   "caption": "ohnePixel actually did this\n\nWas he right or wrong? 👇\n\n#ohnepixel",
+   "added": "2026-12-05T20:29:39Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_ohnepixel_20261205_202625.mp4",
+   "bytes": 26343764,
+   "asset_updated": "2026-12-05T20:29:40Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796502590/iud74fqvvg2hgy8czo5x.mp4",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "LIKE WHY YOU SNAPPING ON BRO?",
    "quality": 5.05,
@@ -506,22 +522,6 @@
    "bytes": 78923379,
    "asset_updated": "2026-12-04T01:29:35Z",
    "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796347787/cjxfkjdlgocranm2jcuz.mp4",
-   "campaign": "",
-   "source": ""
-  },
-  {
-   "hook": "Did xQc go too far?",
-   "quality": 3.16,
-   "game": "Just Chatting",
-   "file": "clipforge_xqc_20261203_225555.mp4",
-   "streamer": "xqc",
-   "score": 6.46,
-   "caption": "Did xQc go too far?\n\nWould you forgive him? 👇\n\n#xqc",
-   "added": "2026-12-03T23:00:30Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_xqc_20261203_225555.mp4",
-   "bytes": 54467617,
-   "asset_updated": "2026-12-03T23:00:33Z",
-   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796338847/xmgvnyzesizwlzjqrt9y.mp4",
    "campaign": "",
    "source": ""
   },
