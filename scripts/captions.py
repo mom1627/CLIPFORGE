@@ -204,6 +204,8 @@ def reaction_score(words) -> float:
 
 def make_hook(channel: str, seed: str, lang: str, words=(), around: float | None = None) -> str:
     """Kampagnen-Titel haben Vorrang (Regeln); sonst Zitat-Hook; sonst wechselnde Vorlage."""
+    if os.getenv("HOOK_TEXT", "").strip():  # von Hand gesetzter Hook passend zur Story
+        return os.getenv("HOOK_TEXT").strip()
     import campaign
     if campaign.load().get("quote_hooks"):  # Kampagne will echte Zitate (z. B. TJR): erst das Gesagte, sonst Titel
         return quote_hook(list(words), around) or pick_hook(channel, seed, lang)
