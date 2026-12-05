@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-05T19:46:08+00:00",
+ "updated": "2026-12-05T19:49:57+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "LIKE WHY YOU SNAPPING ON BRO?",
+   "quality": 5.05,
+   "game": "Just Chatting",
+   "file": "clipforge_kaicenat_20261205_194616.mp4",
+   "streamer": "kaicenat",
+   "score": 5.59,
+   "caption": "LIKE WHY YOU SNAPPING ON BRO? – Kai Cenat\n\nBe honest… 👇\n\n#kaicenat",
+   "added": "2026-12-05T19:49:41Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_kaicenat_20261205_194616.mp4",
+   "bytes": 41959674,
+   "asset_updated": "2026-12-05T19:49:43Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796500195/urqekrsj3f8aqgfbis6l.mp4",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "OH WAIT A MINUTE",
    "quality": 5.22,
@@ -93,21 +109,6 @@
    "bytes": 55082233,
    "asset_updated": "2026-12-05T09:23:31Z",
    "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796462635/dypd8dmzaucudjvwwhzk.mp4",
-   "campaign": ""
-  },
-  {
-   "hook": "OKAY, NEVER MIND",
-   "quality": 3.14,
-   "file": "ohnepixel_20261202_201246.mp4",
-   "streamer": "ohnepixel",
-   "score": 50333.33,
-   "caption": "OKAY, NEVER MIND – ohnePixel\n\nTag someone who would do this\n\n#ohnepixel",
-   "source": "https://www.twitch.tv/videos/2947078955",
-   "added": "2026-12-05T09:23:24Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/ohnepixel_20261202_201246.mp4",
-   "bytes": 43175156,
-   "asset_updated": "2026-12-05T09:23:26Z",
-   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796462643/tgeuu70uccj7mhta6der.mp4",
    "campaign": ""
   },
   {
