@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-05T20:33:13+00:00",
+ "updated": "2026-12-05T21:36:16+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "Chat could not believe it",
+   "quality": 5.2,
+   "game": "Just Chatting",
+   "file": "clipforge_zackrawrr_20261205_213217.mp4",
+   "streamer": "zackrawrr",
+   "score": 6.33,
+   "caption": "Chat could not believe it – zackrawrr\n\nRate this 1-10 👇\n\n#zackrawrr",
+   "added": "2026-12-05T21:36:02Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_zackrawrr_20261205_213217.mp4",
+   "bytes": 38228602,
+   "asset_updated": "2026-12-05T21:36:04Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796506574/ypaqhujxdiutg0lenfrb.mp4",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "ohnePixel actually did this",
    "quality": 4.08,
@@ -458,22 +474,6 @@
    "bytes": 63532339,
    "asset_updated": "2026-12-04T05:45:35Z",
    "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796363147/iybyc4vugowbk34au3zt.mp4",
-   "campaign": "",
-   "source": ""
-  },
-  {
-   "hook": "Should xQc get banned for this?",
-   "quality": 3.17,
-   "game": "ROB RUN",
-   "file": "clipforge_xqc_20261204_053453.mp4",
-   "streamer": "xqc",
-   "score": 7.43,
-   "caption": "Should xQc get banned for this?\n\nWho's wrong here? 👇\n\n#xqc",
-   "added": "2026-12-04T05:38:09Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_xqc_20261204_053453.mp4",
-   "bytes": 57858101,
-   "asset_updated": "2026-12-04T05:38:12Z",
-   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796362704/c8xkftnjnmqn6m4qpktk.mp4",
    "campaign": "",
    "source": ""
   },
