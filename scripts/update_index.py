@@ -72,6 +72,8 @@ def campaign_of_channel(streamer: str) -> str:
 def fix_captions(index: dict) -> None:
     """Beschreibung immer passend zur Kampagne (Pflicht-Hashtags); Lacy-Clips gehören zur Lacy-Kampagne."""
     old = os.environ.get("CAMPAIGN")
+    over_file = ROOT / "docs/caption_overrides.json"
+    overrides = json.loads(over_file.read_text(encoding="utf-8")) if over_file.exists() else {}
     try:
         for c in index.values():
             st = str(c.get("streamer", ""))
@@ -90,6 +92,8 @@ def fix_captions(index: dict) -> None:
                 import captions
                 head = captions.pick_hook(c.get("streamer", ""), c["file"], "en", fresh=False)
             c["caption"] = publisher.build_caption(c.get("streamer", ""), head)
+            if c.get("file") in overrides:  # von Hand geschriebene Beschreibung passend zur Story
+                c["caption"] = overrides[c["file"]]
     finally:
         if old is None:
             os.environ.pop("CAMPAIGN", None)
