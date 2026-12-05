@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-05T19:36:51+00:00",
+ "updated": "2026-12-05T19:46:08+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "OH WAIT A MINUTE",
+   "quality": 5.22,
+   "game": "Just Chatting",
+   "file": "clipforge_kaicenat_20261205_194235.mp4",
+   "streamer": "kaicenat",
+   "score": 7.61,
+   "caption": "OH WAIT A MINUTE – Kai Cenat\n\nRate this 1-10 👇\n\n#kaicenat",
+   "added": "2026-12-05T19:45:54Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_kaicenat_20261205_194235.mp4",
+   "bytes": 35326437,
+   "asset_updated": "2026-12-05T19:45:56Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796499966/lyyfqzoridbijv9mi1d9.mp4",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "WHY THEY'RE DROPPING?",
    "quality": 3.58,
@@ -425,22 +441,6 @@
    "bytes": 63532339,
    "asset_updated": "2026-12-04T05:45:35Z",
    "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796363147/iybyc4vugowbk34au3zt.mp4",
-   "campaign": "",
-   "source": ""
-  },
-  {
-   "hook": "Why did nobody stop him?",
-   "quality": 3.11,
-   "game": "ROB RUN",
-   "file": "clipforge_xqc_20261204_053835.mp4",
-   "streamer": "xqc",
-   "score": 5.81,
-   "caption": "Why did nobody stop him? – xQc\n\nWho's wrong here? 👇\n\n#xqc",
-   "added": "2026-12-04T05:41:55Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_xqc_20261204_053835.mp4",
-   "bytes": 65166756,
-   "asset_updated": "2026-12-04T05:41:58Z",
-   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796362931/ze102jdn1trdc1lottge.mp4",
    "campaign": "",
    "source": ""
   },
