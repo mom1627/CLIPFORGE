@@ -1,7 +1,22 @@
 {
- "updated": "2026-12-06T19:35:50+00:00",
+ "updated": "2026-12-06T20:23:23+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "Did he really mean that?",
+   "quality": 2.35,
+   "file": "zackrawrr_20261205_000216.mp4",
+   "streamer": "zackrawrr",
+   "score": 14000.0,
+   "caption": "Did he really mean that? – zackrawrr\n\nRate this 1-10 👇\n\n#gta6 #gtavi #viral #zackrawrr",
+   "source": "https://www.twitch.tv/videos/2949106274",
+   "added": "2026-12-06T20:23:09Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/zackrawrr_20261205_000216.mp4",
+   "bytes": 39812636,
+   "asset_updated": "2026-12-06T20:23:11Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796588601/hkunk0vw6bsivxnxql2s.mp4",
+   "campaign": ""
+  },
   {
    "hook": "TJR's honest trading advice",
    "quality": 5.46,
@@ -78,18 +93,6 @@
    "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796579601/jzn0j5braj90xcfdb8xu.mp4",
    "campaign": "",
    "source": ""
-  },
-  {
-   "file": "clipforge_trymacs_20261206_174254.mp4",
-   "streamer": "trymacs",
-   "score": 0,
-   "caption": "Trymacs can't believe this 😭\n\nWas he right or wrong? 👇\n\n#gta6 #gtavi #viral #trymacs",
-   "added": "2026-12-06T17:47:36Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_trymacs_20261206_174254.mp4",
-   "bytes": 101537726,
-   "asset_updated": "2026-12-06T17:47:39Z",
-   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796585749/zi8jtnzvsypfw054be1w.mp4",
-   "campaign": ""
   },
   {
    "hook": "BRO, I'M SORRY TO HEAR THAT",
