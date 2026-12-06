@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-06T10:02:21+00:00",
+ "updated": "2026-12-06T10:13:58+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "The ending is insane",
+   "quality": 4.37,
+   "game": "ROB RUN",
+   "file": "clipforge_xqc_20261206_100919.mp4",
+   "streamer": "xqc",
+   "score": 6.12,
+   "caption": "The ending is insane – xQc\n\nRate this 1-10 👇\n\n#xqc",
+   "added": "2026-12-06T10:13:40Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_xqc_20261206_100919.mp4",
+   "bytes": 74092269,
+   "asset_updated": "2026-12-06T10:13:42Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796552036/xxxe60htu4vhiekvjddi.mp4",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "Chat went silent after this",
    "quality": 5.92,
@@ -723,22 +739,6 @@
    "bytes": 78529970,
    "asset_updated": "2026-12-03T21:24:25Z",
    "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796333082/l1nh2qal0xgypu0mre3n.mp4",
-   "campaign": "",
-   "source": ""
-  },
-  {
-   "hook": "OKAY, DAS IST CRAZY",
-   "quality": 3.32,
-   "game": "How They Built the Pyramids",
-   "file": "clipforge_trymacs_20261203_194826.mp4",
-   "streamer": "trymacs",
-   "score": 5.75,
-   "caption": "OKAY, DAS IST CRAZY – Trymacs\n\nWho's wrong here? 👇\n\n#trymacs",
-   "added": "2026-12-03T19:52:35Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_trymacs_20261203_194826.mp4",
-   "bytes": 53460419,
-   "asset_updated": "2026-12-03T19:52:37Z",
-   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796327570/idytabm8mopydqxbtdbn.mp4",
    "campaign": "",
    "source": ""
   },
