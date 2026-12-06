@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T00:32:31+00:00",
+ "updated": "2026-12-06T00:52:31+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
   {
@@ -181,6 +181,18 @@
    "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796484678/hgxmft8ny3ewm0tqmoqz.mp4",
    "campaign": "",
    "source": ""
+  },
+  {
+   "file": "clipforge_singsing_20261205_140037.mp4",
+   "streamer": "singsing",
+   "score": 0,
+   "caption": "SingSing can't believe this 😭\n\nRate this 1-10 👇\n\n#gta6 #gtavi #viral #singsing",
+   "added": "2026-12-05T14:03:16Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_singsing_20261205_140037.mp4",
+   "bytes": 44725644,
+   "asset_updated": "2026-12-05T14:03:18Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796518349/okyvz2eachae6elmy4gl.mp4",
+   "campaign": ""
   },
   {
    "hook": "Should zackrawrr get banned for this?",
@@ -822,22 +834,6 @@
    "asset_updated": "2026-12-03T05:00:57Z",
    "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796274093/hvyv0pezhcrtz6mlgnof.mp4",
    "campaign": ""
-  },
-  {
-   "hook": "Is this even allowed on stream?",
-   "quality": 3.22,
-   "game": "Grand Theft Auto VI",
-   "file": "clipforge_zackrawrr_20261203_003404.mp4",
-   "streamer": "zackrawrr",
-   "score": 10.13,
-   "caption": "Is this even allowed on stream? – zackrawrr\n\nRate this 1-10 👇\n\n#gta6 #gtavi #viral #zackrawrr",
-   "added": "2026-12-03T00:37:32Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_zackrawrr_20261203_003404.mp4",
-   "bytes": 74801870,
-   "asset_updated": "2026-12-03T00:37:37Z",
-   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796258267/r9xuzuwgpizovo1n4tzj.mp4",
-   "campaign": "",
-   "source": ""
   },
   {
    "hook": "GTA 6 edit",
