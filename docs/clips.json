@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-06T16:35:29+00:00",
+ "updated": "2026-12-06T16:40:39+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "BRO, I'M SORRY TO HEAR THAT",
+   "quality": 3.91,
+   "game": "Fortnite",
+   "file": "clipforge_ohnepixel_20261206_163537.mp4",
+   "streamer": "ohnepixel",
+   "score": 6.38,
+   "caption": "BRO, I'M SORRY TO HEAR THAT – ohnePixel\n\nWho's wrong here? 👇\n\n#ohnepixel",
+   "added": "2026-12-06T16:40:15Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_ohnepixel_20261206_163537.mp4",
+   "bytes": 102905515,
+   "asset_updated": "2026-12-06T16:40:19Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796575237/am4em8sdwiyttrf0kr0p.mp4",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "TJR on money and mindset",
    "quality": 6.32,
@@ -109,22 +125,6 @@
    "bytes": 84916366,
    "asset_updated": "2026-12-06T08:54:34Z",
    "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796547290/sjydb3tikmfgglv5amsy.mp4",
-   "campaign": "",
-   "source": ""
-  },
-  {
-   "hook": "He really said that",
-   "quality": 3.38,
-   "game": "ROB RUN",
-   "file": "clipforge_xqc_20261206_083236.mp4",
-   "streamer": "xqc",
-   "score": 5.69,
-   "caption": "He really said that – xQc\n\nType 🔥 if you saw it coming\n\n#xqc",
-   "added": "2026-12-06T08:36:30Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_xqc_20261206_083236.mp4",
-   "bytes": 62285752,
-   "asset_updated": "2026-12-06T08:36:33Z",
-   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796546206/rmlficgczsyw6qkdvsdn.mp4",
    "campaign": "",
    "source": ""
   },
