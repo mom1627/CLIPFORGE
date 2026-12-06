@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-06T07:28:42+00:00",
+ "updated": "2026-12-06T07:33:10+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "THERE'S NO WAY",
+   "quality": 2.89,
+   "game": "ROB RUN",
+   "file": "clipforge_xqc_20261206_072851.mp4",
+   "streamer": "xqc",
+   "score": 5.7,
+   "caption": "THERE'S NO WAY – xQc\n\nWho's wrong here? 👇\n\n#xqc",
+   "added": "2026-12-06T07:32:53Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_xqc_20261206_072851.mp4",
+   "bytes": 62518296,
+   "asset_updated": "2026-12-06T07:32:55Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796542388/iovfowpogu6pf2rhhk4c.mp4",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "ARE THEY GONNA FIGHT US?",
    "quality": 2.39,
@@ -847,21 +863,6 @@
    "bytes": 87048076,
    "asset_updated": "2026-12-03T10:36:43Z",
    "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796294227/i7qvofyorlhemkltoh7s.mp4",
-   "campaign": ""
-  },
-  {
-   "hook": "WHY AREN'T YOU AGAINST ANIMAL ABUSE?",
-   "quality": 3.93,
-   "file": "zackrawrr_20261201_200851.mp4",
-   "streamer": "zackrawrr",
-   "score": 36000.0,
-   "caption": "WHY AREN'T YOU AGAINST ANIMAL ABUSE? – zackrawrr\n\nTag someone who would do this\n\n#zackrawrr",
-   "source": "https://www.twitch.tv/videos/2946359779",
-   "added": "2026-12-03T07:32:31Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/zackrawrr_20261201_200851.mp4",
-   "bytes": 61694156,
-   "asset_updated": "2026-12-03T07:32:33Z",
-   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796283176/bznvwsq6odk7lyulo3kz.mp4",
    "campaign": ""
   },
   {
