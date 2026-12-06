@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-06T02:39:49+00:00",
+ "updated": "2026-12-06T03:20:35+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "Should xQc get banned for this?",
+   "quality": 3.24,
+   "game": "Just Chatting",
+   "file": "clipforge_xqc_20261206_031638.mp4",
+   "streamer": "xqc",
+   "score": 8.23,
+   "caption": "Should xQc get banned for this?\n\nWho's wrong here? 👇\n\n#xqc",
+   "added": "2026-12-06T03:20:18Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_xqc_20261206_031638.mp4",
+   "bytes": 45775183,
+   "asset_updated": "2026-12-06T03:20:20Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796527233/k4nybcdatjnor2fj8mwi.mp4",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "BRO, PLEASE RUN UP",
    "quality": 7.36,
@@ -123,22 +139,6 @@
    "asset_updated": "2026-12-05T21:36:04Z",
    "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796506574/ypaqhujxdiutg0lenfrb.mp4",
    "campaign": "",
-   "source": ""
-  },
-  {
-   "file": "clipforge_ohnepixel_20261205_202959.mp4",
-   "streamer": "ohnepixel",
-   "score": 6.0,
-   "caption": "How is this not illegal? – ohnePixel\n\nBe honest… 👇\n\n#ohnepixel",
-   "added": "2026-12-05T20:33:10Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_ohnepixel_20261205_202959.mp4",
-   "bytes": 26520838,
-   "asset_updated": "2026-12-05T20:33:11Z",
-   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796513497/ikffgycv1nf02qdju50h.mp4",
-   "campaign": "",
-   "hook": "How is this not illegal?",
-   "quality": 2.32,
-   "game": "Fortnite",
    "source": ""
   },
   {
