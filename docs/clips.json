@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-06T10:41:55+00:00",
+ "updated": "2026-12-06T10:45:32+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "Did summit1g go too far?",
+   "quality": 3.89,
+   "game": "World of Warcraft",
+   "file": "clipforge_summit1g_20261206_104204.mp4",
+   "streamer": "summit1g",
+   "score": 5.68,
+   "caption": "Did summit1g go too far?\n\nTag someone who would do this\n\n#summit1g",
+   "added": "2026-12-06T10:45:18Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_summit1g_20261206_104204.mp4",
+   "bytes": 37432552,
+   "asset_updated": "2026-12-06T10:45:19Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796553930/uanefqcy4eafn6erus5e.mp4",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "This is why we watch summit1g",
    "quality": 3.66,
@@ -63,22 +79,6 @@
    "bytes": 84916366,
    "asset_updated": "2026-12-06T08:54:34Z",
    "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796547290/sjydb3tikmfgglv5amsy.mp4",
-   "campaign": "",
-   "source": ""
-  },
-  {
-   "hook": "xQc was NOT ready",
-   "quality": 2.86,
-   "game": "ROB RUN",
-   "file": "clipforge_xqc_20261206_083656.mp4",
-   "streamer": "xqc",
-   "score": 6.79,
-   "caption": "xQc was NOT ready\n\nWould you forgive him? 👇\n\n#xqc",
-   "added": "2026-12-06T08:41:09Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_xqc_20261206_083656.mp4",
-   "bytes": 72102361,
-   "asset_updated": "2026-12-06T08:41:12Z",
-   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796553714/epo104ebg4cazlgyvhe9.mp4",
    "campaign": "",
    "source": ""
   },
