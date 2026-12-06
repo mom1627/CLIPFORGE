@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-06T08:45:38+00:00",
+ "updated": "2026-12-06T08:54:52+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "This is why we watch xQc",
+   "quality": 3.67,
+   "game": "ROB RUN",
+   "file": "clipforge_xqc_20261206_084952.mp4",
+   "streamer": "xqc",
+   "score": 5.56,
+   "caption": "This is why we watch xQc\n\nType 🔥 if you saw it coming\n\n#xqc",
+   "added": "2026-12-06T08:54:32Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_xqc_20261206_084952.mp4",
+   "bytes": 84916366,
+   "asset_updated": "2026-12-06T08:54:34Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796547290/sjydb3tikmfgglv5amsy.mp4",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "He really said that",
    "quality": 3.38,
@@ -47,22 +63,6 @@
    "asset_updated": "2026-12-06T07:35:00Z",
    "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796542523/wmos1gfaufyjdd9hrgii.mp4",
    "campaign": ""
-  },
-  {
-   "hook": "xQc crossed the line",
-   "quality": 3.07,
-   "game": "ROB RUN",
-   "file": "clipforge_xqc_20261206_055843.mp4",
-   "streamer": "xqc",
-   "score": 8.65,
-   "caption": "xQc crossed the line\n\nTag someone who would do this\n\n#xqc",
-   "added": "2026-12-06T06:02:58Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_xqc_20261206_055843.mp4",
-   "bytes": 70837809,
-   "asset_updated": "2026-12-06T06:03:01Z",
-   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796536998/j8kazul9w7k9uulcu6q9.mp4",
-   "campaign": "",
-   "source": ""
   },
   {
    "hook": "Should xQc get banned for this?",
