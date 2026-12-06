@@ -54,3 +54,16 @@ class KickClips(unittest.TestCase):
             out = vod_clips.kick_clips("tjr", 24, 10)
         self.assertEqual([c["id"] for c in out], ["a"])
         self.assertTrue(out[0]["kick_clip"])
+
+    def test_same_moment_only_once(self):
+        import vod_clips
+        from datetime import datetime, timezone, timedelta
+        now = datetime.now(timezone.utc)
+        t = lambda s: (now - timedelta(seconds=s)).strftime("%Y-%m-%dT%H:%M:%S.000Z")
+        rows = {"clips": [
+            {"id": "a", "title": "x", "duration": 90, "created_at": t(3600), "clip_url": "https://c/a/playlist.m3u8"},
+            {"id": "b", "title": "x", "duration": 90, "created_at": t(3570), "clip_url": "https://c/b/playlist.m3u8"},
+            {"id": "c", "title": "y", "duration": 90, "created_at": t(600), "clip_url": "https://c/c/playlist.m3u8"}]}
+        with mock.patch("urllib.request.urlopen", return_value=fake(rows)):
+            out = vod_clips.kick_clips("tjr", 24, 10)
+        self.assertEqual([c["id"] for c in out], ["a", "c"])

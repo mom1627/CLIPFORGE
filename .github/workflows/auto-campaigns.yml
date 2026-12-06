@@ -20,3 +20,5 @@ jobs:
         run: |
           # Keine Kampagnen mehr (ClipUp, Lacy, Marlon, APN beendet): einfach die besten Momente aller Streamer
           gh workflow run vod-clips.yml -R "$REPO" -f campaign= -f hours=72 -f max_clips=8 -f title_filter=
+          # TJR (Kick): auch wenn er nicht live ist – neueste öffentliche Kick-Clips der letzten 7 Tage
+          gh workflow run vod-clips.yml -R "$REPO" -f campaign=tjr -f hours=168 -f max_clips=3 -f min_fun=0

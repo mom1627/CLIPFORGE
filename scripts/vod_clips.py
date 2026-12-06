@@ -277,6 +277,8 @@ def kick_clips(slug: str, hours: int, limit: int, min_dur: int = 60) -> list[dic
         dur = int(c.get("duration") or 0)
         if made < cutoff or dur < min_dur or ".m3u8" not in url or any(w in text for w in NO_GO) or url in seen:
             continue
+        if any(abs((made - datetime.fromisoformat(o["created_at"])).total_seconds()) < 180 for o in out):
+            continue  # gleicher Moment, von mehreren Zuschauern geclippt -> nur einmal
         seen.add(url)
         out.append({"id": str(c.get("id") or Path(url).parent.name), "url": url, "duration": dur,
                     "title": str(c.get("title") or slug), "channel": slug,
