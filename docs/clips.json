@@ -1,7 +1,37 @@
 {
- "updated": "2026-12-06T18:41:50+00:00",
+ "updated": "2026-12-06T19:35:50+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "TJR's honest trading advice",
+   "quality": 5.46,
+   "file": "tjr_20261206_190055.mp4",
+   "streamer": "tjr",
+   "score": 5.0,
+   "campaign": "tjr",
+   "caption": "TJR's honest trading advice\n\nRate this 1-10 👇\n\n#TJR #trading #daytrading #viral",
+   "source": "https://clips.kick.com/clips/8d/clip_01M96BJ8P5R9VWPZWVEK9MHBBW/master.m3u8",
+   "added": "2026-12-06T19:35:09Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/tjr_20261206_190055.mp4",
+   "bytes": 19411249,
+   "asset_updated": "2026-12-06T19:35:10Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796585722/xeepflvjrlxf7pp4tver.mp4"
+  },
+  {
+   "hook": "TJR's best moment on stream",
+   "quality": 2.9,
+   "file": "tjr_20261206_182113.mp4",
+   "streamer": "tjr",
+   "score": 5.0,
+   "campaign": "tjr",
+   "caption": "TJR's best moment on stream\n\nTag someone who would do this\n\n#TJR #trading #daytrading #viral",
+   "source": "https://clips.kick.com/clips/cc/clip_01M968ZTWEFYHV9PFCK3H7X9NZ/playlist.m3u8",
+   "added": "2026-12-06T19:35:07Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/tjr_20261206_182113.mp4",
+   "bytes": 19369344,
+   "asset_updated": "2026-12-06T19:35:08Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796585729/ppyxbvzmqnpg21puhbql.mp4"
+  },
   {
    "hook": "Trymacs war nicht bereit",
    "quality": 4.06,
@@ -48,6 +78,18 @@
    "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796579601/jzn0j5braj90xcfdb8xu.mp4",
    "campaign": "",
    "source": ""
+  },
+  {
+   "file": "clipforge_trymacs_20261206_174254.mp4",
+   "streamer": "trymacs",
+   "score": 0,
+   "caption": "Trymacs can't believe this 😭\n\nWas he right or wrong? 👇\n\n#gta6 #gtavi #viral #trymacs",
+   "added": "2026-12-06T17:47:36Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_trymacs_20261206_174254.mp4",
+   "bytes": 101537726,
+   "asset_updated": "2026-12-06T17:47:39Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796585749/zi8jtnzvsypfw054be1w.mp4",
+   "campaign": ""
   },
   {
    "hook": "BRO, I'M SORRY TO HEAR THAT",
@@ -880,22 +922,6 @@
    "bytes": 41860300,
    "asset_updated": "2026-12-04T02:52:08Z",
    "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796353915/qgtoi5nfbgpncrcsz5zt.mp4"
-  },
-  {
-   "hook": "Did Jynxzi go too far?",
-   "quality": 7.78,
-   "game": "Rainbow Six Siege",
-   "file": "clipforge_jynxzi_20261203_191059.mp4",
-   "streamer": "jynxzi",
-   "score": 6.17,
-   "caption": "Did Jynxzi go too far?\n\nWas he right or wrong? 👇\n\n#gta6 #gtavi #viral #jynxzi",
-   "added": "2026-12-03T19:15:25Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_jynxzi_20261203_191059.mp4",
-   "bytes": 56196746,
-   "asset_updated": "2026-12-03T19:15:28Z",
-   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796325342/vbddauosy7lcezmkewui.mp4",
-   "campaign": "",
-   "source": ""
   },
   {
    "hook": "GTA 6 edit",
