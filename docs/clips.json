@@ -1,22 +1,21 @@
 {
- "updated": "2026-12-06T13:56:47+00:00",
+ "updated": "2026-12-06T14:45:09+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
   {
-   "hook": "This changed everything",
-   "quality": 2.73,
-   "game": "Counter-Strike",
-   "file": "clipforge_ohnepixel_20261206_134326.mp4",
-   "streamer": "ohnepixel",
-   "score": 6.06,
-   "caption": "This changed everything – ohnePixel\n\nRate this 1-10 👇\n\n#gta6 #gtavi #viral #ohnepixel",
-   "added": "2026-12-06T13:47:39Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_ohnepixel_20261206_134326.mp4",
-   "bytes": 59014351,
-   "asset_updated": "2026-12-06T13:47:41Z",
-   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796564877/ixzhxvktryovqdllxmc5.mp4",
-   "campaign": "",
-   "source": ""
+   "hook": "DUDE, ARE YOU KIDDING ME?",
+   "quality": 3.96,
+   "file": "zackrawrr_20261203_230603.mp4",
+   "streamer": "zackrawrr",
+   "score": 20000.0,
+   "caption": "DUDE, ARE YOU KIDDING ME? – zackrawrr\n\nWas he right or wrong? 👇\n\n#gta6 #gtavi #viral #zackrawrr",
+   "source": "https://www.twitch.tv/videos/2948190676",
+   "added": "2026-12-06T14:44:46Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/zackrawrr_20261203_230603.mp4",
+   "bytes": 86392410,
+   "asset_updated": "2026-12-06T14:44:49Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796568308/ukkb3gpapcy3yny8ylb6.mp4",
+   "campaign": ""
   },
   {
    "hook": "Did summit1g go too far?",
