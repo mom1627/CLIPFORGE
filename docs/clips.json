@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T15:33:01+00:00",
+ "updated": "2026-12-07T16:07:34+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
   {
@@ -38,9 +38,9 @@
    "caption": "This is why TJR wins\n\nType 🔥 if you saw it coming\n\n#TJR #trading #daytrading #viral",
    "added": "2026-12-07T14:23:53Z",
    "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/tjr_20230526_201721.mp4",
-   "bytes": 34473317,
-   "asset_updated": "2026-12-07T14:26:07Z",
-   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796653624/s5neiwythhtsqkvetpei.mp4"
+   "bytes": 37423582,
+   "asset_updated": "2026-12-07T16:04:41Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796659625/yg9tivaeudxiex2ixftp.mp4"
   },
   {
    "file": "tjr_20230526_201021.mp4",
@@ -50,9 +50,9 @@
    "caption": "TJR on discipline vs luck\n\nBe honest… 👇\n\n#TJR #trading #daytrading #viral",
    "added": "2026-12-07T14:23:43Z",
    "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/tjr_20230526_201021.mp4",
-   "bytes": 42521901,
-   "asset_updated": "2026-12-07T14:23:52Z",
-   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796653516/zqweo3tfkzfktkpegkvy.mp4"
+   "bytes": 46018091,
+   "asset_updated": "2026-12-07T16:04:31Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796659637/pl8uor49yomc4i9jwcct.mp4"
   },
   {
    "hook": "TJR's reaction says it all",
@@ -84,6 +84,18 @@
    "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796630758/pkghmkjwzw5qytu8clso.mp4",
    "campaign": "",
    "source": ""
+  },
+  {
+   "file": "clipforge_xqc_20261207_075845.mp4",
+   "streamer": "xqc",
+   "score": 0,
+   "caption": "xQc can't believe this 😭\n\nTag someone who would do this\n\n#gta6 #gtavi #viral #xqc",
+   "added": "2026-12-07T08:02:14Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_xqc_20261207_075845.mp4",
+   "bytes": 92610890,
+   "asset_updated": "2026-12-07T08:02:17Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796659652/ap2aucpffsifrjxgq5yw.mp4",
+   "campaign": ""
   },
   {
    "hook": "Warte bis zum Ende",
@@ -947,21 +959,6 @@
    "bytes": 40264049,
    "asset_updated": "2026-12-04T16:13:57Z",
    "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796419564/lgxmkatkll19m7u9nlne.mp4"
-  },
-  {
-   "hook": "Did ohnePixel go too far?",
-   "quality": 3.71,
-   "file": "ohnepixel_20261202_172502.mp4",
-   "streamer": "ohnepixel",
-   "score": 34000.0,
-   "caption": "Did ohnePixel go too far?\n\nBe honest… 👇\n\n#gta6 #gtavi #viral #ohnepixel",
-   "source": "https://www.twitch.tv/videos/2947078955",
-   "added": "2026-12-04T15:35:14Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/ohnepixel_20261202_172502.mp4",
-   "bytes": 47688906,
-   "asset_updated": "2026-12-04T15:35:16Z",
-   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796398540/xlviglpafzsm1srljsrt.mp4",
-   "campaign": ""
   },
   {
    "hook": "TJR gets real about trading",
