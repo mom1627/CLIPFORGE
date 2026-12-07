@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-07T08:02:31+00:00",
+ "updated": "2026-12-07T08:06:00+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "This escalated fast",
+   "quality": 4.98,
+   "game": "ROB RUN",
+   "file": "clipforge_xqc_20261207_080239.mp4",
+   "streamer": "xqc",
+   "score": 6.29,
+   "caption": "This escalated fast – xQc\n\nWas he right or wrong? 👇\n\n#xqc",
+   "added": "2026-12-07T08:05:46Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_xqc_20261207_080239.mp4",
+   "bytes": 55313549,
+   "asset_updated": "2026-12-07T08:05:48Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796630758/pkghmkjwzw5qytu8clso.mp4",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "Warte bis zum Ende",
    "quality": 3.94,
@@ -31,22 +47,6 @@
    "asset_updated": "2026-12-07T07:30:04Z",
    "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796628640/ubvsmzyruqtpnn2estwl.mp4",
    "campaign": ""
-  },
-  {
-   "hook": "I MEAN, IT'S CRAZY",
-   "quality": 2.53,
-   "game": "ROB RUN",
-   "file": "clipforge_xqc_20261207_063215.mp4",
-   "streamer": "xqc",
-   "score": 6.44,
-   "caption": "I MEAN, IT'S CRAZY – xQc\n\nTag someone who would do this\n\n#xqc",
-   "added": "2026-12-07T06:35:41Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_xqc_20261207_063215.mp4",
-   "bytes": 71708955,
-   "asset_updated": "2026-12-07T06:35:43Z",
-   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796630549/r09a6dywtsot1wflqtle.mp4",
-   "campaign": "",
-   "source": ""
   },
   {
    "hook": "HOW DOES HE KNOW?",
