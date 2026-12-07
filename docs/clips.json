@@ -1,7 +1,43 @@
 {
- "updated": "2026-12-07T14:16:28+00:00",
+ "updated": "2026-12-07T14:25:18+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "file": "tjr_20230526_202401.mp4",
+   "streamer": "tjr",
+   "score": 0,
+   "campaign": "tjr",
+   "caption": "Why TJR says this matters\n\nRate this 1-10 👇\n\n#TJR #trading #daytrading #viral",
+   "added": "2026-12-07T14:24:03Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/tjr_20230526_202401.mp4",
+   "bytes": 37291453,
+   "asset_updated": "2026-12-07T14:24:11Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796653490/zma3nusxwglfyzm0snar.mp4"
+  },
+  {
+   "file": "tjr_20230526_201721.mp4",
+   "streamer": "tjr",
+   "score": 0,
+   "campaign": "tjr",
+   "caption": "This is why TJR wins\n\nType 🔥 if you saw it coming\n\n#TJR #trading #daytrading #viral",
+   "added": "2026-12-07T14:23:53Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/tjr_20230526_201721.mp4",
+   "bytes": 34473317,
+   "asset_updated": "2026-12-07T14:24:01Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796653502/kdbyqlakqsotb3ai0z8h.mp4"
+  },
+  {
+   "file": "tjr_20230526_201021.mp4",
+   "streamer": "tjr",
+   "score": 0,
+   "campaign": "tjr",
+   "caption": "TJR on discipline vs luck\n\nBe honest… 👇\n\n#TJR #trading #daytrading #viral",
+   "added": "2026-12-07T14:23:43Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/tjr_20230526_201021.mp4",
+   "bytes": 42521901,
+   "asset_updated": "2026-12-07T14:23:52Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796653516/zqweo3tfkzfktkpegkvy.mp4"
+  },
   {
    "hook": "TJR's reaction says it all",
    "quality": 3.88,
