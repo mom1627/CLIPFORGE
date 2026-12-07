@@ -498,6 +498,8 @@ def build_overlay_frames(words, hook: str, width: int, height: int, duration: fl
     hook_fill = (255, 255, 255, 255) if split else (255, 210, 0, 255)
     hook_end = duration if style in ("box", "glow") else min(hook_seconds, duration)
     if style == "word":
+        return _phrase_frames(words, hook, width, height, duration, outdir)
+    if style == "single":
         return _word_frames(words, width, height, duration, outdir)
     subs = [(a, min(b, duration), wrap(_esc(t), 14)) for a, b, t in group_words(words) if a < duration]
     cuts = sorted({0.0, hook_end, duration, *[x for a, b, _ in subs for x in (a, b)]})
@@ -738,6 +740,122 @@ def _word_frames(words, width: int, height: int, duration: float, outdir: Path) 
         t = b
     if duration > t + 0.01:
         lines += [f"file '{empty.name}'", f"duration {duration - t:.3f}"]
+    if len(lines) < 3:
+        raise RuntimeError("Clip zu kurz fuer Untertitel")
+    lines.append(lines[-2])
+    lst = outdir / "overlay.txt"
+    lst.write_text("\n".join(lines) + "\n", encoding="utf-8")
+    return lst
+
+
+def phrase_chunks(words, duration: float, max_words: int = 3, max_gap: float = 0.35):
+    """Untertitel als kurze Satzstücke (max. 3 Wörter, Bruch an Satzzeichen/Pause).
+    Liefert [(start, ende, [wort, ...], [(wort_start, wort_ende), ...])]."""
+    import re as _re
+    ws = []
+    for a, b, t in words:
+        a, b = float(a), float(b)
+        clean = _re.sub(r"[^\w'$%äöüÄÖÜß-]", "", str(t)).upper()
+        if clean and a < duration:
+            ws.append((a, min(b, duration), censor(clean), str(t).strip()[-1:] in ".?!,;:"))
+    chunks, cur = [], []
+    for i, w in enumerate(ws):
+        if cur and (len(cur) >= max_words or w[0] - cur[-1][1] > max_gap or cur[-1][3]):
+            chunks.append(cur); cur = []
+        cur.append(w)
+    if cur:
+        chunks.append(cur)
+    out = []
+    for i, c in enumerate(chunks):
+        nxt = chunks[i + 1][0][0] if i + 1 < len(chunks) else duration
+        end = min(duration, max(c[-1][1], min(nxt, c[-1][1] + 0.6)))
+        times = [(w[0], c[j + 1][0] if j + 1 < len(c) else end) for j, w in enumerate(c)]
+        out.append((c[0][0], end, [w[2] for w in c], times))
+    return out
+
+
+def _phrase_frames(words, hook: str, width: int, height: int, duration: float, outdir: Path,
+                   hook_seconds: float = 3.0) -> Path:
+    """Stil 'word': großer Hook-Titel in den ersten 3 s (stoppt das Scrollen) + Karaoke-Untertitel
+    als Satzstücke unter dem Gesicht: weiß mit schwarzem Rand, aktives Wort gelb und größer,
+    Schlüsselwörter (Zahl, Geld, starkes Wort) rot."""
+    from PIL import Image, ImageDraw, ImageFont
+    import textwrap
+    import campaign
+    outdir.mkdir(parents=True, exist_ok=True)
+    font = lambda size: ImageFont.truetype(str(WORD_FONT), size) if WORD_FONT.is_file() else _font(size)
+    cap_y = round(height * float(os.getenv("PHRASE_Y", "0.64")))
+    base = round(width * 0.105)
+    chunks = phrase_chunks(words, duration)
+    cache = {}
+
+    def draw_hook(img):
+        text = (hook or "").upper().strip()
+        if not text:
+            return
+        d = ImageDraw.Draw(img)
+        size = round(width * 0.095)
+        for _ in range(8):
+            lines = textwrap.wrap(text, width=max(8, int(width * 0.9 / (size * 0.48))))
+            if len(lines) <= 3 and all(d.textlength(l, font=font(size)) <= width * 0.9 for l in lines):
+                break
+            size -= 8
+        f = font(size)
+        y = round(height * 0.035)
+        for l in lines:
+            d.text((width // 2, y), l, font=f, fill=(255, 255, 255, 255), anchor="mt",
+                   stroke_width=max(5, size // 12), stroke_fill=(0, 0, 0, 255))
+            y += round(size * 1.08)
+
+    def render(ci, active, pop, hook_on):
+        key = (ci, active, pop, hook_on)
+        if key in cache:
+            return cache[key]
+        img = Image.new("RGBA", (width, height), (0, 0, 0, 0))
+        if hook_on:
+            draw_hook(img)
+        if ci is not None:
+            d = ImageDraw.Draw(img)
+            ws = chunks[ci][2]
+            sizes = [round(base * (1.22 if (j == active and pop) else 1.12 if j == active else 1.0)) for j in range(len(ws))]
+            total = lambda: sum(d.textlength(w, font=font(sz)) for w, sz in zip(ws, sizes)) + base * 0.28 * (len(ws) - 1)
+            while total() > width * 0.92 and min(sizes) > 40:
+                sizes = [round(sz * 0.92) for sz in sizes]
+            x = (width - total()) / 2
+            for j, (w, sz) in enumerate(zip(ws, sizes)):
+                col = ((255, 214, 0, 255) if j == active else
+                       (232, 38, 43, 255) if is_emphasis(w) else (255, 255, 255, 255))
+                d.text((x, cap_y), w, font=font(sz), fill=col, anchor="ls",
+                       stroke_width=max(5, sz // 11), stroke_fill=(0, 0, 0, 255))
+                x += d.textlength(w, font=font(sz)) + base * 0.28
+        campaign.paste_logo(img, width, height)
+        p = outdir / f"p{len(cache):04d}.png"
+        img.save(p, optimize=True)
+        cache[key] = p
+        return p
+
+    # Zeitleiste: (start, ende, chunk, aktives Wort, pop)
+    segs, t = [], 0.0
+    for ci, (a, b, ws, times) in enumerate(chunks):
+        if a > t + 0.01:
+            segs.append((t, a, None, None, False))
+        for j, (wa, wb) in enumerate(times):
+            pop = min(0.08, (wb - wa) / 2)
+            if pop >= 0.04:
+                segs.append((wa, wa + pop, ci, j, True))
+                segs.append((wa + pop, wb, ci, j, False))
+            else:
+                segs.append((wa, wb, ci, j, False))
+        t = b
+    if duration > t + 0.01:
+        segs.append((t, duration, None, None, False))
+    lines = ["ffconcat version 1.0"]
+    for a, b, ci, j, pop in segs:
+        parts = [(a, min(b, hook_seconds), True), (max(a, hook_seconds), b, False)] if a < hook_seconds < b \
+            else [(a, b, a < hook_seconds)]
+        for pa, pb, hook_on in parts:
+            if pb - pa >= 0.005:
+                lines += [f"file '{render(ci, j, pop, hook_on).name}'", f"duration {pb - pa:.3f}"]
     if len(lines) < 3:
         raise RuntimeError("Clip zu kurz fuer Untertitel")
     lines.append(lines[-2])
