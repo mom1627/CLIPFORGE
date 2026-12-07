@@ -673,7 +673,7 @@ def pro_edit_filter(words, width: int, height: int, duration: float = 60.0, scal
     zw = f"trunc({width}*({expr})/2)*2"
     zh = f"trunc({height}*({expr})/2)*2"
     return (f",scale=w='{zw}':h='{zh}':eval=frame:flags=lanczos,"
-            f"crop={width}:{height}:'(iw-{width})/2':'(ih-{height})*0.3',"
+            f"crop={width}:{height}:'(iw-{width})/2':'(ih-{height})*0.05',"
             f"eq=contrast=1.08:saturation=1.12:brightness='-0.01+{flash}':eval=frame,"
             f"vignette=angle=PI/5")
 
@@ -699,7 +699,7 @@ def _word_frames(words, width: int, height: int, duration: float, outdir: Path) 
     from PIL import Image, ImageDraw, ImageFont
     outdir.mkdir(parents=True, exist_ok=True)
     color = tuple(int(os.getenv("WORD_COLOR", "E8262B")[i:i + 2], 16) for i in (0, 2, 4)) + (255,)
-    y = round(height * float(os.getenv("WORD_Y", "0.13")))
+    y = round(height * float(os.getenv("WORD_Y", "0.10")))
     cues = word_cues(words, duration)
     empty = outdir / "w_empty.png"
     Image.new("RGBA", (width, height), (0, 0, 0, 0)).save(empty)
