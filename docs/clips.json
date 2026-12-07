@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-07T08:06:00+00:00",
+ "updated": "2026-12-07T08:40:47+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "summit1g was NOT ready",
+   "quality": 2.69,
+   "game": "World of Warcraft",
+   "file": "clipforge_summit1g_20261207_083730.mp4",
+   "streamer": "summit1g",
+   "score": 5.78,
+   "caption": "summit1g was NOT ready\n\nType 🔥 if you saw it coming\n\n#summit1g",
+   "added": "2026-12-07T08:40:32Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_summit1g_20261207_083730.mp4",
+   "bytes": 67474866,
+   "asset_updated": "2026-12-07T08:40:34Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796632845/pq4nmon5d2r4octvidp9.mp4",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "This escalated fast",
    "quality": 4.98,
@@ -31,21 +47,6 @@
    "bytes": 53789135,
    "asset_updated": "2026-12-07T07:30:07Z",
    "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796628623/a164aht79hrv47a47a7h.mp4",
-   "campaign": ""
-  },
-  {
-   "hook": "He really said that",
-   "quality": 2.57,
-   "file": "zackrawrr_20261205_022923.mp4",
-   "streamer": "zackrawrr",
-   "score": 10666.67,
-   "caption": "He really said that – zackrawrr\n\nTag someone who would do this\n\n#zackrawrr",
-   "source": "https://www.twitch.tv/videos/2949106274",
-   "added": "2026-12-07T07:30:00Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/zackrawrr_20261205_022923.mp4",
-   "bytes": 107213138,
-   "asset_updated": "2026-12-07T07:30:04Z",
-   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796628640/ubvsmzyruqtpnn2estwl.mp4",
    "campaign": ""
   },
   {
