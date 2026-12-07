@@ -323,13 +323,24 @@ def transcribe(path: Path):
     pcm = subprocess.run(["ffmpeg", "-hide_banner", "-loglevel", "error", "-i", str(path), "-vn", "-ac", "1", "-ar", "16000",
                           "-f", "f32le", "-"], capture_output=True, timeout=120).stdout
     audio = np.frombuffer(pcm[: len(pcm) // 4 * 4], dtype=np.float32)   # kein PyAV noetig
-    segs, info = model.transcribe(audio, language=lang, word_timestamps=True, vad_filter=True, beam_size=1)
-    words = []
-    for s in segs:
-        for w in (s.words or []):
-            words.append((w.start, w.end, w.word))
-            PROBS[(round(w.start, 2), w.word)] = float(getattr(w, "probability", 1.0) or 0.0)
-    return words, info.language
+    def run(**kw):
+        segs, info = model.transcribe(audio, language=lang, word_timestamps=True, **kw)
+        out = []
+        for s in segs:
+            for w in (s.words or []):
+                out.append((w.start, w.end, w.word))
+                PROBS[(round(w.start, 2), w.word)] = float(getattr(w, "probability", 1.0) or 0.0)
+        return out, info.language
+    words, language = run(vad_filter=True, beam_size=1)
+    dur = len(audio) / 16000
+    covered = (words[-1][1] - words[0][0]) if words else 0.0
+    if dur > 20 and (not words or words[0][0] > 6 or covered < dur * 0.7):
+        # Whisper hat Teile verschluckt (z. B. ganze erste 30 s leer): gründlicher zweiter Durchgang
+        w2, l2 = run(vad_filter=False, beam_size=5, condition_on_previous_text=False)
+        if len(w2) > len(words):
+            print(f"Whisper 2. Durchgang: {len(words)} -> {len(w2)} Wörter", flush=True)
+            words, language = w2, l2
+    return words, language
 
 
 def probe(path: Path):
@@ -609,7 +620,8 @@ def word_cues(words, duration: float, max_len: float = 1.2) -> list[tuple[float,
 
 EMPHASIS = {"never", "always", "million", "millions", "billion", "rich", "money", "years", "year", "free", "broke",
             "best", "worst", "secret", "truth", "honest", "lost", "losing", "win", "winning", "profit", "house",
-            "insane", "crazy", "everything", "nothing", "nobody", "everyone", "quit", "fail", "failed", "dream"}
+            "insane", "crazy", "everything", "nothing", "nobody", "everyone", "quit", "fail", "failed", "dream",
+            "thousand", "thousands", "hundred", "risk", "strategy", "lambo", "loss", "losses"}
 
 
 def is_emphasis(word: str) -> bool:
