@@ -225,7 +225,8 @@ def render_vertical(source: Path, dest: Path, start: float, clip_seconds: int, d
             for s_, x_ in reversed(path[:-1]):
                 nxt = path[path.index([s_, x_]) + 1][0]
                 xexpr = f"if(lt(t,{float(nxt)}),{min(1.0, max(0.0, float(x_)))},{xexpr})"
-        filt = (f"[0:v]scale=-2:{height}:flags=lanczos,crop={width}:{height}:'(iw-{width})*{xexpr}':0,"
+        filt = (f"[0:v]hqdn3d=1.5:1.2:3:3,scale=-2:{height}:flags=lanczos,crop={width}:{height}:'(iw-{width})*{xexpr}':0,"
+                "cas=0.5,"
                 "format=yuv420p,tpad=stop_mode=clone:stop_duration=2[v]")
     cmd = ["ffmpeg", "-hide_banner", "-loglevel", "error", "-y", "-ss", str(start),
            "-i", str(source), "-t", str(min(clip_seconds, duration - start)),
