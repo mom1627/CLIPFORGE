@@ -486,6 +486,8 @@ def build_overlay_frames(words, hook: str, width: int, height: int, duration: fl
     f_box, f_quote = _font(round(width * 0.074)), _font(round(width * 0.066))
     hook_fill = (255, 255, 255, 255) if split else (255, 210, 0, 255)
     hook_end = duration if style in ("box", "glow") else min(hook_seconds, duration)
+    if style == "word":
+        return _word_frames(words, width, height, duration, outdir)
     subs = [(a, min(b, duration), wrap(_esc(t), 14)) for a, b, t in group_words(words) if a < duration]
     cuts = sorted({0.0, hook_end, duration, *[x for a, b, _ in subs for x in (a, b)]})
     cuts = [c for c in cuts if 0 <= c <= duration]
@@ -577,3 +579,70 @@ def add_captions(mp4: Path, channel: str, seed: str = "", split: bool | None = N
     finally:
         if tmp is not None:
             shutil.rmtree(tmp, ignore_errors=True)
+
+
+WORD_FONT = Path(__file__).resolve().parent.parent / "fonts" / "Anton-Regular.ttf"
+
+
+def censor(word: str) -> str:
+    """Schimpfwort entschärfen (F*CK), damit TikTok die Reichweite nicht drosselt."""
+    import re as _re
+    core = _re.sub(r"[^\wäöüß]", "", word.lower())
+    if core in PROFANITY and len(word) > 2:
+        return word[0] + "*" * (len(word) - 2) + word[-1]
+    return word
+
+
+def word_cues(words, duration: float, max_len: float = 1.2) -> list[tuple[float, float, str]]:
+    """Ein Wort pro Einblendung (wie virale Interview-Clips): von Wortbeginn bis zum nächsten Wort."""
+    import re as _re
+    ws = [(float(a), float(b), _re.sub(r"[^\w'$%äöüÄÖÜß-]", "", str(t)).upper()) for a, b, t in words]
+    ws = [w for w in ws if w[2] and w[0] < duration]
+    out = []
+    for i, (a, b, t) in enumerate(ws):
+        nxt = ws[i + 1][0] if i + 1 < len(ws) else duration
+        end = min(duration, max(b, min(nxt, a + max_len)))
+        if end - a >= 0.05:
+            out.append((a, end, censor(t)))
+    return out
+
+
+def _word_frames(words, width: int, height: int, duration: float, outdir: Path) -> Path:
+    """Stil 'word': ein großes rotes Wort oben (Anton), kein Hook-Kasten, nichts verdeckt das Gesicht."""
+    from PIL import Image, ImageDraw, ImageFont
+    outdir.mkdir(parents=True, exist_ok=True)
+    color = tuple(int(os.getenv("WORD_COLOR", "E8262B")[i:i + 2], 16) for i in (0, 2, 4)) + (255,)
+    y = round(height * float(os.getenv("WORD_Y", "0.13")))
+    cues = word_cues(words, duration)
+    empty = outdir / "w_empty.png"
+    Image.new("RGBA", (width, height), (0, 0, 0, 0)).save(empty)
+    lines, t, cache = ["ffconcat version 1.0"], 0.0, {}
+    for a, b, w in cues:
+        if a > t + 0.01:
+            lines += [f"file '{empty.name}'", f"duration {a - t:.3f}"]
+        if w not in cache:
+            size = round(width * 0.17)
+            font = ImageFont.truetype(str(WORD_FONT), size) if WORD_FONT.is_file() else _font(size)
+            d0 = ImageDraw.Draw(Image.new("RGBA", (1, 1)))
+            while size > 40 and d0.textlength(w, font=font) > width * 0.9:
+                size -= 6
+                font = ImageFont.truetype(str(WORD_FONT), size) if WORD_FONT.is_file() else _font(size)
+            img = Image.new("RGBA", (width, height), (0, 0, 0, 0))
+            d = ImageDraw.Draw(img)
+            d.text((width // 2, y), w, font=font, fill=color, anchor="mt",
+                   stroke_width=max(2, size // 40), stroke_fill=(0, 0, 0, 90))
+            import campaign
+            campaign.paste_logo(img, width, height)
+            p = outdir / f"w{len(cache):03d}.png"
+            img.save(p, optimize=True)
+            cache[w] = p
+        lines += [f"file '{cache[w].name}'", f"duration {b - a:.3f}"]
+        t = b
+    if duration > t + 0.01:
+        lines += [f"file '{empty.name}'", f"duration {duration - t:.3f}"]
+    if len(lines) < 3:
+        raise RuntimeError("Clip zu kurz fuer Untertitel")
+    lines.append(lines[-2])
+    lst = outdir / "overlay.txt"
+    lst.write_text("\n".join(lines) + "\n", encoding="utf-8")
+    return lst
