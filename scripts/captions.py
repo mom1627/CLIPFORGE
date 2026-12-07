@@ -646,6 +646,11 @@ def _sentence_cuts(words, min_shot: float = 2.4) -> list[float]:
     return cuts
 
 
+def grade_filter() -> str:
+    """Nur Farbe: Kontrast/Sättigung + Vignette, ohne Zoom (Nutzer: Reinzoomen sieht komisch aus)."""
+    return ",eq=contrast=1.08:saturation=1.12:brightness=-0.01,vignette=angle=PI/5"
+
+
 def pro_edit_filter(words, width: int, height: int, duration: float = 60.0, scale: float = 1.12,
                     drift: float = 0.04, min_shot: float = 2.4) -> str:
     """Schnitt nach dem Short-Form-Playbook (claude-video-editor, Regeln 1/3/5/7):
