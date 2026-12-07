@@ -161,7 +161,32 @@ def list_recent_vods(channel: str, token: str, cutoff: datetime, limit: int,
                          "game_id": row.get("game_id", "")})
         except (KeyError, ValueError, TypeError):
             continue
+    if not vods:  # Helix lieferte nichts: öffentliche Videoseite per yt-dlp als Ersatz
+        vods = ytdlp_recent_vods(channel, cutoff, limit, title_filter)
     return vods[:limit]
+
+
+def ytdlp_recent_vods(channel: str, cutoff: datetime, limit: int, title_filter: str) -> list[dict]:
+    """Ersatzweg: neueste öffentliche Aufzeichnungen über die Twitch-Videoseite (yt-dlp)."""
+    try:
+        listing = cmd(["yt-dlp", "--ignore-config", "--no-warnings", "--flat-playlist",
+                       "--playlist-end", str(max(2, limit)), "--print", "%(id)s",
+                       f"https://www.twitch.tv/{channel}/videos?filter=archives&sort=time"]).stdout
+    except Exception:
+        return []
+    vods = []
+    for vid in [x.strip() for x in listing.splitlines() if x.strip()][:max(2, limit)]:
+        try:
+            v = url_vod("https://www.twitch.tv/videos/" + vid.lstrip("v"), channel)
+        except Exception:
+            continue
+        started = utc_time(v["created_at"])
+        if started + timedelta(seconds=v["duration"]) < cutoff or v["duration"] < 61:
+            continue
+        if title_filter and title_filter.lower() not in v.get("title", "").lower():
+            continue
+        vods.append(v)
+    return vods
 
 
 def scan_windows(length: int, seconds: int, count: int) -> list[tuple[int, int]]:
