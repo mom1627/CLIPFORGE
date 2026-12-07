@@ -631,9 +631,8 @@ def is_emphasis(word: str) -> bool:
     return bool(_re.search(r"\d|\$|%", w)) or w in EMPHASIS
 
 
-def zoom_filter(words, width: int, height: int, scale: float = 1.12, min_shot: float = 2.4) -> str:
-    """Harte Zoom-Sprünge (100 % <-> 112 %) an Satzanfängen – hält die Aufmerksamkeit wie ein Schnitt.
-    Liefert ein Filter-Stück für ffmpeg (beginnt mit Komma) oder '' ohne passende Stellen."""
+def _sentence_cuts(words, min_shot: float = 2.4) -> list[float]:
+    """Schnittpunkte an Satzanfängen (Satzzeichen oder Pause > 0,45 s), mind. min_shot auseinander."""
     cuts, last = [], 0.0
     prev_end, prev_txt = None, "."
     for a, b, t in words:
@@ -642,6 +641,47 @@ def zoom_filter(words, width: int, height: int, scale: float = 1.12, min_shot: f
         if new_sentence and a - last >= min_shot and a > 0.5:
             cuts.append(round(a, 2)); last = a
         prev_end, prev_txt = float(b), t
+    return cuts
+
+
+def pro_edit_filter(words, width: int, height: int, duration: float = 60.0, scale: float = 1.12,
+                    drift: float = 0.04, min_shot: float = 2.4) -> str:
+    """Schnitt nach dem Short-Form-Playbook (claude-video-editor, Regeln 1/3/5/7):
+    - kein toter Frame: langsamer Ken-Burns-Push in jeder Einstellung,
+    - Zoom-Sprung 100 % <-> 112 % an Satzanfängen,
+    - wechselnde Übergänge: abwechselnd harter Schnitt und kurzer Weiß-Blitz,
+    - Punch-Zoom auf Schlüsselwörtern (Zahl, Geld, starkes Wort), höchstens alle 3 s,
+    - Gesicht graden (Kontrast/Sättigung) + Vignette.
+    Liefert ein ffmpeg-Filterstück (beginnt mit Komma)."""
+    import re as _re
+    cuts = _sentence_cuts(words, min_shot)
+    bounds = [0.0] + cuts + [float(duration)]
+    seg = lambda i: (f"({scale if i % 2 else 1.0}+{drift}*(t-{bounds[i]})"
+                     f"/{max(0.5, bounds[i + 1] - bounds[i]):.2f})")
+    expr = seg(len(bounds) - 2)
+    for i in range(len(bounds) - 3, -1, -1):
+        expr = f"if(lt(t,{bounds[i + 1]}),{seg(i)},{expr})"
+    punches, lastp = [], -9.0
+    for a, _b, t in words:
+        a = float(a)
+        w = _re.sub(r"[^\w$%']", "", str(t))
+        if w and is_emphasis(w) and a - lastp >= 3.0 and all(abs(a - c) > 0.4 for c in cuts) and a < duration - 0.5:
+            punches.append(round(a, 2)); lastp = a
+    for p in punches:
+        expr += f"+0.07*gte(t,{p})*max(0,1-(t-{p})/0.35)"
+    flash = "+".join(f"0.28*gte(t,{c})*max(0,1-(t-{c})/0.14)" for c in cuts[1::2]) or "0"
+    zw = f"trunc({width}*({expr})/2)*2"
+    zh = f"trunc({height}*({expr})/2)*2"
+    return (f",scale=w='{zw}':h='{zh}':eval=frame:flags=lanczos,"
+            f"crop={width}:{height}:'(iw-{width})/2':'(ih-{height})*0.3',"
+            f"eq=contrast=1.08:saturation=1.12:brightness='-0.01+{flash}':eval=frame,"
+            f"vignette=angle=PI/5")
+
+
+def zoom_filter(words, width: int, height: int, scale: float = 1.12, min_shot: float = 2.4) -> str:
+    """Harte Zoom-Sprünge (100 % <-> 112 %) an Satzanfängen – hält die Aufmerksamkeit wie ein Schnitt.
+    Liefert ein Filter-Stück für ffmpeg (beginnt mit Komma) oder '' ohne passende Stellen."""
+    cuts = _sentence_cuts(words, min_shot)
     if not cuts:
         return ""
     val = lambda i: scale if i % 2 else 1.0  # Abschnitt i: 1.0 bis zum ersten Schnitt, dann 1.12, dann 1.0 ...
@@ -664,27 +704,37 @@ def _word_frames(words, width: int, height: int, duration: float, outdir: Path) 
     empty = outdir / "w_empty.png"
     Image.new("RGBA", (width, height), (0, 0, 0, 0)).save(empty)
     lines, t, cache = ["ffconcat version 1.0"], 0.0, {}
-    for a, b, w in cues:
-        if a > t + 0.01:
-            lines += [f"file '{empty.name}'", f"duration {a - t:.3f}"]
-        if w not in cache:
+    def render(w: str, pop: bool) -> Path:
+        # Playbook-Regel 8: Wörter "poppen" (erst 118 %, dann normal), fester schwarzer Rand statt Kasten
+        key = (w, pop)
+        if key not in cache:
             emph = is_emphasis(w)
-            size = round(width * (0.21 if emph else 0.17))
+            size = round(width * (0.21 if emph else 0.17) * (1.18 if pop else 1.0))
             font = ImageFont.truetype(str(WORD_FONT), size) if WORD_FONT.is_file() else _font(size)
             d0 = ImageDraw.Draw(Image.new("RGBA", (1, 1)))
-            while size > 40 and d0.textlength(w, font=font) > width * 0.9:
+            while size > 40 and d0.textlength(w, font=font) > width * (0.94 if pop else 0.9):
                 size -= 6
                 font = ImageFont.truetype(str(WORD_FONT), size) if WORD_FONT.is_file() else _font(size)
             img = Image.new("RGBA", (width, height), (0, 0, 0, 0))
             d = ImageDraw.Draw(img)
             d.text((width // 2, y), w, font=font, fill=(255, 214, 0, 255) if emph else color, anchor="mt",
-                   stroke_width=max(2, size // 40), stroke_fill=(0, 0, 0, 90))
+                   stroke_width=max(4, size // 20), stroke_fill=(0, 0, 0, 255))
             import campaign
             campaign.paste_logo(img, width, height)
             p = outdir / f"w{len(cache):03d}.png"
             img.save(p, optimize=True)
-            cache[w] = p
-        lines += [f"file '{cache[w].name}'", f"duration {b - a:.3f}"]
+            cache[key] = p
+        return cache[key]
+
+    for a, b, w in cues:
+        if a > t + 0.01:
+            lines += [f"file '{empty.name}'", f"duration {a - t:.3f}"]
+        pop = min(0.09, (b - a) / 2)
+        if pop >= 0.04:
+            lines += [f"file '{render(w, True).name}'", f"duration {pop:.3f}"]
+            lines += [f"file '{render(w, False).name}'", f"duration {b - a - pop:.3f}"]
+        else:
+            lines += [f"file '{render(w, False).name}'", f"duration {b - a:.3f}"]
         t = b
     if duration > t + 0.01:
         lines += [f"file '{empty.name}'", f"duration {duration - t:.3f}"]
