@@ -41,3 +41,21 @@ class ProEdit(unittest.TestCase):
         self.assertIn("0.07*gte(t,7.0)", f)          # Punch auf "never"
         self.assertIn("eq=contrast=1.08", f)
         self.assertIn("vignette", f)
+
+
+class Phrases(unittest.TestCase):
+    def test_chunks_break_on_punctuation_and_size(self):
+        w = [(0, .2, "You"), (.2, .4, "are"), (.4, .6, "six"), (.6, .8, "months"), (.8, 1.0, "away."), (1.1, 1.3, "Kill")]
+        ch = captions.phrase_chunks(w, 5.0)
+        self.assertEqual([c[2] for c in ch], [["YOU", "ARE", "SIX"], ["MONTHS", "AWAY"], ["KILL"]])
+
+    def test_render_hook_and_phrases(self):
+        import tempfile
+        from pathlib import Path
+        w = [(0.5, 0.9, "You"), (0.9, 1.3, "are"), (1.3, 2.0, "broke."), (3.5, 4.0, "Million")]
+        with tempfile.TemporaryDirectory() as d:
+            lst = captions.build_overlay_frames(w, "He was broke at 22", 1080, 1920, 6.0, Path(d), style="word")
+            txt = lst.read_text()
+            durs = [float(l.split()[1]) for l in txt.splitlines() if l.startswith("duration")]
+            self.assertAlmostEqual(sum(durs), 6.0, places=2)
+            self.assertGreater(txt.count("file"), 6)
