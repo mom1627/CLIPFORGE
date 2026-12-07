@@ -1,7 +1,19 @@
 {
- "updated": "2026-12-07T16:30:38+00:00",
+ "updated": "2026-12-07T16:36:09+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "file": "tjr_20261117_170627.mp4",
+   "streamer": "tjr",
+   "score": 0,
+   "campaign": "tjr",
+   "caption": "TJR explains how he got rich\n\nWho's wrong here? 👇\n\n#TJR #trading #daytrading #viral",
+   "added": "2026-12-07T16:35:13Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/tjr_20261117_170627.mp4",
+   "bytes": 40863234,
+   "asset_updated": "2026-12-07T16:35:26Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796661368/ntnjowb0nskm5kidh8f8.mp4"
+  },
   {
    "hook": "Nobody saw this coming",
    "quality": 3.78,
