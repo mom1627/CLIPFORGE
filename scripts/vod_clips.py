@@ -511,6 +511,8 @@ def produce(candidate: Candidate, vod: dict, folder: Path, cams: dict) -> dict:
         # Interview/YouTube-Video ohne Webcam (z. B. Marlon x Whop): ganzes Bild mittig, unscharfer Rand
         layout = str(c.get("layout") or "split")
         os.environ["VIDEO_FIT"] = layout
+        if c.get("caption_style"):  # z. B. TJR: 'word' = ein rotes Wort oben (wie virale Interview-Clips)
+            os.environ["CAPTION_STYLE"] = str(c["caption_style"])
         # Kampagnen mit "Creator muss im Fokus sein": größere Facecam (40 % statt 30 % der Höhe)
         os.environ["GAMEPLAY_ASPECT"] = "" if c.get("focus") == "creator" else "4:5"
         if c.get("language"):
@@ -577,7 +579,7 @@ def produce(candidate: Candidate, vod: dict, folder: Path, cams: dict) -> dict:
                   "-c:v", "libx264", "-preset", "medium", "-crf", os.getenv("CRF", "17"),
                   "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k",
                   "-movflags", "+faststart", str(Path(output).resolve())]
-        if os.getenv("CAPTION_STYLE", "glow") in ("box", "glow"):
+        if os.getenv("CAPTION_STYLE", "glow") in ("box", "glow", "word"):
             # Weißer Titel-Kasten + roter Zitat-Kasten (echtes Zitat) an der Naht, wie Live-Clips
             if os.getenv("CAPTION_STYLE", "glow") == "glow":
                 title = captions.make_hook(candidate.channel, filename, language, words,
