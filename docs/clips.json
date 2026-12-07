@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-07T02:51:53+00:00",
+ "updated": "2026-12-07T03:31:39+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "Did xQc go too far?",
+   "quality": 3.86,
+   "game": "Fortnite",
+   "file": "clipforge_xqc_20261207_032615.mp4",
+   "streamer": "xqc",
+   "score": 6.23,
+   "caption": "Did xQc go too far?\n\nWould you forgive him? 👇\n\n#xqc",
+   "added": "2026-12-07T03:31:16Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_xqc_20261207_032615.mp4",
+   "bytes": 110990225,
+   "asset_updated": "2026-12-07T03:31:19Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796614298/gij3w6yp6dfcwh0czc5e.mp4",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "WAIT, WHAT'S YOUR NAME?",
    "quality": 10.24,
@@ -483,22 +499,6 @@
    "bytes": 35326437,
    "asset_updated": "2026-12-05T19:45:56Z",
    "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796499966/lyyfqzoridbijv9mi1d9.mp4",
-   "campaign": "",
-   "source": ""
-  },
-  {
-   "hook": "WHY THEY'RE DROPPING?",
-   "quality": 3.58,
-   "game": "Fortnite",
-   "file": "clipforge_ohnepixel_20261205_181917.mp4",
-   "streamer": "ohnepixel",
-   "score": 5.89,
-   "caption": "WHY THEY'RE DROPPING? – ohnePixel\n\nBe honest… 👇\n\n#ohnepixel",
-   "added": "2026-12-05T18:23:40Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_ohnepixel_20261205_181917.mp4",
-   "bytes": 92999771,
-   "asset_updated": "2026-12-05T18:23:44Z",
-   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796495041/ikfoyqhiaaktpptsanje.mp4",
    "campaign": "",
    "source": ""
   },
