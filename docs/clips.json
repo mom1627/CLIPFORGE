@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-07T05:08:07+00:00",
+ "updated": "2026-12-07T06:22:01+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "Is xQc wrong for this?",
+   "quality": 2.2,
+   "game": "ROB RUN",
+   "file": "clipforge_xqc_20261207_061820.mp4",
+   "streamer": "xqc",
+   "score": 8.12,
+   "caption": "Is xQc wrong for this?\n\nWould you forgive him? 👇\n\n#xqc",
+   "added": "2026-12-07T06:21:44Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_xqc_20261207_061820.mp4",
+   "bytes": 86031895,
+   "asset_updated": "2026-12-07T06:21:47Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796624519/aing5twhwxbtvt3aw1rn.mp4",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "xQc was NOT ready",
    "quality": 4.1,
@@ -894,22 +910,6 @@
    "bytes": 50163723,
    "asset_updated": "2026-12-04T06:40:07Z",
    "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796366418/pd90rn22knnjczzvtbgq.mp4",
-   "campaign": "",
-   "source": ""
-  },
-  {
-   "hook": "xQc was NOT ready",
-   "quality": 3.69,
-   "game": "ROB RUN",
-   "file": "clipforge_xqc_20261204_054221.mp4",
-   "streamer": "xqc",
-   "score": 6.31,
-   "caption": "xQc was NOT ready\n\nWould you forgive him? 👇\n\n#xqc",
-   "added": "2026-12-04T05:45:32Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_xqc_20261204_054221.mp4",
-   "bytes": 63532339,
-   "asset_updated": "2026-12-04T05:45:35Z",
-   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796363147/iybyc4vugowbk34au3zt.mp4",
    "campaign": "",
    "source": ""
   },
