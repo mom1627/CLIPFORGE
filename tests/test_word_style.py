@@ -29,3 +29,15 @@ class Attention(unittest.TestCase):
         f = captions.zoom_filter(w, 1080, 1920)
         self.assertIn("if(lt(t,3.0),1.0,if(lt(t,6.0),1.12,1.0))", f)
         self.assertEqual(captions.zoom_filter([], 1080, 1920), "")
+
+
+class ProEdit(unittest.TestCase):
+    def test_pro_edit_has_push_flash_punch_grade(self):
+        w = [(0.0, 0.4, "a."), (3.0, 3.4, "b."), (6.0, 6.5, "c."), (7.0, 7.3, "never"), (10.0, 10.3, "x")]
+        f = captions.pro_edit_filter(w, 1080, 1920, duration=12)
+        self.assertIn("1.0+0.04*(t-0.0)", f)        # Ken-Burns-Push in Einstellung 1
+        self.assertIn("0.28*gte(t,6.0)", f)          # Weiß-Blitz nur an jedem 2. Schnitt
+        self.assertNotIn("0.28*gte(t,3.0)", f)
+        self.assertIn("0.07*gte(t,7.0)", f)          # Punch auf "never"
+        self.assertIn("eq=contrast=1.08", f)
+        self.assertIn("vignette", f)

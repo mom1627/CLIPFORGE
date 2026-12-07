@@ -595,7 +595,7 @@ def produce(candidate: Candidate, vod: dict, folder: Path, cams: dict) -> dict:
                  "-i", str(Path(prelim).resolve()),
                  "-f", "concat", "-safe", "0", "-i", str(lst.resolve()),
                  "-filter_complex", "[0:v]tpad=stop_mode=clone:stop_duration=1,fps=30"
-                                    + (captions.zoom_filter(words, width, height) if os.getenv("CAPTION_STYLE") == "word" else "")
+                                    + (captions.pro_edit_filter(words, width, height) if os.getenv("CAPTION_STYLE") == "word" else "")
                                     + "[b];[b][1:v]overlay=0:0:eof_action=repeat:format=auto[v]",
                  "-map", "[v]", "-map", "0:a?"] + master
         else:
