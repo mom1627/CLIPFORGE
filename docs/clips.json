@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-07T18:26:26+00:00",
+ "updated": "2026-12-07T18:32:09+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "Was this planned?",
+   "quality": 4.65,
+   "game": "Fortnite",
+   "file": "clipforge_ohnepixel_20261207_182635.mp4",
+   "streamer": "ohnepixel",
+   "score": 6.27,
+   "caption": "Was this planned? – ohnePixel\n\nTag someone who would do this\n\n#ohnepixel",
+   "added": "2026-12-07T18:31:46Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_ohnepixel_20261207_182635.mp4",
+   "bytes": 83454012,
+   "asset_updated": "2026-12-07T18:31:48Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796668327/ic2k3ieponv4qrtk8mtd.mp4",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "YOU KNOW WHY?",
    "quality": 4.22,
@@ -492,22 +508,6 @@
    "bytes": 37432552,
    "asset_updated": "2026-12-06T10:45:19Z",
    "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796553930/uanefqcy4eafn6erus5e.mp4",
-   "campaign": "",
-   "source": ""
-  },
-  {
-   "hook": "This is why we watch summit1g",
-   "quality": 3.66,
-   "game": "World of Warcraft",
-   "file": "clipforge_summit1g_20261206_103751.mp4",
-   "streamer": "summit1g",
-   "score": 5.8,
-   "caption": "This is why we watch summit1g\n\nTag someone who would do this\n\n#summit1g",
-   "added": "2026-12-06T10:41:25Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_summit1g_20261206_103751.mp4",
-   "bytes": 48463765,
-   "asset_updated": "2026-12-06T10:41:27Z",
-   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796553700/cqzpeflnuqtyvupsbl1x.mp4",
    "campaign": "",
    "source": ""
   },
