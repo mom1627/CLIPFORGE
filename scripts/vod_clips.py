@@ -197,15 +197,17 @@ def vod_section(vod: dict, begin: int, end: int, folder: Path,
                                        "-c:a", "aac"])
         cmd(args + [str(dest)], timeout=900)
         return dest
-    fmt = "bv*[height<=1080]+ba/b[height<=1080]/b" if high_quality else "worst[height<=480]/worst"
+    # Original-Tonspur erzwingen: YouTube liefert sonst KI-synchronisierte Spuren (Deutsch, Ukrainisch ...)
+    fmt = ("bv*[height<=1080]+ba[format_note!*=dubbed]/bv*[height<=1080]+ba/b[height<=1080]/b" if high_quality
+           else "worst[height<=480][format_note!*=dubbed]/worst[height<=480]/worst")
     prefix = folder / label
     args = ["yt-dlp", "--no-playlist", "--ignore-config", "--no-progress",
             "--no-warnings", "--retries", "1", "--fragment-retries", "1",
-            "--socket-timeout", "25", "-f", fmt,
+            "--socket-timeout", "25", "-f", fmt, "-S", "lang",
             "--download-sections", f"*{begin}-{end}",
             "--merge-output-format", "mp4", "-o", str(prefix) + ".%(ext)s"]
     if high_quality:  # beste Bitrate bei 1080p (sonst nimmt yt-dlp oft AV1 mit sehr niedriger Bitrate)
-        args += ["--force-keyframes-at-cuts", "-S", "res:1080,tbr"]
+        args += ["--force-keyframes-at-cuts", "-S", "lang,res:1080,tbr"]
     cmd(args + [vod["url"]], timeout=720 if high_quality else 480)
     matches = [p for p in folder.glob(label + ".*") if p.suffix in (".mp4", ".mkv", ".webm", ".ts")]
     if not matches:
