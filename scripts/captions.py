@@ -607,6 +607,41 @@ def word_cues(words, duration: float, max_len: float = 1.2) -> list[tuple[float,
     return out
 
 
+EMPHASIS = {"never", "always", "million", "millions", "billion", "rich", "money", "years", "year", "free", "broke",
+            "best", "worst", "secret", "truth", "honest", "lost", "losing", "win", "winning", "profit", "house",
+            "insane", "crazy", "everything", "nothing", "nobody", "everyone", "quit", "fail", "failed", "dream"}
+
+
+def is_emphasis(word: str) -> bool:
+    """Schlüsselwort (Zahl, Geld, starkes Wort) -> gelb und größer, wie in viralen Edits."""
+    import re as _re
+    w = word.lower().strip("'")
+    return bool(_re.search(r"\d|\$|%", w)) or w in EMPHASIS
+
+
+def zoom_filter(words, width: int, height: int, scale: float = 1.12, min_shot: float = 2.4) -> str:
+    """Harte Zoom-Sprünge (100 % <-> 112 %) an Satzanfängen – hält die Aufmerksamkeit wie ein Schnitt.
+    Liefert ein Filter-Stück für ffmpeg (beginnt mit Komma) oder '' ohne passende Stellen."""
+    cuts, last = [], 0.0
+    prev_end, prev_txt = None, "."
+    for a, b, t in words:
+        a = float(a)
+        new_sentence = prev_end is None or str(prev_txt).strip()[-1:] in ".?!" or a - prev_end > 0.45
+        if new_sentence and a - last >= min_shot and a > 0.5:
+            cuts.append(round(a, 2)); last = a
+        prev_end, prev_txt = float(b), t
+    if not cuts:
+        return ""
+    val = lambda i: scale if i % 2 else 1.0  # Abschnitt i: 1.0 bis zum ersten Schnitt, dann 1.12, dann 1.0 ...
+    expr = str(val(len(cuts)))
+    for i in range(len(cuts) - 1, -1, -1):
+        expr = f"if(lt(t,{cuts[i]}),{val(i)},{expr})"
+    zw = f"trunc({width}*({expr})/2)*2"
+    zh = f"trunc({height}*({expr})/2)*2"
+    return (f",scale=w='{zw}':h='{zh}':eval=frame:flags=lanczos,"
+            f"crop={width}:{height}:'(iw-{width})/2':'(ih-{height})*0.3'")
+
+
 def _word_frames(words, width: int, height: int, duration: float, outdir: Path) -> Path:
     """Stil 'word': ein großes rotes Wort oben (Anton), kein Hook-Kasten, nichts verdeckt das Gesicht."""
     from PIL import Image, ImageDraw, ImageFont
@@ -621,7 +656,8 @@ def _word_frames(words, width: int, height: int, duration: float, outdir: Path) 
         if a > t + 0.01:
             lines += [f"file '{empty.name}'", f"duration {a - t:.3f}"]
         if w not in cache:
-            size = round(width * 0.17)
+            emph = is_emphasis(w)
+            size = round(width * (0.21 if emph else 0.17))
             font = ImageFont.truetype(str(WORD_FONT), size) if WORD_FONT.is_file() else _font(size)
             d0 = ImageDraw.Draw(Image.new("RGBA", (1, 1)))
             while size > 40 and d0.textlength(w, font=font) > width * 0.9:
@@ -629,7 +665,7 @@ def _word_frames(words, width: int, height: int, duration: float, outdir: Path) 
                 font = ImageFont.truetype(str(WORD_FONT), size) if WORD_FONT.is_file() else _font(size)
             img = Image.new("RGBA", (width, height), (0, 0, 0, 0))
             d = ImageDraw.Draw(img)
-            d.text((width // 2, y), w, font=font, fill=color, anchor="mt",
+            d.text((width // 2, y), w, font=font, fill=(255, 214, 0, 255) if emph else color, anchor="mt",
                    stroke_width=max(2, size // 40), stroke_fill=(0, 0, 0, 90))
             import campaign
             campaign.paste_logo(img, width, height)

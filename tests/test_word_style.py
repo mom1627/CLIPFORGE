@@ -16,3 +16,16 @@ class WordStyle(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class Attention(unittest.TestCase):
+    def test_emphasis(self):
+        self.assertTrue(captions.is_emphasis("$2M"))
+        self.assertTrue(captions.is_emphasis("NEVER"))
+        self.assertFalse(captions.is_emphasis("THE"))
+
+    def test_zoom_alternates_from_normal(self):
+        w = [(0.0, 0.4, "a."), (3.0, 3.4, "b."), (6.0, 6.5, "c")]
+        f = captions.zoom_filter(w, 1080, 1920)
+        self.assertIn("if(lt(t,3.0),1.0,if(lt(t,6.0),1.12,1.0))", f)
+        self.assertEqual(captions.zoom_filter([], 1080, 1920), "")

@@ -204,8 +204,8 @@ def vod_section(vod: dict, begin: int, end: int, folder: Path,
             "--socket-timeout", "25", "-f", fmt,
             "--download-sections", f"*{begin}-{end}",
             "--merge-output-format", "mp4", "-o", str(prefix) + ".%(ext)s"]
-    if high_quality:
-        args += ["--force-keyframes-at-cuts"]
+    if high_quality:  # beste Bitrate bei 1080p (sonst nimmt yt-dlp oft AV1 mit sehr niedriger Bitrate)
+        args += ["--force-keyframes-at-cuts", "-S", "res:1080,tbr"]
     cmd(args + [vod["url"]], timeout=720 if high_quality else 480)
     matches = [p for p in folder.glob(label + ".*") if p.suffix in (".mp4", ".mkv", ".webm", ".ts")]
     if not matches:
@@ -594,8 +594,9 @@ def produce(candidate: Candidate, vod: dict, folder: Path, cams: dict) -> dict:
             subprocess_cmd = ["ffmpeg", "-hide_banner", "-loglevel", "error", "-y",
                  "-i", str(Path(prelim).resolve()),
                  "-f", "concat", "-safe", "0", "-i", str(lst.resolve()),
-                 "-filter_complex", "[0:v]tpad=stop_mode=clone:stop_duration=1,fps=30[b];"
-                                    "[b][1:v]overlay=0:0:eof_action=repeat:format=auto[v]",
+                 "-filter_complex", "[0:v]tpad=stop_mode=clone:stop_duration=1,fps=30"
+                                    + (captions.zoom_filter(words, width, height) if os.getenv("CAPTION_STYLE") == "word" else "")
+                                    + "[b];[b][1:v]overlay=0:0:eof_action=repeat:format=auto[v]",
                  "-map", "[v]", "-map", "0:a?"] + master
         else:
             ass = captions.build_ass(words, hook, width, height, 60, split=True,
