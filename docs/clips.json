@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-07T02:04:42+00:00",
+ "updated": "2026-12-07T02:51:53+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "WAIT, WHAT'S YOUR NAME?",
+   "quality": 10.24,
+   "game": "Fortnite",
+   "file": "clipforge_lacy_20261207_024745.mp4",
+   "streamer": "lacy",
+   "score": 5.79,
+   "caption": "WAIT, WHAT'S YOUR NAME? – Lacy\n\nWho's wrong here? 👇\n\n#lacy",
+   "added": "2026-12-07T02:51:39Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_lacy_20261207_024745.mp4",
+   "bytes": 41935729,
+   "asset_updated": "2026-12-07T02:51:40Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796611911/tuoccqtingrrxgpvzdg3.mp4",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "xQc crossed the line",
    "quality": 3.68,
