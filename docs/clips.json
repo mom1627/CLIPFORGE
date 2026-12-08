@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-08T05:09:34+00:00",
+ "updated": "2026-12-08T05:13:35+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "Lacy was NOT ready",
+   "quality": 4.15,
+   "game": "Just Chatting",
+   "file": "clipforge_lacy_20261208_050943.mp4",
+   "streamer": "lacy",
+   "score": 6.82,
+   "caption": "Lacy was NOT ready\n\nRate this 1-10 👇\n\n#lacy",
+   "added": "2026-12-08T05:13:21Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_lacy_20261208_050943.mp4",
+   "bytes": 41895131,
+   "asset_updated": "2026-12-08T05:13:23Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796706813/bzlqiaxgywvz7qhtbfqd.mp4",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "YO, THIS NIGGA THINKING ABOUT BIGS!",
    "quality": 7.95,
