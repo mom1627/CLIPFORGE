@@ -1,7 +1,22 @@
 {
- "updated": "2026-12-08T07:23:51+00:00",
+ "updated": "2026-12-08T08:00:27+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "Monte hat es übertrieben",
+   "quality": 2.24,
+   "file": "montanablack88_20261205_105624.mp4",
+   "streamer": "montanablack88",
+   "score": 1857.14,
+   "caption": "Monte hat es übertrieben\n\nWas he right or wrong? 👇\n\n#gta6 #gtavi #viral #montanablack88",
+   "source": "https://www.twitch.tv/videos/2949711993",
+   "added": "2026-12-08T08:00:04Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/montanablack88_20261205_105624.mp4",
+   "bytes": 92418633,
+   "asset_updated": "2026-12-08T08:00:07Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796716824/dhowptjtx2xtwpyurys8.mp4",
+   "campaign": ""
+  },
   {
    "hook": "TJR can't believe this 😂",
    "quality": 3.36,
@@ -1015,22 +1030,6 @@
    "asset_updated": "2026-12-05T09:23:31Z",
    "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796462635/dypd8dmzaucudjvwwhzk.mp4",
    "campaign": ""
-  },
-  {
-   "hook": "This escalated fast",
-   "quality": 3.82,
-   "game": "World of Warcraft",
-   "file": "clipforge_summit1g_20261205_075103.mp4",
-   "streamer": "summit1g",
-   "score": 7.07,
-   "caption": "This escalated fast – summit1g\n\nWho's wrong here? 👇\n\n#gta6 #gtavi #viral #summit1g",
-   "added": "2026-12-05T07:54:35Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_summit1g_20261205_075103.mp4",
-   "bytes": 66971978,
-   "asset_updated": "2026-12-05T07:54:37Z",
-   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796457290/jj6jxxndbsccdqi3xyep.mp4",
-   "campaign": "",
-   "source": ""
   },
   {
    "file": "tjr_20250717_161753.mp4",
