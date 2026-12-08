@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T13:43:02+00:00",
+ "updated": "2026-12-08T15:53:16+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
   {
@@ -350,6 +350,18 @@
    "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796667286/uv4srmrsqmatnbdf6vq4.mp4",
    "campaign": "",
    "source": ""
+  },
+  {
+   "file": "clipforge_ohnepixel_20261207_180321.mp4",
+   "streamer": "ohnepixel",
+   "score": 0,
+   "caption": "ohnePixel can't believe this 😭\n\nWould you forgive him? 👇\n\n#gta6 #gtavi #viral #ohnepixel",
+   "added": "2026-12-07T18:08:57Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_ohnepixel_20261207_180321.mp4",
+   "bytes": 108967628,
+   "asset_updated": "2026-12-07T18:09:01Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796745193/jsathr3mm4os24oz6cwj.mp4",
+   "campaign": ""
   },
   {
    "hook": "Why TJR says this matters",
@@ -1011,22 +1023,6 @@
    "bytes": 35326437,
    "asset_updated": "2026-12-05T19:45:56Z",
    "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796499966/lyyfqzoridbijv9mi1d9.mp4",
-   "campaign": "",
-   "source": ""
-  },
-  {
-   "hook": "Should ohnePixel get banned for this?",
-   "quality": 6.53,
-   "game": "Fortnite",
-   "file": "clipforge_ohnepixel_20261205_152725.mp4",
-   "streamer": "ohnepixel",
-   "score": 5.76,
-   "caption": "Should ohnePixel get banned for this?\n\nWas he right or wrong? 👇\n\n#gta6 #gtavi #viral #ohnepixel",
-   "added": "2026-12-05T15:31:05Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_ohnepixel_20261205_152725.mp4",
-   "bytes": 32816147,
-   "asset_updated": "2026-12-05T15:31:06Z",
-   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796484678/hgxmft8ny3ewm0tqmoqz.mp4",
    "campaign": "",
    "source": ""
   },
