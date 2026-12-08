@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-08T12:11:26+00:00",
+ "updated": "2026-12-08T12:35:56+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "IT'S YOUR FIRST RUN IN SUNKEN TEMPLE",
+   "quality": 4.5,
+   "game": "World of Warcraft",
+   "file": "clipforge_summit1g_20261208_123317.mp4",
+   "streamer": "summit1g",
+   "score": 5.63,
+   "caption": "IT'S YOUR FIRST RUN IN SUNKEN TEMPLE – summit1g\n\nRate this 1-10 👇\n\n#summit1g",
+   "added": "2026-12-08T12:35:41Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_summit1g_20261208_123317.mp4",
+   "bytes": 46324175,
+   "asset_updated": "2026-12-08T12:35:44Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796733354/ocbxo1gkhqg4riofyq7h.mp4",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "Is Daph wrong for this?",
    "quality": 3.23,
@@ -1013,21 +1029,6 @@
    "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796484678/hgxmft8ny3ewm0tqmoqz.mp4",
    "campaign": "",
    "source": ""
-  },
-  {
-   "hook": "Should zackrawrr get banned for this?",
-   "quality": 4.35,
-   "file": "zackrawrr_20261203_202648.mp4",
-   "streamer": "zackrawrr",
-   "score": 16000.0,
-   "caption": "Should zackrawrr get banned for this?\n\nType 🔥 if you saw it coming\n\n#zackrawrr",
-   "source": "https://www.twitch.tv/videos/2948190676",
-   "added": "2026-12-05T12:22:43Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/zackrawrr_20261203_202648.mp4",
-   "bytes": 63993877,
-   "asset_updated": "2026-12-05T12:22:46Z",
-   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796473380/vea0dkwlwtcfcwb62x0j.mp4",
-   "campaign": ""
   },
   {
    "file": "tjr_20250717_161753.mp4",
