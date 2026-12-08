@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-08T00:00:00+00:00",
+ "updated": "2026-12-08T00:13:33+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "HEY, LET'S GET THIS WIN BRO",
+   "quality": 8.09,
+   "game": "Rainbow Six Siege",
+   "file": "clipforge_jynxzi_20261208_000908.mp4",
+   "streamer": "jynxzi",
+   "score": 5.56,
+   "caption": "HEY, LET'S GET THIS WIN BRO – Jynxzi\n\nWho's wrong here? 👇\n\n#jynxzi",
+   "added": "2026-12-08T00:13:14Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_jynxzi_20261208_000908.mp4",
+   "bytes": 36602099,
+   "asset_updated": "2026-12-08T00:13:16Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796688810/sjbrldhh3ky1ztyfiwm1.mp4",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "Trymacs hat das wirklich gemacht",
    "quality": 4.1,
@@ -64,22 +80,6 @@
    "bytes": 24636569,
    "asset_updated": "2026-12-07T20:28:52Z",
    "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796675343/nis2pybd6yisg86xjnoi.mp4"
-  },
-  {
-   "hook": "Should ohnePixel get banned for this?",
-   "quality": 3.72,
-   "game": "Fortnite",
-   "file": "clipforge_ohnepixel_20261207_192511.mp4",
-   "streamer": "ohnepixel",
-   "score": 6.71,
-   "caption": "Should ohnePixel get banned for this?\n\nWas he right or wrong? 👇\n\n#ohnepixel",
-   "added": "2026-12-07T19:30:44Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_ohnepixel_20261207_192511.mp4",
-   "bytes": 102568455,
-   "asset_updated": "2026-12-07T19:30:46Z",
-   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796671866/jbqvc5v1onk2ezeexbbq.mp4",
-   "campaign": "",
-   "source": ""
   },
   {
    "hook": "Was this planned?",
