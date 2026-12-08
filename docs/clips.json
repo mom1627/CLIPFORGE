@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T04:04:55+00:00",
+ "updated": "2026-12-08T04:27:53+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
   {
@@ -15,6 +15,22 @@
    "bytes": 45305903,
    "asset_updated": "2026-12-08T04:04:42Z",
    "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796702694/zyrfkugsy12bxqfglwll.mp4",
+   "campaign": "",
+   "source": ""
+  },
+  {
+   "hook": "Chat could not believe it",
+   "quality": 2.33,
+   "game": "Just Chatting",
+   "file": "clipforge_hasanabi_20261208_015715.mp4",
+   "streamer": "hasanabi",
+   "score": 5.77,
+   "caption": "Chat could not believe it – Hasan\n\nWould you forgive him? 👇\n\n#hasanabi",
+   "added": "2026-12-08T02:00:50Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_hasanabi_20261208_015715.mp4",
+   "bytes": 36982916,
+   "asset_updated": "2026-12-08T02:00:52Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796704071/thbosubobdb6xxny5p3c.mp4",
    "campaign": "",
    "source": ""
   },
@@ -967,22 +983,6 @@
    "asset_updated": "2026-12-05T06:50:14Z",
    "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796453438/qirklov9t8nx3lap8xex.mp4",
    "campaign": ""
-  },
-  {
-   "hook": "BRO, I'M DOWN 40K",
-   "quality": 4.67,
-   "game": "IRL",
-   "file": "clipforge_jynxzi_20261205_042151.mp4",
-   "streamer": "jynxzi",
-   "score": 5.68,
-   "caption": "BRO, I'M DOWN 40K – Jynxzi\n\nTag someone who would do this\n\n#jynxzi",
-   "added": "2026-12-05T04:26:34Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_jynxzi_20261205_042151.mp4",
-   "bytes": 55978516,
-   "asset_updated": "2026-12-05T04:26:35Z",
-   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796444810/m5v3e090qejfpqgt0ays.mp4",
-   "campaign": "",
-   "source": ""
   },
   {
    "file": "tjr_20250717_161753.mp4",
