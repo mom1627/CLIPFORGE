@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-08T22:57:22+00:00",
+ "updated": "2026-12-08T23:02:06+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "Would you forgive xQc?",
+   "quality": 6.18,
+   "game": "Just Chatting",
+   "file": "clipforge_xqc_20261208_225731.mp4",
+   "streamer": "xqc",
+   "score": 5.5,
+   "caption": "Would you forgive xQc?\n\nBe honest… 👇\n\n#xqc",
+   "added": "2026-12-08T23:01:50Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_xqc_20261208_225731.mp4",
+   "bytes": 54044763,
+   "asset_updated": "2026-12-08T23:01:51Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796770924/usjratswugemto1tapw8.mp4",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "xQc crossed the line",
    "quality": 2.9,
@@ -937,18 +953,6 @@
    "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796579601/jzn0j5braj90xcfdb8xu.mp4",
    "campaign": "",
    "source": ""
-  },
-  {
-   "file": "zackrawrr_20261204_022011.mp4",
-   "streamer": "zackrawrr",
-   "score": 0,
-   "caption": "zackrawrr can't believe this 😭\n\nWho's wrong here? 👇\n\n#zackrawrr",
-   "added": "2026-12-06T17:12:25Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/zackrawrr_20261204_022011.mp4",
-   "bytes": 76453283,
-   "asset_updated": "2026-12-06T17:12:27Z",
-   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796765139/a4qgtmaa5ofk8cjxloel.mp4",
-   "campaign": ""
   },
   {
    "hook": "BRO, I'M SORRY TO HEAR THAT",
