@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-07T23:53:49+00:00",
+ "updated": "2026-12-08T00:00:00+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "Trymacs hat das wirklich gemacht",
+   "quality": 4.1,
+   "game": "Lost Bitcoin",
+   "file": "clipforge_trymacs_20261207_235351.mp4",
+   "streamer": "trymacs",
+   "score": 6.0,
+   "caption": "Trymacs hat das wirklich gemacht\n\nBe honest… 👇\n\n#trymacs",
+   "added": "2026-12-07T23:59:29Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_trymacs_20261207_235351.mp4",
+   "bytes": 142148103,
+   "asset_updated": "2026-12-07T23:59:35Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796687998/r0juo77bbwzz7fvglvhq.mp4",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "Diese Reaktion von Trymacs",
    "quality": 5.94,
@@ -353,22 +369,6 @@
    "bytes": 41935729,
    "asset_updated": "2026-12-07T02:51:40Z",
    "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796611911/tuoccqtingrrxgpvzdg3.mp4",
-   "campaign": "",
-   "source": ""
-  },
-  {
-   "hook": "xQc crossed the line",
-   "quality": 3.68,
-   "game": "just volleyball",
-   "file": "clipforge_xqc_20261207_020019.mp4",
-   "streamer": "xqc",
-   "score": 9.93,
-   "caption": "xQc crossed the line\n\nTag someone who would do this\n\n#xqc",
-   "added": "2026-12-07T02:04:24Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_xqc_20261207_020019.mp4",
-   "bytes": 72996684,
-   "asset_updated": "2026-12-07T02:04:26Z",
-   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796609081/gfswodqvltxbscv2fgyk.mp4",
    "campaign": "",
    "source": ""
   },
