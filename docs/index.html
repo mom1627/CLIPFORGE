@@ -109,17 +109,21 @@ const RULES = {
 RULES.apn = { title: "Marco Penge x APN (Vyro)", items: ["Nur aus den zwei APN-YouTube-Videos mit Marco Penge",
             "Beschreibung MUSS „Marco Penge“ und „APN“ nennen", "Aussagen im Kontext lassen, keine Produkt-Versprechen",
             "Nie sagen, APN habe Turniere gewinnen lassen", "APN-Branding nicht entfernen oder verändern"] };
+RULES.edits = { title: "Edits (fertig geschnittene Videos)", items: ["Selfie-Nahaufnahme, ein Wort unter dem Gesicht (nie über dem Gesicht)",
+            "Höchstens ~10 s Rede am Stück, dann kurze Aura-Montage", "Schnitt nur am Satzende, Montage nie über Rede",
+            "Musik im TikTok-Editor austauschen, falls stummgeschaltet", "Beschreibung kopieren und mit Hashtags posten"] };
 RULES.tjr = { title: "TJR ($0,65 / 1.000 Aufrufe)", items: ["Nur TikTok, Reels, Shorts; ab 5.000 Aufrufen, max. $500 pro Clip",
             "TJR muss im Clip sein, #TJR in der Beschreibung", "Keine Logos, nichts Negatives, kein Hate-Farming",
             "Publikum mind. 50 % USA/UK/CA/AU/NZ, Trading/Business-Nische", "Link innerhalb 30 min in Content Rewards einreichen"] };
-const LABEL = { "": "Ohne Kampagne", tjr: "TJR", apn: "Marco Penge x APN", clipup: "ClipUp", dylanpage: "Dylan Page", lacy: "Lacy", marlon: "Marlon", foltyn: "Foltyn" };
+const LABEL = { edits: "Edits", "": "Ohne Kampagne", tjr: "TJR", apn: "Marco Penge x APN", clipup: "ClipUp", dylanpage: "Dylan Page", lacy: "Lacy", marlon: "Marlon", foltyn: "Foltyn" };
 let clips = [], filter = "all", sort = "new", showGone = false;  // Neueste zuerst: neue Clips sofort oben
 // Auf diesem Gerät gemerkt: heruntergeladen / aus der Liste gelöscht (nur lokal, nichts wird bei GitHub gelöscht)
 function loadSet(k) { try { return new Set(JSON.parse(localStorage.getItem(k) || "[]")); } catch { return new Set(); } }
 function saveSet(k, set) { try { localStorage.setItem(k, JSON.stringify([...set])); } catch {} }
 const done = loadSet("cf_downloaded"), gone = loadSet("cf_deleted");
 const $ = s => document.querySelector(s);
-function campOf(c) { return c.campaign || (c.streamer === "lacy" ? "lacy" : ""); }
+function isEdit(c) { return c.kind === "edit" || String(c.file || "").startsWith("edit_"); }
+function campOf(c) { return isEdit(c) ? "edits" : (c.campaign || (c.streamer === "lacy" ? "lacy" : "")); }
 let toastTimer = null;
 function toast(t, undo) {  // undo: Funktion für den Knopf "Rückgängig" (statt confirm(), das in der Mac-App nicht erscheint)
   const el = $("#toast"); el.textContent = t;
@@ -134,7 +138,7 @@ function toast(t, undo) {  // undo: Funktion für den Knopf "Rückgängig" (stat
 function fmtDate(s) { try { return new Date(s).toLocaleString("de-DE", { dateStyle: "short", timeStyle: "short" }); } catch { return ""; } }
 function mb(b) { return b ? (b / 1048576).toFixed(1) + " MB" : ""; }
 function buildFilters() {
-  const camps = [...new Set(clips.map(campOf))];
+  const camps = [...new Set(clips.map(campOf))].sort((a, b) => (b === "edits") - (a === "edits"));  // Edits zuerst
   const box = $("#filters"); box.innerHTML = "";
   [["all", "Alle (" + clips.length + ")"], ...camps.map(k => [k, (LABEL[k] || k) + " (" + clips.filter(c => campOf(c) === k).length + ")"])]
     .forEach(([k, t]) => { const b = document.createElement("button"); b.className = "chip"; b.textContent = t;
