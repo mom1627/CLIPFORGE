@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-09T01:22:50+00:00",
+ "updated": "2026-12-09T02:48:08+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "Is this even allowed on stream?",
+   "quality": 4.1,
+   "game": "Rainbow Six Siege",
+   "file": "clipforge_jynxzi_20261209_024403.mp4",
+   "streamer": "jynxzi",
+   "score": 5.5,
+   "caption": "Is this even allowed on stream? – Jynxzi\n\nWas he right or wrong? 👇\n\n#jynxzi",
+   "added": "2026-12-09T02:47:51Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_jynxzi_20261209_024403.mp4",
+   "bytes": 86519076,
+   "asset_updated": "2026-12-09T02:47:54Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796784487/dwcrohn1dqo6etumyoby.mp4",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "Jynxzi was NOT ready",
    "quality": 2.94,
@@ -1176,22 +1192,6 @@
    "asset_updated": "2026-12-06T07:35:00Z",
    "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796542523/wmos1gfaufyjdd9hrgii.mp4",
    "campaign": ""
-  },
-  {
-   "hook": "BRO, PLEASE RUN UP",
-   "quality": 7.36,
-   "game": "IRL",
-   "file": "clipforge_jynxzi_20261206_023434.mp4",
-   "streamer": "jynxzi",
-   "score": 5.76,
-   "caption": "BRO, PLEASE RUN UP – Jynxzi\n\nRate this 1-10 👇\n\n#jynxzi",
-   "added": "2026-12-06T02:39:27Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_jynxzi_20261206_023434.mp4",
-   "bytes": 64836833,
-   "asset_updated": "2026-12-06T02:39:30Z",
-   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796524787/xzergu0np1etow2zzd9c.mp4",
-   "campaign": "",
-   "source": ""
   },
   {
    "hook": "TJR gets real about trading",
