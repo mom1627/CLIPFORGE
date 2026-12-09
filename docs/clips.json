@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-09T00:44:46+00:00",
+ "updated": "2026-12-09T01:22:50+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "Jynxzi was NOT ready",
+   "quality": 2.94,
+   "game": "Rainbow Six Siege",
+   "file": "clipforge_jynxzi_20261209_011923.mp4",
+   "streamer": "jynxzi",
+   "score": 5.65,
+   "caption": "Jynxzi was NOT ready\n\nTag someone who would do this\n\n#jynxzi",
+   "added": "2026-12-09T01:22:36Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_jynxzi_20261209_011923.mp4",
+   "bytes": 65247951,
+   "asset_updated": "2026-12-09T01:22:38Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796779368/qcfaptlddig8dyltgtj6.mp4",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "WHAT THE FUCK ARE YOU DOING?",
    "quality": 2.61,
@@ -1191,22 +1207,6 @@
    "bytes": 18361686,
    "asset_updated": "2026-12-06T01:14:46Z",
    "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796519696/lpv2l2gr1srufrcm6s79.mp4"
-  },
-  {
-   "hook": "Jynxzi was NOT ready",
-   "quality": 3.84,
-   "game": "IRL",
-   "file": "clipforge_jynxzi_20261206_005644.mp4",
-   "streamer": "jynxzi",
-   "score": 5.59,
-   "caption": "Jynxzi was NOT ready\n\nTag someone who would do this\n\n#jynxzi",
-   "added": "2026-12-06T01:01:07Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_jynxzi_20261206_005644.mp4",
-   "bytes": 65974800,
-   "asset_updated": "2026-12-06T01:01:08Z",
-   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796518885/ddglxtqfirkr35khdkkt.mp4",
-   "campaign": "",
-   "source": ""
   },
   {
    "hook": "ARE YOU BEING DEAD ASS RIGHT NOW?",
