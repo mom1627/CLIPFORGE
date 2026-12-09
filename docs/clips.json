@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-09T15:17:19+00:00",
+ "updated": "2026-12-09T15:21:38+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "I SAID, YOU KNOW WHAT?",
+   "quality": 5.16,
+   "game": "Crypto & Trading",
+   "file": "clipforge_tjr_20261209_151727.mp4",
+   "streamer": "tjr",
+   "score": 6.8,
+   "campaign": "tjr",
+   "caption": "I SAID, YOU KNOW WHAT? – TJR\n\nBe honest… 👇\n\n#TJR #trading #daytrading #viral",
+   "added": "2026-12-09T15:21:28Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_tjr_20261209_151727.mp4",
+   "bytes": 14570129,
+   "asset_updated": "2026-12-09T15:21:29Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796829696/exlb3mfk9beefgoxcox7.mp4",
+   "source": ""
+  },
   {
    "hook": "TJR on the $10M question",
    "quality": 3.84,
