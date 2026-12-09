@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-09T04:31:01+00:00",
+ "updated": "2026-12-09T05:06:48+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "CaseOh had no idea",
+   "quality": 3.61,
+   "game": "Postpartum",
+   "file": "clipforge_caseoh__20261209_050356.mp4",
+   "streamer": "caseoh_",
+   "score": 5.58,
+   "caption": "CaseOh had no idea\n\nRate this 1-10 👇\n\n#caseoh_",
+   "added": "2026-12-09T05:06:36Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_caseoh__20261209_050356.mp4",
+   "bytes": 36991208,
+   "asset_updated": "2026-12-09T05:06:37Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796792806/dybo2hafhu6beok73ekl.mp4",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "HOW DID NOT JOIN?",
    "quality": 9.91,
@@ -412,22 +428,6 @@
    "bytes": 65613740,
    "asset_updated": "2026-12-08T12:11:11Z",
    "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796731883/byt1vmrhsaxebk74lg2j.mp4",
-   "campaign": "",
-   "source": ""
-  },
-  {
-   "hook": "Why did nobody stop him?",
-   "quality": 2.65,
-   "game": "World of Warcraft",
-   "file": "clipforge_summit1g_20261208_084208.mp4",
-   "streamer": "summit1g",
-   "score": 7.23,
-   "caption": "Why did nobody stop him? – summit1g\n\nWho's wrong here? 👇\n\n#summit1g",
-   "added": "2026-12-08T08:44:42Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_summit1g_20261208_084208.mp4",
-   "bytes": 55513799,
-   "asset_updated": "2026-12-08T08:44:44Z",
-   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796719497/ljchkenxogxxvnirhqsi.mp4",
    "campaign": "",
    "source": ""
   },
