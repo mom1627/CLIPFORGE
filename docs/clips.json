@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-09T16:32:58+00:00",
+ "updated": "2026-12-09T16:41:10+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "Warte bis zum Ende",
+   "quality": 3.76,
+   "game": "Put Out the Sun",
+   "file": "clipforge_trymacs_20261209_163747.mp4",
+   "streamer": "trymacs",
+   "score": 5.51,
+   "caption": "Warte bis zum Ende – Trymacs\n\nBe honest… 👇\n\n#trymacs",
+   "added": "2026-12-09T16:40:50Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_trymacs_20261209_163747.mp4",
+   "bytes": 116273799,
+   "asset_updated": "2026-12-09T16:40:55Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796834468/irueprerxfgpigarc4ic.mp4",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "WAIT, LET'S SEE",
    "quality": 3.65,
@@ -1304,22 +1320,6 @@
    "bytes": 98438566,
    "asset_updated": "2026-12-06T17:53:04Z",
    "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796579601/jzn0j5braj90xcfdb8xu.mp4",
-   "campaign": "",
-   "source": ""
-  },
-  {
-   "hook": "BRO, I'M SORRY TO HEAR THAT",
-   "quality": 3.91,
-   "game": "Fortnite",
-   "file": "clipforge_ohnepixel_20261206_163537.mp4",
-   "streamer": "ohnepixel",
-   "score": 6.38,
-   "caption": "BRO, I'M SORRY TO HEAR THAT – ohnePixel\n\nWho's wrong here? 👇\n\n#ohnepixel",
-   "added": "2026-12-06T16:40:15Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_ohnepixel_20261206_163537.mp4",
-   "bytes": 102905515,
-   "asset_updated": "2026-12-06T16:40:19Z",
-   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796575237/am4em8sdwiyttrf0kr0p.mp4",
    "campaign": "",
    "source": ""
   },
