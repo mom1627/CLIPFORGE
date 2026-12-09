@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T10:18:23+00:00",
+ "updated": "2026-12-09T11:00:21+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
   {
@@ -30,6 +30,22 @@
    "bytes": 29363062,
    "asset_updated": "2026-12-09T09:38:54Z",
    "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796809143/zy91f0n4z2lerzpjaue2.mp4",
+   "campaign": "",
+   "source": ""
+  },
+  {
+   "hook": "Everyone is talking about this",
+   "quality": 2.3,
+   "game": "World of Warcraft",
+   "file": "clipforge_summit1g_20261209_085132.mp4",
+   "streamer": "summit1g",
+   "score": 8.03,
+   "caption": "Everyone is talking about this – summit1g\n\nRate this 1-10 👇\n\n#summit1g",
+   "added": "2026-12-09T08:54:26Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_summit1g_20261209_085132.mp4",
+   "bytes": 53377971,
+   "asset_updated": "2026-12-09T08:54:27Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796814019/ngrrn5dxktdrhqfnpxql.mp4",
    "campaign": "",
    "source": ""
   },
@@ -1240,22 +1256,6 @@
    "asset_updated": "2026-12-06T14:44:49Z",
    "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796568308/ukkb3gpapcy3yny8ylb6.mp4",
    "campaign": ""
-  },
-  {
-   "hook": "Did summit1g go too far?",
-   "quality": 3.89,
-   "game": "World of Warcraft",
-   "file": "clipforge_summit1g_20261206_104204.mp4",
-   "streamer": "summit1g",
-   "score": 5.68,
-   "caption": "Did summit1g go too far?\n\nTag someone who would do this\n\n#summit1g",
-   "added": "2026-12-06T10:45:18Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_summit1g_20261206_104204.mp4",
-   "bytes": 37432552,
-   "asset_updated": "2026-12-06T10:45:19Z",
-   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796553930/uanefqcy4eafn6erus5e.mp4",
-   "campaign": "",
-   "source": ""
   },
   {
    "hook": "TJR gets real about trading",
