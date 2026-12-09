@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-09T06:20:17+00:00",
+ "updated": "2026-12-09T06:59:13+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "This is why we watch xQc",
+   "quality": 3.12,
+   "game": "ROB RUN",
+   "file": "clipforge_xqc_20261209_065543.mp4",
+   "streamer": "xqc",
+   "score": 5.88,
+   "caption": "This is why we watch xQc\n\nType 🔥 if you saw it coming\n\n#xqc",
+   "added": "2026-12-09T06:58:58Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_xqc_20261209_065543.mp4",
+   "bytes": 67039917,
+   "asset_updated": "2026-12-09T06:59:00Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796799551/mzmoyxwt0qv1eew34oao.mp4",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "HOW DID YOU PEEP THAT?",
    "quality": 3.02,
@@ -141,22 +157,6 @@
    "bytes": 86519076,
    "asset_updated": "2026-12-09T02:47:54Z",
    "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796784487/dwcrohn1dqo6etumyoby.mp4",
-   "campaign": "",
-   "source": ""
-  },
-  {
-   "hook": "Jynxzi was NOT ready",
-   "quality": 2.94,
-   "game": "Rainbow Six Siege",
-   "file": "clipforge_jynxzi_20261209_011923.mp4",
-   "streamer": "jynxzi",
-   "score": 5.65,
-   "caption": "Jynxzi was NOT ready\n\nTag someone who would do this\n\n#jynxzi",
-   "added": "2026-12-09T01:22:36Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_jynxzi_20261209_011923.mp4",
-   "bytes": 65247951,
-   "asset_updated": "2026-12-09T01:22:38Z",
-   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796779368/qcfaptlddig8dyltgtj6.mp4",
    "campaign": "",
    "source": ""
   },
