@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-09T06:16:49+00:00",
+ "updated": "2026-12-09T06:20:17+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "HOW DID YOU PEEP THAT?",
+   "quality": 3.02,
+   "game": "Games + Demos",
+   "file": "clipforge_caseoh__20261209_061657.mp4",
+   "streamer": "caseoh_",
+   "score": 5.74,
+   "caption": "HOW DID YOU PEEP THAT? – CaseOh\n\nType 🔥 if you saw it coming\n\n#caseoh_",
+   "added": "2026-12-09T06:20:04Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_caseoh__20261209_061657.mp4",
+   "bytes": 46109975,
+   "asset_updated": "2026-12-09T06:20:05Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796797215/ob5rovcmqfdhizfa7pnr.mp4",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "TJR's advice for beginners",
    "quality": 2.48,
@@ -235,22 +251,6 @@
    "bytes": 54044763,
    "asset_updated": "2026-12-08T23:01:51Z",
    "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796770924/usjratswugemto1tapw8.mp4",
-   "campaign": "",
-   "source": ""
-  },
-  {
-   "hook": "xQc crossed the line",
-   "quality": 2.9,
-   "game": "Just Chatting",
-   "file": "clipforge_xqc_20261208_225227.mp4",
-   "streamer": "xqc",
-   "score": 6.06,
-   "caption": "xQc crossed the line\n\nTag someone who would do this\n\n#xqc",
-   "added": "2026-12-08T22:56:16Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_xqc_20261208_225227.mp4",
-   "bytes": 35776542,
-   "asset_updated": "2026-12-08T22:56:18Z",
-   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796770589/miby1wnr2roylnkramhn.mp4",
    "campaign": "",
    "source": ""
   },
