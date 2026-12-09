@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-09T14:38:50+00:00",
+ "updated": "2026-12-09T14:48:43+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "Diese Reaktion von Trymacs",
+   "quality": 3.61,
+   "game": "Put Out the Sun",
+   "file": "clipforge_trymacs_20261209_144239.mp4",
+   "streamer": "trymacs",
+   "score": 6.32,
+   "caption": "Diese Reaktion von Trymacs\n\nWho's wrong here? 👇\n\n#trymacs",
+   "added": "2026-12-09T14:48:11Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_trymacs_20261209_144239.mp4",
+   "bytes": 196834681,
+   "asset_updated": "2026-12-09T14:48:18Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796827721/hijglyryy82u36burwhz.mp4",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "Das darf nicht wahr sein",
    "quality": 3.22,
@@ -1241,21 +1257,6 @@
    "bytes": 21125171,
    "asset_updated": "2026-12-06T16:25:07Z",
    "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796574316/k5u3pyypzyt8q7pwso20.mp4"
-  },
-  {
-   "hook": "DUDE, ARE YOU KIDDING ME?",
-   "quality": 3.96,
-   "file": "zackrawrr_20261203_230603.mp4",
-   "streamer": "zackrawrr",
-   "score": 20000.0,
-   "caption": "DUDE, ARE YOU KIDDING ME? – zackrawrr\n\nWas he right or wrong? 👇\n\n#zackrawrr",
-   "source": "https://www.twitch.tv/videos/2948190676",
-   "added": "2026-12-06T14:44:46Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/zackrawrr_20261203_230603.mp4",
-   "bytes": 86392410,
-   "asset_updated": "2026-12-06T14:44:49Z",
-   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796568308/ukkb3gpapcy3yny8ylb6.mp4",
-   "campaign": ""
   },
   {
    "hook": "TJR gets real about trading",
