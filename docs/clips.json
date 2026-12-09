@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-09T02:48:08+00:00",
+ "updated": "2026-12-09T02:51:24+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "THAT'S ACTUALLY CRAZY",
+   "quality": 4.85,
+   "game": "Rainbow Six Siege",
+   "file": "clipforge_jynxzi_20261209_024816.mp4",
+   "streamer": "jynxzi",
+   "score": 7.45,
+   "caption": "THAT'S ACTUALLY CRAZY – Jynxzi\n\nBe honest… 👇\n\n#jynxzi",
+   "added": "2026-12-09T02:51:12Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_jynxzi_20261209_024816.mp4",
+   "bytes": 45545887,
+   "asset_updated": "2026-12-09T02:51:13Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796784682/u9ubzbweyrmcbq0ecywl.mp4",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "Is this even allowed on stream?",
    "quality": 4.1,
@@ -882,18 +898,6 @@
    "bytes": 53789135,
    "asset_updated": "2026-12-07T07:30:07Z",
    "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796628623/a164aht79hrv47a47a7h.mp4",
-   "campaign": ""
-  },
-  {
-   "file": "clipforge_xqc_20261207_062603.mp4",
-   "streamer": "xqc",
-   "score": 0,
-   "caption": "xQc can't believe this 😭\n\nTag someone who would do this\n\n#xqc",
-   "added": "2026-12-07T06:29:16Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_xqc_20261207_062603.mp4",
-   "bytes": 58756523,
-   "asset_updated": "2026-12-07T06:29:18Z",
-   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796765109/kgrxx9jgi5d6watp1sfp.mp4",
    "campaign": ""
   },
   {
