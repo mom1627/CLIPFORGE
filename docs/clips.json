@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-09T15:21:38+00:00",
+ "updated": "2026-12-09T15:25:46+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "TJR gets real about trading",
+   "quality": 2.24,
+   "game": "Crypto & Trading",
+   "file": "clipforge_tjr_20261209_152141.mp4",
+   "streamer": "tjr",
+   "score": 8.61,
+   "campaign": "tjr",
+   "caption": "TJR gets real about trading\n\nTag someone who would do this\n\n#TJR #trading #daytrading #viral",
+   "added": "2026-12-09T15:25:36Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_tjr_20261209_152141.mp4",
+   "bytes": 14664729,
+   "asset_updated": "2026-12-09T15:25:37Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796829945/n886a8xxjox4w3j8lkcu.mp4",
+   "source": ""
+  },
   {
    "hook": "I SAID, YOU KNOW WHAT?",
    "quality": 5.16,
