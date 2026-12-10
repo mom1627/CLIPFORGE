@@ -1,7 +1,52 @@
 {
- "updated": "2026-12-10T23:10:09Z",
+ "updated": "2026-12-10T23:31:12+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "TJR called it 📈",
+   "quality": 7.44,
+   "file": "tjr_20261210_221619.mp4",
+   "streamer": "tjr",
+   "score": 5.0,
+   "campaign": "tjr",
+   "caption": "TJR called it 📈\n\nWas he right or wrong? 👇\n\n#TJR #trading #daytrading #viral",
+   "source": "https://clips.kick.com/clips/61/clip_01M9H0CAFENW6SCD61S6QDA8W5/master.m3u8",
+   "added": "2026-12-10T23:30:26Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/tjr_20261210_221619.mp4",
+   "bytes": 21117927,
+   "asset_updated": "2026-12-10T23:30:27Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796945438/uidz1eahrjqbiaazdl9q.mp4"
+  },
+  {
+   "hook": "Why TJR says this matters",
+   "quality": 5.28,
+   "file": "tjr_20261210_203942.mp4",
+   "streamer": "tjr",
+   "score": 5.0,
+   "campaign": "tjr",
+   "caption": "Why TJR says this matters\n\nRate this 1-10 👇\n\n#TJR #trading #daytrading #viral",
+   "source": "https://clips.kick.com/clips/e5/clip_01M9GTVSBEDBAHR3RAVE4DMN34/master.m3u8",
+   "added": "2026-12-10T23:30:23Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/tjr_20261210_203942.mp4",
+   "bytes": 17248300,
+   "asset_updated": "2026-12-10T23:30:25Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796945445/mx5abnsjwgkz2gxigzzl.mp4"
+  },
+  {
+   "hook": "TJR's biggest lesson",
+   "quality": 4.01,
+   "file": "tjr_20261210_203611.mp4",
+   "streamer": "tjr",
+   "score": 5.0,
+   "campaign": "tjr",
+   "caption": "TJR's biggest lesson\n\nRate this 1-10 👇\n\n#TJR #trading #daytrading #viral",
+   "source": "https://clips.kick.com/clips/55/clip_01M9GTP1CFQXW7YWZV64STSYGC/master.m3u8",
+   "added": "2026-12-10T23:30:21Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/tjr_20261210_203611.mp4",
+   "bytes": 17139406,
+   "asset_updated": "2026-12-10T23:30:23Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796945452/vlwkfbcjhx8wjmz8nqn1.mp4"
+  },
   {
    "file": "edit_tjr_k_crash.mp4",
    "streamer": "tjr",
@@ -12,7 +57,8 @@
    "added": "2026-12-10T23:10:09Z",
    "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/edit_tjr_k_crash.mp4",
    "bytes": 33728058,
-   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796944175/fv2cedkdeawhwffffl1q.mp4"
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796944175/fv2cedkdeawhwffffl1q.mp4",
+   "asset_updated": "2026-12-10T23:09:32Z"
   },
   {
    "file": "edit_tjr_k_watch.mp4",
@@ -24,7 +70,8 @@
    "added": "2026-12-10T23:10:09Z",
    "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/edit_tjr_k_watch.mp4",
    "bytes": 33698710,
-   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796944178/vylhmarjtp9zzmh6b0yo.mp4"
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796944178/vylhmarjtp9zzmh6b0yo.mp4",
+   "asset_updated": "2026-12-10T23:09:32Z"
   },
   {
    "file": "edit_tjr_k_menu.mp4",
@@ -36,7 +83,8 @@
    "added": "2026-12-10T23:10:09Z",
    "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/edit_tjr_k_menu.mp4",
    "bytes": 28072562,
-   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796944183/ywmfp5fnutq6fplucu47.mp4"
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796944183/ywmfp5fnutq6fplucu47.mp4",
+   "asset_updated": "2026-12-10T23:09:29Z"
   },
   {
    "file": "edit_tjr_k_blew.mp4",
@@ -48,7 +96,8 @@
    "added": "2026-12-10T23:10:09Z",
    "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/edit_tjr_k_blew.mp4",
    "bytes": 23462820,
-   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796944186/xws3ci27s92hqm4kt3ak.mp4"
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796944186/xws3ci27s92hqm4kt3ak.mp4",
+   "asset_updated": "2026-12-10T23:09:25Z"
   },
   {
    "file": "edit_tjr_k_airport.mp4",
@@ -60,7 +109,8 @@
    "added": "2026-12-10T23:10:09Z",
    "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/edit_tjr_k_airport.mp4",
    "bytes": 35285926,
-   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796944189/uw3fzvsom2zhi2evif9y.mp4"
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796944189/uw3fzvsom2zhi2evif9y.mp4",
+   "asset_updated": "2026-12-10T23:09:32Z"
   },
   {
    "hook": "TJR on discipline vs luck",
@@ -470,6 +520,18 @@
    "bytes": 76374748,
    "asset_updated": "2026-12-10T07:30:25Z",
    "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796887867/lif13pnllfpz6gfgf8ed.mp4",
+   "campaign": ""
+  },
+  {
+   "file": "shroud_20261210_031810.mp4",
+   "streamer": "shroud",
+   "score": 0,
+   "caption": "shroud can't believe this 😭\n\nWould you forgive him? 👇\n\n#gta6 #gtavi #viral #shroud",
+   "added": "2026-12-10T07:30:18Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/shroud_20261210_031810.mp4",
+   "bytes": 114756997,
+   "asset_updated": "2026-12-10T07:30:22Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796945470/bc1femkrn36r52slgg0j.mp4",
    "campaign": ""
   },
   {
@@ -1601,22 +1663,6 @@
    "bytes": 106777252,
    "asset_updated": "2026-12-07T23:42:29Z",
    "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796686969/nz0drye1bhqsycgr9l2r.mp4",
-   "campaign": "",
-   "source": ""
-  },
-  {
-   "hook": "This went way too far",
-   "quality": 5.32,
-   "game": "Fortnite",
-   "file": "clipforge_jynxzi_20261207_225751.mp4",
-   "streamer": "jynxzi",
-   "score": 6.31,
-   "caption": "This went way too far – Jynxzi\n\nType 🔥 if you saw it coming\n\n#gta6 #gtavi #viral #jynxzi",
-   "added": "2026-12-07T23:01:38Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_jynxzi_20261207_225751.mp4",
-   "bytes": 33391211,
-   "asset_updated": "2026-12-07T23:01:40Z",
-   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796684515/cvekvuoq8kbqujwnekwj.mp4",
    "campaign": "",
    "source": ""
   },
