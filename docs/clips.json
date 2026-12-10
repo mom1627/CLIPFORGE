@@ -1,7 +1,22 @@
 {
- "updated": "2026-12-10T09:22:55+00:00",
+ "updated": "2026-12-10T10:08:18+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "Should shroud get banned for this?",
+   "quality": 3.01,
+   "file": "shroud_20261210_041045.mp4",
+   "streamer": "shroud",
+   "score": 1553.57,
+   "caption": "Should shroud get banned for this?\n\nWas he right or wrong? 👇\n\n#gta6 #gtavi #viral #shroud",
+   "source": "https://www.twitch.tv/videos/2954051721",
+   "added": "2026-12-10T10:07:46Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/shroud_20261210_041045.mp4",
+   "bytes": 116616030,
+   "asset_updated": "2026-12-10T10:07:50Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796897295/bpnwh8tvqnv2ephlfki8.mp4",
+   "campaign": ""
+  },
   {
    "hook": "TJR breaks it down 👀",
    "quality": 6.69,
@@ -31,22 +46,6 @@
    "bytes": 19767131,
    "asset_updated": "2026-12-10T09:22:34Z",
    "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796894573/uqgw0pktgij6rmhfgca0.mp4"
-  },
-  {
-   "hook": "xQc was NOT ready",
-   "quality": 2.36,
-   "game": "ROB RUN",
-   "file": "clipforge_xqc_20261210_082619.mp4",
-   "streamer": "xqc",
-   "score": 7.61,
-   "caption": "xQc was NOT ready\n\nWould you forgive him? 👇\n\n#gta6 #gtavi #viral #xqc",
-   "added": "2026-12-10T08:29:33Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_xqc_20261210_082619.mp4",
-   "bytes": 83860355,
-   "asset_updated": "2026-12-10T08:29:36Z",
-   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796891389/pol3qtk51h19tvtpddfq.mp4",
-   "campaign": "",
-   "source": ""
   },
   {
    "hook": "He did NOT just say that",
