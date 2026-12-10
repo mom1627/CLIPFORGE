@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-10T07:06:08+00:00",
+ "updated": "2026-12-10T07:10:55+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "Is this even allowed on stream?",
+   "quality": 3.41,
+   "game": "ROB RUN",
+   "file": "clipforge_xqc_20261210_070731.mp4",
+   "streamer": "xqc",
+   "score": 5.61,
+   "caption": "Is this even allowed on stream? – xQc\n\nRate this 1-10 👇\n\n#xqc",
+   "added": "2026-12-10T07:10:37Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_xqc_20261210_070731.mp4",
+   "bytes": 79777715,
+   "asset_updated": "2026-12-10T07:10:41Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796886653/lq5ryvcb9f5dee5gwloa.mp4",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "Should xQc get banned for this?",
    "quality": 5.52,
@@ -1484,22 +1500,6 @@
    "bytes": 41935729,
    "asset_updated": "2026-12-07T02:51:40Z",
    "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796611911/tuoccqtingrrxgpvzdg3.mp4",
-   "campaign": "",
-   "source": ""
-  },
-  {
-   "hook": "Watch till the end",
-   "quality": 4.31,
-   "game": "World of Warcraft",
-   "file": "clipforge_zackrawrr_20261207_012707.mp4",
-   "streamer": "zackrawrr",
-   "score": 6.61,
-   "caption": "Watch till the end – zackrawrr\n\nWould you forgive him? 👇\n\n#zackrawrr",
-   "added": "2026-12-07T01:31:53Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_zackrawrr_20261207_012707.mp4",
-   "bytes": 75313328,
-   "asset_updated": "2026-12-07T01:31:56Z",
-   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796607132/nolf80ldehfahqd8j9ej.mp4",
    "campaign": "",
    "source": ""
   },
