@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-10T13:59:17+00:00",
+ "updated": "2026-12-10T14:02:45+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "He was NOT ready",
+   "quality": 4.29,
+   "game": "Counter-Strike",
+   "file": "clipforge_ohnepixel_20261210_135935.mp4",
+   "streamer": "ohnepixel",
+   "score": 5.52,
+   "caption": "He was NOT ready – ohnePixel\n\nWho's wrong here? 👇\n\n#ohnepixel",
+   "added": "2026-12-10T14:02:30Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_ohnepixel_20261210_135935.mp4",
+   "bytes": 69861268,
+   "asset_updated": "2026-12-10T14:02:32Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796911364/eqtqulkt9cqe2agzwrfs.mp4",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "This is why TJR wins",
    "quality": 4.11,
@@ -136,22 +152,6 @@
    "asset_updated": "2026-12-10T07:30:25Z",
    "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796887867/lif13pnllfpz6gfgf8ed.mp4",
    "campaign": ""
-  },
-  {
-   "hook": "How did this even happen",
-   "quality": 2.68,
-   "game": "ROB RUN",
-   "file": "clipforge_xqc_20261210_071103.mp4",
-   "streamer": "xqc",
-   "score": 5.71,
-   "caption": "How did this even happen – xQc\n\nWho's wrong here? 👇\n\n#xqc",
-   "added": "2026-12-10T07:14:08Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_xqc_20261210_071103.mp4",
-   "bytes": 76963975,
-   "asset_updated": "2026-12-10T07:14:11Z",
-   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796886863/nmukc4iueb0bcllqffsi.mp4",
-   "campaign": "",
-   "source": ""
   },
   {
    "hook": "Is this even allowed on stream?",
