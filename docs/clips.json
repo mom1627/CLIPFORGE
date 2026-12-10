@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T18:16:04+00:00",
+ "updated": "2026-12-10T18:39:08+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
   {
@@ -197,6 +197,18 @@
    "source": ""
   },
   {
+   "file": "clipforge_ohnepixel_20261210_135636.mp4",
+   "streamer": "ohnepixel",
+   "score": 0,
+   "caption": "ohnePixel can't believe this 😭\n\nWould you forgive him? 👇\n\n#gta6 #gtavi #viral #ohnepixel",
+   "added": "2026-12-10T13:59:13Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_ohnepixel_20261210_135636.mp4",
+   "bytes": 61597475,
+   "asset_updated": "2026-12-10T13:59:15Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796927930/wxtlyajjfbtpeupvxbrf.mp4",
+   "campaign": ""
+  },
+  {
    "hook": "This is why TJR wins",
    "quality": 4.11,
    "file": "tjr_20261210_101348.mp4",
@@ -240,6 +252,18 @@
    "bytes": 19423625,
    "asset_updated": "2026-12-10T12:27:50Z",
    "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796905700/cmtbsi7vumyl9omblolv.mp4"
+  },
+  {
+   "file": "shroud_20261210_031801.mp4",
+   "streamer": "shroud",
+   "score": 0,
+   "caption": "shroud can't believe this 😭\n\nWould you forgive him? 👇\n\n#gta6 #gtavi #viral #shroud",
+   "added": "2026-12-10T10:07:51Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/shroud_20261210_031801.mp4",
+   "bytes": 117037064,
+   "asset_updated": "2026-12-10T10:07:55Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796927946/rkszk8wwbyyo00kbdbfx.mp4",
+   "campaign": ""
   },
   {
    "hook": "Should shroud get banned for this?",
@@ -1493,38 +1517,6 @@
    "bytes": 24636569,
    "asset_updated": "2026-12-07T20:28:52Z",
    "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796675343/nis2pybd6yisg86xjnoi.mp4"
-  },
-  {
-   "hook": "Was this planned?",
-   "quality": 4.65,
-   "game": "Fortnite",
-   "file": "clipforge_ohnepixel_20261207_182635.mp4",
-   "streamer": "ohnepixel",
-   "score": 6.27,
-   "caption": "Was this planned? – ohnePixel\n\nTag someone who would do this\n\n#gta6 #gtavi #viral #ohnepixel",
-   "added": "2026-12-07T18:31:46Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_ohnepixel_20261207_182635.mp4",
-   "bytes": 83454012,
-   "asset_updated": "2026-12-07T18:31:48Z",
-   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796668327/ic2k3ieponv4qrtk8mtd.mp4",
-   "campaign": "",
-   "source": ""
-  },
-  {
-   "hook": "YOU KNOW WHY?",
-   "quality": 4.22,
-   "game": "Fortnite",
-   "file": "clipforge_ohnepixel_20261207_181457.mp4",
-   "streamer": "ohnepixel",
-   "score": 5.77,
-   "caption": "YOU KNOW WHY? – ohnePixel\n\nWould you forgive him? 👇\n\n#gta6 #gtavi #viral #ohnepixel",
-   "added": "2026-12-07T18:20:34Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_ohnepixel_20261207_181457.mp4",
-   "bytes": 93293975,
-   "asset_updated": "2026-12-07T18:20:37Z",
-   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796667657/i7df7ln5lfg9gqqmxsm2.mp4",
-   "campaign": "",
-   "source": ""
   },
   {
    "hook": "Why TJR says this matters",
