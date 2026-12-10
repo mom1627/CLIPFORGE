@@ -1,7 +1,22 @@
 {
- "updated": "2026-12-10T18:01:16+00:00",
+ "updated": "2026-12-10T18:16:04+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "TJR on the $10M question",
+   "quality": 1.81,
+   "file": "tjr_20261210_174140.mp4",
+   "streamer": "tjr",
+   "score": 5.0,
+   "campaign": "tjr",
+   "caption": "TJR on the $10M question\n\nType 🔥 if you saw it coming\n\n#TJR #trading #daytrading #viral",
+   "source": "https://clips.kick.com/clips/11/clip_01M9GGMR7A21342P5B54WFX6DR/master.m3u8",
+   "added": "2026-12-10T18:15:38Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/tjr_20261210_174140.mp4",
+   "bytes": 23188093,
+   "asset_updated": "2026-12-10T18:15:39Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796926551/sebkseskcw4y2p7ozi2h.mp4"
+  },
   {
    "hook": "TJR can't believe this 😂",
    "quality": 8.66,
@@ -62,6 +77,18 @@
    "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796923644/bvwjokkvu1ntkgaldcuk.mp4",
    "campaign": "",
    "source": ""
+  },
+  {
+   "file": "clipforge_kaicenat_20261210_160204.mp4",
+   "streamer": "kaicenat",
+   "score": 0,
+   "caption": "Kai Cenat can't believe this 😭\n\nWas he right or wrong? 👇\n\n#gta6 #gtavi #viral #kaicenat",
+   "added": "2026-12-10T16:05:42Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_kaicenat_20261210_160204.mp4",
+   "bytes": 28859326,
+   "asset_updated": "2026-12-10T16:05:44Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796926562/hmw4f6fgkbod4lb8qn1z.mp4",
+   "campaign": ""
   },
   {
    "hook": "The way he reacted",
@@ -1496,22 +1523,6 @@
    "bytes": 93293975,
    "asset_updated": "2026-12-07T18:20:37Z",
    "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796667657/i7df7ln5lfg9gqqmxsm2.mp4",
-   "campaign": "",
-   "source": ""
-  },
-  {
-   "hook": "How is this not illegal?",
-   "quality": 3.9,
-   "game": "Fortnite",
-   "file": "clipforge_ohnepixel_20261207_180914.mp4",
-   "streamer": "ohnepixel",
-   "score": 5.59,
-   "caption": "How is this not illegal? – ohnePixel\n\nBe honest… 👇\n\n#gta6 #gtavi #viral #ohnepixel",
-   "added": "2026-12-07T18:14:23Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_ohnepixel_20261207_180914.mp4",
-   "bytes": 86683096,
-   "asset_updated": "2026-12-07T18:14:27Z",
-   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796667286/uv4srmrsqmatnbdf6vq4.mp4",
    "campaign": "",
    "source": ""
   },
