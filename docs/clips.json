@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-10T07:10:55+00:00",
+ "updated": "2026-12-10T07:14:25+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "How did this even happen",
+   "quality": 2.68,
+   "game": "ROB RUN",
+   "file": "clipforge_xqc_20261210_071103.mp4",
+   "streamer": "xqc",
+   "score": 5.71,
+   "caption": "How did this even happen – xQc\n\nWho's wrong here? 👇\n\n#xqc",
+   "added": "2026-12-10T07:14:08Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_xqc_20261210_071103.mp4",
+   "bytes": 76963975,
+   "asset_updated": "2026-12-10T07:14:11Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796886863/nmukc4iueb0bcllqffsi.mp4",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "Is this even allowed on stream?",
    "quality": 3.41,
@@ -1468,22 +1484,6 @@
    "bytes": 51467291,
    "asset_updated": "2026-12-07T05:07:54Z",
    "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796620085/swyzpov0e3uaqfsbww6l.mp4",
-   "campaign": "",
-   "source": ""
-  },
-  {
-   "hook": "Did xQc go too far?",
-   "quality": 3.86,
-   "game": "Fortnite",
-   "file": "clipforge_xqc_20261207_032615.mp4",
-   "streamer": "xqc",
-   "score": 6.23,
-   "caption": "Did xQc go too far?\n\nWould you forgive him? 👇\n\n#xqc",
-   "added": "2026-12-07T03:31:16Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_xqc_20261207_032615.mp4",
-   "bytes": 110990225,
-   "asset_updated": "2026-12-07T03:31:19Z",
-   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796614298/gij3w6yp6dfcwh0czc5e.mp4",
    "campaign": "",
    "source": ""
   },
