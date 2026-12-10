@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-10T16:05:47+00:00",
+ "updated": "2026-12-10T16:46:59+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "Should Kai Cenat get banned for this?",
+   "quality": 2.61,
+   "game": "Movie Night",
+   "file": "clipforge_kaicenat_20261210_164300.mp4",
+   "streamer": "kaicenat",
+   "score": 6.32,
+   "caption": "Should Kai Cenat get banned for this?\n\nWas he right or wrong? 👇\n\n#kaicenat",
+   "added": "2026-12-10T16:46:43Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_kaicenat_20261210_164300.mp4",
+   "bytes": 37175695,
+   "asset_updated": "2026-12-10T16:46:45Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796921217/xqwplppazap1sq2btm1j.mp4",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "The way he reacted",
    "quality": 4.1,
@@ -1534,22 +1550,6 @@
    "bytes": 40863234,
    "asset_updated": "2026-12-07T16:35:26Z",
    "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796661368/ntnjowb0nskm5kidh8f8.mp4"
-  },
-  {
-   "hook": "Nobody saw this coming",
-   "quality": 3.78,
-   "game": "Grand Theft Auto VI",
-   "file": "clipforge_peter_20261207_161735.mp4",
-   "streamer": "peter",
-   "score": 6.15,
-   "caption": "Nobody saw this coming – Peter\n\nBe honest… 👇\n\n#peter",
-   "added": "2026-12-07T16:21:43Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_peter_20261207_161735.mp4",
-   "bytes": 49603418,
-   "asset_updated": "2026-12-07T16:21:45Z",
-   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796660552/dade0pgggykmpimryaeu.mp4",
-   "campaign": "",
-   "source": ""
   },
   {
    "file": "tjr_20230526_202401.mp4",
