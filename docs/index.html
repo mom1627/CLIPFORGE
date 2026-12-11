@@ -45,7 +45,12 @@
   .chip[aria-pressed="true"] { background: var(--accent); color: var(--accent-text); }
   main { padding: 12px 16px 40px; display: grid; gap: 14px; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); }
   .card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; overflow: hidden; display: flex; flex-direction: column; }
-  video { width: 100%; aspect-ratio: 9 / 16; max-height: 62vh; object-fit: contain; background: #000; display: block; }
+  video, .thumb { width: 100%; aspect-ratio: 9 / 16; max-height: 62vh; object-fit: contain; background: #000; display: block; }
+  .thumb { position: relative; border: 0; padding: 0; cursor: pointer; }
+  .thumb img { width: 100%; height: 100%; object-fit: contain; display: block; }
+  .thumb .play { position: absolute; inset: 0; margin: auto; width: 64px; height: 64px; border-radius: 50%;
+    background: rgba(0,0,0,.55); color: #fff; font-size: 28px; line-height: 64px; text-align: center; }
+  .more { display: block; margin: 16px auto; }
   .body { padding: 10px 12px 12px; display: grid; gap: 8px; }
   .row { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
   .name { font-weight: 650; font-size: 16px; }
@@ -116,7 +121,8 @@ RULES.tjr = { title: "TJR ($0,65 / 1.000 Aufrufe)", items: ["Nur TikTok, Reels, 
             "TJR muss im Clip sein, #TJR in der Beschreibung", "Keine Logos, nichts Negatives, kein Hate-Farming",
             "Publikum mind. 50 % USA/UK/CA/AU/NZ, Trading/Business-Nische", "Link innerhalb 30 min in Content Rewards einreichen"] };
 const LABEL = { edits: "Edits", "": "Ohne Kampagne", tjr: "TJR", apn: "Marco Penge x APN", clipup: "ClipUp", dylanpage: "Dylan Page", lacy: "Lacy", marlon: "Marlon", foltyn: "Foltyn" };
-let clips = [], filter = "all", sort = "new", showGone = false;  // Neueste zuerst: neue Clips sofort oben
+const PAGE = 12;
+let clips = [], filter = "all", sort = "new", showGone = false, shown = PAGE;  // Neueste zuerst: neue Clips sofort oben
 // Auf diesem Gerät gemerkt: heruntergeladen / aus der Liste gelöscht (nur lokal, nichts wird bei GitHub gelöscht)
 function loadSet(k) { try { return new Set(JSON.parse(localStorage.getItem(k) || "[]")); } catch { return new Set(); } }
 function saveSet(k, set) { try { localStorage.setItem(k, JSON.stringify([...set])); } catch {} }
@@ -142,7 +148,7 @@ function buildFilters() {
   const box = $("#filters"); box.innerHTML = "";
   [["all", "Alle (" + clips.length + ")"], ...camps.map(k => [k, (LABEL[k] || k) + " (" + clips.filter(c => campOf(c) === k).length + ")"])]
     .forEach(([k, t]) => { const b = document.createElement("button"); b.className = "chip"; b.textContent = t;
-      b.setAttribute("aria-pressed", String(k === filter)); b.onclick = () => { filter = k; buildFilters(); render(); }; box.appendChild(b); });
+      b.setAttribute("aria-pressed", String(k === filter)); b.onclick = () => { filter = k; shown = PAGE; buildFilters(); render(); }; box.appendChild(b); });
 }
 function render() {
   const list = $("#list"); list.innerHTML = "";
@@ -154,13 +160,14 @@ function render() {
   rows.sort(sort === "best" ? (a, b) => (b.score || 0) - (a.score || 0) || (b.added || "").localeCompare(a.added || "")
                             : (a, b) => (b.added || "").localeCompare(a.added || ""));
   if (!rows.length) { list.insertAdjacentHTML("beforeend", '<div class="empty">Noch keine Clips in dieser Auswahl.</div>'); return; }
-  for (const c of rows) {
+  // Schnell: nur PAGE Karten auf einmal, Videos erst beim Antippen laden (vorher hingen 100+ Videos die App auf)
+  for (const c of rows.slice(0, shown)) {
     const card = document.createElement("article"); card.className = "card";
     const camp = campOf(c);
     if (done.has(c.file)) card.classList.add("is-done");
     if (gone.has(c.file)) card.classList.add("is-gone");
     card.innerHTML = `
-      <video controls playsinline preload="metadata" src="${(c.preview || c.url)}#t=0.5"></video>
+      <button class="thumb" type="button" aria-label="Video abspielen">${thumbOf(c) ? `<img loading="lazy" alt="" src="${thumbOf(c)}">` : ""}<span class="play">▶</span></button>
       <div class="body">
         <div class="row"><span class="name"></span><span>${done.has(c.file) ? `<span class="badge done">✓ Heruntergeladen</span> ` : ""}${camp ? `<span class="badge camp">${LABEL[camp] || camp}</span>` : ""}</span></div>
         <div class="meta">${fmtDate(c.added)} · ${mb(c.bytes)}${c.score ? " · Punkte " + Number(c.score).toFixed(1) : ""}</div>
@@ -171,6 +178,12 @@ function render() {
           <button class="btn danger wide del" type="button">${gone.has(c.file) ? "Wiederherstellen" : "Löschen"}</button>
         </div>
       </div>`;
+    card.querySelector(".thumb").onclick = e => {
+      document.querySelectorAll("video").forEach(v => v.pause());
+      const v = document.createElement("video");
+      v.controls = true; v.playsInline = true; v.autoplay = true; v.src = c.preview || c.url;
+      e.currentTarget.replaceWith(v);
+    };
     card.querySelector(".name").textContent = c.streamer || c.file;
     card.querySelector(".caption").textContent = c.caption || "";
     card.querySelector("a.dl").addEventListener("click", () => { done.add(c.file); saveSet("cf_downloaded", done); setTimeout(render, 300); });
@@ -188,6 +201,18 @@ function render() {
     };
     list.appendChild(card);
   }
+  if (rows.length > shown) {
+    const b = document.createElement("button"); b.className = "btn more"; b.type = "button";
+    b.textContent = "Mehr anzeigen (" + (rows.length - shown) + ")";
+    b.onclick = () => { shown += PAGE; render(); };
+    list.appendChild(b);
+  }
+}
+// Vorschaubild von Cloudinary (Bild aus Sekunde 1, klein) statt das ganze Video zu laden
+function thumbOf(c) {
+  const p = c.preview || "";
+  return p.includes("res.cloudinary.com") && p.includes("/upload/")
+    ? p.replace("/upload/", "/upload/so_1,w_360/").replace(/\.mp4$/, ".jpg") : "";
 }
 $("#showGone").onclick = () => { showGone = !showGone; $("#showGone").setAttribute("aria-pressed", String(showGone)); render(); };
 document.querySelectorAll("[data-sort]").forEach(b => b.onclick = () => {
