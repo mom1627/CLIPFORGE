@@ -1,7 +1,22 @@
 {
- "updated": "2026-12-11T08:14:31+00:00",
+ "updated": "2026-12-11T09:19:09+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "TJR explains his trading mindset",
+   "quality": 6.0,
+   "file": "tjr_20261211_073811.mp4",
+   "streamer": "tjr",
+   "score": 5.0,
+   "campaign": "tjr",
+   "caption": "TJR explains his trading mindset\n\nTag someone who would do this\n\n#TJR #trading #daytrading #viral",
+   "source": "https://clips.kick.com/clips/14/clip_01M9J0FSRS8VT26Y8S95WJ75XX/master.m3u8",
+   "added": "2026-12-11T09:18:57Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/tjr_20261211_073811.mp4",
+   "bytes": 18755234,
+   "asset_updated": "2026-12-11T09:18:58Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796980747/ehpco2wgxec7xrxuwsmy.mp4"
+  },
   {
    "hook": "TJR's craziest trading story",
    "quality": 1.89,
