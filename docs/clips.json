@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-11T18:22:42+00:00",
+ "updated": "2026-12-11T18:34:17+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "The ending is insane",
+   "quality": 3.14,
+   "game": "Movie Night",
+   "file": "clipforge_kaicenat_20261211_183142.mp4",
+   "streamer": "kaicenat",
+   "score": 6.31,
+   "caption": "The ending is insane – Kai Cenat\n\nRate this 1-10 👇\n\n#kaicenat",
+   "added": "2026-12-11T18:34:04Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_kaicenat_20261211_183142.mp4",
+   "bytes": 35161515,
+   "asset_updated": "2026-12-11T18:34:06Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797014055/zllxsacgacn1kbudvyj6.mp4",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "This is why TJR wins",
    "quality": 5.22,
@@ -1565,22 +1581,6 @@
    "bytes": 53007740,
    "asset_updated": "2026-12-08T05:09:19Z",
    "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796706572/fsrsj8nbvxbjonoxswxo.mp4",
-   "campaign": "",
-   "source": ""
-  },
-  {
-   "hook": "HE LOOK AT HIS HAND AGAIN",
-   "quality": 3.41,
-   "game": "Just Chatting",
-   "file": "clipforge_caseoh__20261208_043303.mp4",
-   "streamer": "caseoh_",
-   "score": 5.89,
-   "caption": "HE LOOK AT HIS HAND AGAIN – CaseOh\n\nWould you forgive him? 👇\n\n#caseoh_",
-   "added": "2026-12-08T04:36:59Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_caseoh__20261208_043303.mp4",
-   "bytes": 39929527,
-   "asset_updated": "2026-12-08T04:37:01Z",
-   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796704633/p9ekqqvmajmcfmed5dj3.mp4",
    "campaign": "",
    "source": ""
   },
