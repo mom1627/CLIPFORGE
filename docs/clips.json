@@ -3,6 +3,32 @@
  "repo": "mom1627/CLIPFORGE",
  "clips": [
   {
+   "file": "edit_tjr_e_time.mp4",
+   "streamer": "tjr",
+   "kind": "edit",
+   "score": 0,
+   "campaign": "tjr",
+   "caption": "No amount of money can pause time ⏳ – TJR\n\nWhat are you waiting for? 👇\n\n#TJR #motivation #mindset #trading #edit",
+   "added": "2026-12-11T02:00:00Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/edit_tjr_e_time.mp4",
+   "bytes": 39536142,
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796954087/cdovsrzjtw7yjkzm4byy.mp4",
+   "asset_updated": "2026-12-11T02:00:00Z"
+  },
+  {
+   "file": "edit_tjr_e_mistake.mp4",
+   "streamer": "tjr",
+   "kind": "edit",
+   "score": 0,
+   "campaign": "tjr",
+   "caption": "His biggest mistake: waiting for the perfect time 🕰️ – TJR\n\nStart today. 👇\n\n#TJR #motivation #discipline #trading #edit",
+   "added": "2026-12-11T02:00:00Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/edit_tjr_e_mistake.mp4",
+   "bytes": 38776324,
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796954138/zqyc0pdzge5ntb7k3tft.mp4",
+   "asset_updated": "2026-12-11T02:00:00Z"
+  },
+  {
    "hook": "TJR on what it really takes 💰",
    "quality": 3.02,
    "file": "tjr_20261210_235517.mp4",
