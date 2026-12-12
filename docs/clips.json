@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-12T18:48:25+00:00",
+ "updated": "2026-12-12T18:52:13+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "Diese Reaktion von Trymacs",
+   "quality": 2.29,
+   "game": "Just Chatting",
+   "file": "clipforge_trymacs_20261212_184832.mp4",
+   "streamer": "trymacs",
+   "score": 6.02,
+   "caption": "Diese Reaktion von Trymacs\n\nWho's wrong here? 👇\n\n#trymacs",
+   "added": "2026-12-12T18:51:58Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_trymacs_20261212_184832.mp4",
+   "bytes": 71288236,
+   "asset_updated": "2026-12-12T18:52:01Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797101532/jx8hzhitr9q8jiic61xf.mp4",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "Warte bis zum Ende",
    "quality": 2.67,
@@ -1816,22 +1832,6 @@
    "bytes": 45545887,
    "asset_updated": "2026-12-09T02:51:13Z",
    "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796784682/u9ubzbweyrmcbq0ecywl.mp4",
-   "campaign": "",
-   "source": ""
-  },
-  {
-   "hook": "Is this even allowed on stream?",
-   "quality": 4.1,
-   "game": "Rainbow Six Siege",
-   "file": "clipforge_jynxzi_20261209_024403.mp4",
-   "streamer": "jynxzi",
-   "score": 5.5,
-   "caption": "Is this even allowed on stream? – Jynxzi\n\nWas he right or wrong? 👇\n\n#jynxzi",
-   "added": "2026-12-09T02:47:51Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_jynxzi_20261209_024403.mp4",
-   "bytes": 86519076,
-   "asset_updated": "2026-12-09T02:47:54Z",
-   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796784487/dwcrohn1dqo6etumyoby.mp4",
    "campaign": "",
    "source": ""
   },
