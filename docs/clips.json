@@ -1,7 +1,22 @@
 {
- "updated": "2026-12-12T02:26:24+00:00",
+ "updated": "2026-12-12T03:02:00+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "TJR gets real about trading",
+   "quality": 1.81,
+   "file": "tjr_20261212_022933.mp4",
+   "streamer": "tjr",
+   "score": 5.0,
+   "campaign": "tjr",
+   "caption": "TJR gets real about trading\n\nTag someone who would do this\n\n#TJR #trading #daytrading #viral",
+   "source": "https://clips.kick.com/clips/e6/clip_01M9M13SX73RWPWDYYX878FW0C/master.m3u8",
+   "added": "2026-12-12T03:01:48Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/tjr_20261212_022933.mp4",
+   "bytes": 17608270,
+   "asset_updated": "2026-12-12T03:01:49Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797044519/cxa1kr9lepsmy3tsnp7m.mp4"
+  },
   {
    "hook": "TJR's craziest trading story",
    "quality": 4.68,
