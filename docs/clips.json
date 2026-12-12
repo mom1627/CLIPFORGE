@@ -3,6 +3,19 @@
  "repo": "mom1627/CLIPFORGE",
  "clips": [
   {
+   "file": "edit_tjr_f_drop.mp4",
+   "streamer": "tjr",
+   "kind": "edit",
+   "score": 0,
+   "campaign": "tjr",
+   "caption": "who are you living your life for? 🔥 TJR #tjr #trading #motivation #mindset #success",
+   "added": "2026-12-12T15:52:36Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/edit_tjr_f_drop.mp4",
+   "bytes": 33329131,
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797090739/g83dgniqz9womv2rr8rc.mp4",
+   "asset_updated": "2026-12-12T15:52:36Z"
+  },
+  {
    "file": "edit_tjr_f_life.mp4",
    "streamer": "tjr",
    "kind": "edit",
