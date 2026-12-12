@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-12T18:52:13+00:00",
+ "updated": "2026-12-12T19:31:46+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "BRO, HE'S GOT MUFFIN TOPS!",
+   "quality": 8.82,
+   "game": "Rainbow Six Siege",
+   "file": "clipforge_jynxzi_20261212_192759.mp4",
+   "streamer": "jynxzi",
+   "score": 5.72,
+   "caption": "BRO, HE'S GOT MUFFIN TOPS! – Jynxzi\n\nTag someone who would do this\n\n#jynxzi",
+   "added": "2026-12-12T19:31:30Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_jynxzi_20261212_192759.mp4",
+   "bytes": 70691482,
+   "asset_updated": "2026-12-12T19:31:34Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797103905/mgwqqljfqnw3sz4tyszi.mp4",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "Diese Reaktion von Trymacs",
    "quality": 2.29,
@@ -1816,22 +1832,6 @@
    "bytes": 62082062,
    "asset_updated": "2026-12-09T03:09:31Z",
    "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796785781/mfiwneqskcwakrioa21w.mp4",
-   "campaign": "",
-   "source": ""
-  },
-  {
-   "hook": "THAT'S ACTUALLY CRAZY",
-   "quality": 4.85,
-   "game": "Rainbow Six Siege",
-   "file": "clipforge_jynxzi_20261209_024816.mp4",
-   "streamer": "jynxzi",
-   "score": 7.45,
-   "caption": "THAT'S ACTUALLY CRAZY – Jynxzi\n\nBe honest… 👇\n\n#jynxzi",
-   "added": "2026-12-09T02:51:12Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_jynxzi_20261209_024816.mp4",
-   "bytes": 45545887,
-   "asset_updated": "2026-12-09T02:51:13Z",
-   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796784682/u9ubzbweyrmcbq0ecywl.mp4",
    "campaign": "",
    "source": ""
   },
