@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-12T13:49:00+00:00",
+ "updated": "2026-12-12T13:53:58+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "Is this even allowed on stream?",
+   "quality": 4.77,
+   "game": "Counter-Strike",
+   "file": "clipforge_ohnepixel_20261212_134908.mp4",
+   "streamer": "ohnepixel",
+   "score": 5.96,
+   "caption": "Is this even allowed on stream? – ohnePixel\n\nTag someone who would do this\n\n#ohnepixel",
+   "added": "2026-12-12T13:53:39Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_ohnepixel_20261212_134908.mp4",
+   "bytes": 63870615,
+   "asset_updated": "2026-12-12T13:53:42Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797083637/bvvyj0yc5iziuwcn62su.mp4",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "The way he reacted",
    "quality": 3.93,
@@ -1669,22 +1685,6 @@
    "bytes": 54044763,
    "asset_updated": "2026-12-08T23:01:51Z",
    "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796770924/usjratswugemto1tapw8.mp4",
-   "campaign": "",
-   "source": ""
-  },
-  {
-   "hook": "Das hat keiner kommen sehen",
-   "quality": 3.94,
-   "game": "Clash Royale",
-   "file": "clipforge_trymacs_20261208_182643.mp4",
-   "streamer": "trymacs",
-   "score": 6.05,
-   "caption": "Das hat keiner kommen sehen – Trymacs\n\nWas he right or wrong? 👇\n\n#trymacs",
-   "added": "2026-12-08T18:30:21Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_trymacs_20261208_182643.mp4",
-   "bytes": 24829404,
-   "asset_updated": "2026-12-08T18:30:22Z",
-   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796754632/obxd50ieu9tnvlypn0lt.mp4",
    "campaign": "",
    "source": ""
   },
