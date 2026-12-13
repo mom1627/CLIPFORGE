@@ -3,6 +3,19 @@
  "repo": "mom1627/CLIPFORGE",
  "clips": [
   {
+   "file": "edit_tjr_p1.mp4",
+   "streamer": "tjr",
+   "kind": "edit",
+   "score": 0,
+   "campaign": "tjr",
+   "caption": "He blew 3 accounts… then his mentor gave him one rule 📈 #tjr #trading #daytrading #mindset #riskmanagement",
+   "added": "2026-12-13T02:02:39Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/edit_tjr_p1.mp4",
+   "bytes": 28488521,
+   "asset_updated": "2026-12-13T02:02:39Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797127338/gb6fslcq6t8fdxtychqi.mp4"
+  },
+  {
    "hook": "zackrawrr just ruined everything",
    "quality": 2.33,
    "game": "Path of Exile 2",
