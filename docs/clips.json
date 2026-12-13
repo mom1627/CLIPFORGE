@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-13T17:29:22+00:00",
+ "updated": "2026-12-13T17:36:41+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "Das Ende ist unglaublich",
+   "quality": 3.88,
+   "game": "Special Events",
+   "file": "clipforge_montanablack88_20261213_173309.mp4",
+   "streamer": "montanablack88",
+   "score": 8.36,
+   "caption": "Das Ende ist unglaublich – Monte\n\nRate this 1-10 👇\n\n#montanablack88",
+   "added": "2026-12-13T17:36:29Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_montanablack88_20261213_173309.mp4",
+   "bytes": 32692453,
+   "asset_updated": "2026-12-13T17:36:31Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797183399/zuxajh4osko9mixycrdh.mp4",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "Diese Reaktion von Monte",
    "quality": 4.87,
@@ -1856,22 +1872,6 @@
    "bytes": 24792229,
    "asset_updated": "2026-12-09T16:45:06Z",
    "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796834735/h6xavargca7csl74lqoo.mp4"
-  },
-  {
-   "hook": "Warte bis zum Ende",
-   "quality": 3.76,
-   "game": "Put Out the Sun",
-   "file": "clipforge_trymacs_20261209_163747.mp4",
-   "streamer": "trymacs",
-   "score": 5.51,
-   "caption": "Warte bis zum Ende – Trymacs\n\nBe honest… 👇\n\n#trymacs",
-   "added": "2026-12-09T16:40:50Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_trymacs_20261209_163747.mp4",
-   "bytes": 116273799,
-   "asset_updated": "2026-12-09T16:40:55Z",
-   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796834468/irueprerxfgpigarc4ic.mp4",
-   "campaign": "",
-   "source": ""
   },
   {
    "hook": "WAIT, LET'S SEE",
