@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-13T18:54:30+00:00",
+ "updated": "2026-12-13T20:08:41+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "Should Jynxzi get banned for this?",
+   "quality": 3.13,
+   "game": "Rainbow Six Siege",
+   "file": "clipforge_jynxzi_20261213_200520.mp4",
+   "streamer": "jynxzi",
+   "score": 5.84,
+   "caption": "Should Jynxzi get banned for this?\n\nWas he right or wrong? 👇\n\n#jynxzi",
+   "added": "2026-12-13T20:08:26Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_jynxzi_20261213_200520.mp4",
+   "bytes": 70318161,
+   "asset_updated": "2026-12-13T20:08:28Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797192519/otcla5wdurbpdmpngxqq.mp4",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "Diese Reaktion von Eli",
    "quality": 2.81,
@@ -1751,22 +1767,6 @@
    "bytes": 22361492,
    "asset_updated": "2026-12-10T03:15:51Z",
    "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796872583/omami2wwfwnxb4sfevjp.mp4"
-  },
-  {
-   "hook": "Watch till the end",
-   "quality": 3.24,
-   "game": "Just Chatting",
-   "file": "clipforge_xqc_20261210_025139.mp4",
-   "streamer": "xqc",
-   "score": 6.13,
-   "caption": "Watch till the end – xQc\n\nRate this 1-10 👇\n\n#xqc",
-   "added": "2026-12-10T02:55:10Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_xqc_20261210_025139.mp4",
-   "bytes": 44383856,
-   "asset_updated": "2026-12-10T02:55:12Z",
-   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796871323/ubfpetpqd7xvk42lecm4.mp4",
-   "campaign": "",
-   "source": ""
   },
   {
    "hook": "TJR didn't expect this 😳",
