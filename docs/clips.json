@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-14T15:40:52+00:00",
+ "updated": "2026-12-14T15:45:51+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "Wie kann das passieren",
+   "quality": 4.19,
+   "game": "IRL",
+   "file": "clipforge_eliasn97_20261214_154101.mp4",
+   "streamer": "eliasn97",
+   "score": 6.35,
+   "caption": "Wie kann das passieren – Eli\n\nBe honest… 👇\n\n#eliasn97",
+   "added": "2026-12-14T15:45:32Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_eliasn97_20261214_154101.mp4",
+   "bytes": 38952795,
+   "asset_updated": "2026-12-14T15:45:38Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797263148/sc7dkdauqi9lglnl4dad.mp4",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "ALTER, DAS IST JA GEISTSKRANKEN",
    "quality": 4.56,
@@ -1531,22 +1547,6 @@
    "bytes": 11260040,
    "asset_updated": "2026-12-11T00:03:45Z",
    "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796948318/zzk8nscha22to5vxcz7f.mp4"
-  },
-  {
-   "hook": "Jynxzi was NOT ready",
-   "quality": 3.36,
-   "game": "Rainbow Six Siege",
-   "file": "clipforge_jynxzi_20261210_234401.mp4",
-   "streamer": "jynxzi",
-   "score": 6.4,
-   "caption": "Jynxzi was NOT ready\n\nTag someone who would do this\n\n#jynxzi",
-   "added": "2026-12-10T23:48:22Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_jynxzi_20261210_234401.mp4",
-   "bytes": 65149117,
-   "asset_updated": "2026-12-10T23:48:25Z",
-   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796946520/ocj2mhyu4tvddnguojti.mp4",
-   "campaign": "",
-   "source": ""
   },
   {
    "hook": "TJR called it 📈",
