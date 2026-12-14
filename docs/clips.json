@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-14T07:21:18+00:00",
+ "updated": "2026-12-14T10:06:30+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "Watch till the end",
+   "quality": 2.39,
+   "game": "World of Warcraft",
+   "file": "clipforge_summit1g_20261214_100323.mp4",
+   "streamer": "summit1g",
+   "score": 6.83,
+   "caption": "Watch till the end – summit1g\n\nRate this 1-10 👇\n\n#summit1g",
+   "added": "2026-12-14T10:06:17Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_summit1g_20261214_100323.mp4",
+   "bytes": 42132063,
+   "asset_updated": "2026-12-14T10:06:19Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797242788/b7dsnvmh94cshitjcwva.mp4",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "Nobody saw this coming",
    "quality": 3.53,
@@ -1797,21 +1813,6 @@
    "bytes": 80075544,
    "asset_updated": "2026-12-10T07:30:29Z",
    "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796887858/yjzitinawmnkg2i0a9uz.mp4",
-   "campaign": ""
-  },
-  {
-   "hook": "WE HAVE CONS WHY NOT USE THEM?",
-   "quality": 3.18,
-   "file": "shroud_20261210_025055.mp4",
-   "streamer": "shroud",
-   "score": 196.81,
-   "caption": "WE HAVE CONS WHY NOT USE THEM? – shroud\n\nBe honest… 👇\n\n#shroud",
-   "source": "https://www.twitch.tv/videos/2954051721",
-   "added": "2026-12-10T07:30:23Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/shroud_20261210_025055.mp4",
-   "bytes": 76374748,
-   "asset_updated": "2026-12-10T07:30:25Z",
-   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796887867/lif13pnllfpz6gfgf8ed.mp4",
    "campaign": ""
   },
   {
