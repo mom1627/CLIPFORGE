@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-14T10:52:48+00:00",
+ "updated": "2026-12-14T11:26:09+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "How did this even happen",
+   "quality": 3.49,
+   "game": "World of Warcraft",
+   "file": "clipforge_summit1g_20261214_112257.mp4",
+   "streamer": "summit1g",
+   "score": 6.04,
+   "caption": "How did this even happen – summit1g\n\nWas he right or wrong? 👇\n\n#summit1g",
+   "added": "2026-12-14T11:25:54Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_summit1g_20261214_112257.mp4",
+   "bytes": 46827059,
+   "asset_updated": "2026-12-14T11:25:57Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797247567/bovjzptdrdnz2csa5k1v.mp4",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "Chat could not believe it",
    "quality": 2.23,
@@ -1678,21 +1694,6 @@
    "bytes": 90495308,
    "asset_updated": "2026-12-10T15:33:13Z",
    "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796916823/luzu8qythpvm6vzs4wpe.mp4",
-   "campaign": ""
-  },
-  {
-   "hook": "How is this not illegal?",
-   "quality": 2.87,
-   "file": "shroud_20261209_210314.mp4",
-   "streamer": "shroud",
-   "score": 305.08,
-   "caption": "How is this not illegal? – shroud\n\nRate this 1-10 👇\n\n#shroud",
-   "source": "https://www.twitch.tv/videos/2954051721",
-   "added": "2026-12-10T15:33:07Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/shroud_20261209_210314.mp4",
-   "bytes": 42956374,
-   "asset_updated": "2026-12-10T15:33:08Z",
-   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796916831/stsgpch7n7xgc5sturyi.mp4",
    "campaign": ""
   },
   {
