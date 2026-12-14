@@ -1,7 +1,22 @@
 {
- "updated": "2026-12-14T00:51:13+00:00",
+ "updated": "2026-12-14T00:54:15+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "TJR's biggest lesson",
+   "quality": 2.09,
+   "file": "tjr_20261213_214235.mp4",
+   "streamer": "tjr",
+   "score": 5.0,
+   "campaign": "tjr",
+   "caption": "TJR's biggest lesson\n\nRate this 1-10 👇\n\n#TJR #trading #daytrading #viral",
+   "source": "https://clips.kick.com/clips/00/clip_01M9RNJMYH6H33708VCHM9D0AS/master.m3u8",
+   "added": "2026-12-14T00:53:54Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/tjr_20261213_214235.mp4",
+   "bytes": 28055907,
+   "asset_updated": "2026-12-14T00:53:56Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797209648/us1v0ybeu15x1rvacrg0.mp4"
+  },
   {
    "file": "edit_tjr_f_aura2.mp4",
    "streamer": "tjr",
@@ -14,7 +29,7 @@
    "bytes": 6906451,
    "asset_updated": "2026-12-14T00:29:31Z",
    "hook": "TJR aura",
-   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797209473/zcuwlwgkii2fyg1kulsy.mp4"
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797209653/iudtvx7iza8fgmaqdieh.mp4"
   },
   {
    "hook": "TJR gets real about trading",
