@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-14T11:26:09+00:00",
+ "updated": "2026-12-14T12:01:48+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "Instant regret",
+   "quality": 3.36,
+   "game": "Just Chatting",
+   "file": "clipforge_jinnytty_20261214_115819.mp4",
+   "streamer": "jinnytty",
+   "score": 5.51,
+   "caption": "Instant regret – Jinny\n\nType 🔥 if you saw it coming\n\n#jinnytty",
+   "added": "2026-12-14T12:01:33Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_jinnytty_20261214_115819.mp4",
+   "bytes": 52779886,
+   "asset_updated": "2026-12-14T12:01:36Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797249706/o7d99i2ojnthmlffinab.mp4",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "How did this even happen",
    "quality": 3.49,
@@ -1679,21 +1695,6 @@
    "bytes": 80569432,
    "asset_updated": "2026-12-10T15:33:16Z",
    "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796916812/g6kt1ua8phdgvkpsbv64.mp4",
-   "campaign": ""
-  },
-  {
-   "hook": "Was this planned?",
-   "quality": 2.99,
-   "file": "shroud_20261209_201802.mp4",
-   "streamer": "shroud",
-   "score": 282.61,
-   "caption": "Was this planned? – shroud\n\nWas he right or wrong? 👇\n\n#shroud",
-   "source": "https://www.twitch.tv/videos/2954051721",
-   "added": "2026-12-10T15:33:09Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/shroud_20261209_201802.mp4",
-   "bytes": 90495308,
-   "asset_updated": "2026-12-10T15:33:13Z",
-   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796916823/luzu8qythpvm6vzs4wpe.mp4",
    "campaign": ""
   },
   {
