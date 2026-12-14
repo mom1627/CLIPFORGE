@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-14T16:18:47+00:00",
+ "updated": "2026-12-14T16:59:30+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "Eli war nicht bereit",
+   "quality": 4.04,
+   "game": "Special Events",
+   "file": "clipforge_eliasn97_20261214_165518.mp4",
+   "streamer": "eliasn97",
+   "score": 8.16,
+   "caption": "Eli war nicht bereit\n\nWas he right or wrong? 👇\n\n#eliasn97",
+   "added": "2026-12-14T16:59:16Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_eliasn97_20261214_165518.mp4",
+   "bytes": 35391181,
+   "asset_updated": "2026-12-14T16:59:18Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797267568/s73b0snx2ifnd01jpltm.mp4",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "Der Chat konnte es nicht glauben",
    "quality": 2.5,
@@ -206,21 +222,6 @@
    "bytes": 28066693,
    "asset_updated": "2026-12-14T10:52:37Z",
    "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797245566/egnsafb1itzopirr4bik.mp4",
-   "campaign": "",
-   "source": ""
-  },
-  {
-   "hook": "Daph should NOT have done that",
-   "quality": 2.21,
-   "file": "clipforge_39daph_20261214_104622.mp4",
-   "streamer": "39daph",
-   "score": 8.96,
-   "caption": "Daph should NOT have done that\n\nWas he right or wrong? 👇\n\n#39daph",
-   "added": "2026-12-14T10:49:25Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_39daph_20261214_104622.mp4",
-   "bytes": 33928240,
-   "asset_updated": "2026-12-14T10:49:26Z",
-   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797245376/e1zhkralqbzpkmon0bfg.mp4",
    "campaign": "",
    "source": ""
   },
