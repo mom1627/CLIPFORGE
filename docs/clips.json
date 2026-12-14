@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-14T14:56:17+00:00",
+ "updated": "2026-12-14T15:04:42+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "Warte bis zum Ende",
+   "quality": 5.86,
+   "game": "Just Chatting",
+   "file": "clipforge_trymacs_20261214_150030.mp4",
+   "streamer": "trymacs",
+   "score": 6.49,
+   "caption": "Warte bis zum Ende – Trymacs\n\nBe honest… 👇\n\n#trymacs",
+   "added": "2026-12-14T15:04:22Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_trymacs_20261214_150030.mp4",
+   "bytes": 63539590,
+   "asset_updated": "2026-12-14T15:04:25Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797260679/pgno7oh5eny6vuv3jnuy.mp4",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "Diese Reaktion von Trymacs",
    "quality": 2.55,
@@ -1619,22 +1635,6 @@
    "bytes": 24354369,
    "asset_updated": "2026-12-10T20:06:50Z",
    "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796933221/gdqedrl30gn4h6bmdpgt.mp4",
-   "campaign": "",
-   "source": ""
-  },
-  {
-   "hook": "Did Jynxzi go too far?",
-   "quality": 3.68,
-   "game": "Just Chatting",
-   "file": "clipforge_jynxzi_20261210_192409.mp4",
-   "streamer": "jynxzi",
-   "score": 5.83,
-   "caption": "Did Jynxzi go too far?\n\nWas he right or wrong? 👇\n\n#jynxzi",
-   "added": "2026-12-10T19:28:12Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_jynxzi_20261210_192409.mp4",
-   "bytes": 37471820,
-   "asset_updated": "2026-12-10T19:28:14Z",
-   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796930905/knfy6a2soneecwqulkzd.mp4",
    "campaign": "",
    "source": ""
   },
