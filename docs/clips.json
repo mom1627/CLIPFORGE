@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-14T02:35:06+00:00",
+ "updated": "2026-12-14T02:40:13+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "zackrawrr should NOT have done that",
+   "quality": 4.19,
+   "game": "Silver Palace",
+   "file": "clipforge_zackrawrr_20261214_023514.mp4",
+   "streamer": "zackrawrr",
+   "score": 6.62,
+   "caption": "zackrawrr should NOT have done that\n\nTag someone who would do this\n\n#zackrawrr",
+   "added": "2026-12-14T02:39:54Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_zackrawrr_20261214_023514.mp4",
+   "bytes": 65502258,
+   "asset_updated": "2026-12-14T02:39:57Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797216011/dqliyyrhqds0lxbxk3m7.mp4",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "zackrawrr was NOT ready",
    "quality": 3.03,
@@ -1793,22 +1809,6 @@
    "asset_updated": "2026-12-10T07:30:22Z",
    "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796945470/bc1femkrn36r52slgg0j.mp4",
    "campaign": ""
-  },
-  {
-   "hook": "Is this even allowed on stream?",
-   "quality": 3.41,
-   "game": "ROB RUN",
-   "file": "clipforge_xqc_20261210_070731.mp4",
-   "streamer": "xqc",
-   "score": 5.61,
-   "caption": "Is this even allowed on stream? – xQc\n\nRate this 1-10 👇\n\n#xqc",
-   "added": "2026-12-10T07:10:37Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_xqc_20261210_070731.mp4",
-   "bytes": 79777715,
-   "asset_updated": "2026-12-10T07:10:41Z",
-   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796886653/lq5ryvcb9f5dee5gwloa.mp4",
-   "campaign": "",
-   "source": ""
   },
   {
    "hook": "TJR breaks it down 👀",
