@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-14T13:32:02+00:00",
+ "updated": "2026-12-14T14:20:09+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "LET'S GO LONG SLEEVE TOPS",
+   "quality": 3.5,
+   "game": "Grand Theft Auto VI",
+   "file": "clipforge_peter_20261214_141705.mp4",
+   "streamer": "peter",
+   "score": 5.76,
+   "caption": "LET'S GO LONG SLEEVE TOPS – Peter\n\nWho's wrong here? 👇\n\n#peter",
+   "added": "2026-12-14T14:19:55Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_peter_20261214_141705.mp4",
+   "bytes": 28087964,
+   "asset_updated": "2026-12-14T14:19:57Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797258007/wp6rnpcemn1uhi8cfc8q.mp4",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "This got out of hand FAST",
    "quality": 2.58,
@@ -1680,22 +1696,6 @@
    "asset_updated": "2026-12-10T17:27:12Z",
    "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796923644/bvwjokkvu1ntkgaldcuk.mp4",
    "campaign": "",
-   "source": ""
-  },
-  {
-   "file": "clipforge_kaicenat_20261210_160204.mp4",
-   "streamer": "kaicenat",
-   "score": 6.23,
-   "caption": "BECAUSE I LEARNED HOW – Kai Cenat\n\nTag someone who would do this\n\n#kaicenat",
-   "added": "2026-12-10T16:05:42Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_kaicenat_20261210_160204.mp4",
-   "bytes": 28859326,
-   "asset_updated": "2026-12-10T16:05:44Z",
-   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796926562/hmw4f6fgkbod4lb8qn1z.mp4",
-   "campaign": "",
-   "hook": "BECAUSE I LEARNED HOW",
-   "quality": 2.33,
-   "game": "Movie Night",
    "source": ""
   },
   {
