@@ -3,6 +3,20 @@
  "repo": "mom1627/CLIPFORGE",
  "clips": [
   {
+   "file": "edit_tjr_f_aura2.mp4",
+   "streamer": "tjr",
+   "kind": "edit",
+   "score": 0,
+   "campaign": "tjr",
+   "caption": "how much aura does this man have? 😳 TJR #tjr #tjrtrades #aura #daytrading #lifestyle",
+   "added": "2026-12-14T00:30:36Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/edit_tjr_f_aura2.mp4",
+   "bytes": 6906451,
+   "asset_updated": "2026-12-14T00:30:36Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797208166/tw2tubzd7fg4wrxn0a5p.mp4",
+   "hook": "TJR aura"
+  },
+  {
    "hook": "TJR gets real about trading",
    "quality": 1.89,
    "file": "tjr_20261213_213022.mp4",
