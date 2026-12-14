@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-14T15:04:42+00:00",
+ "updated": "2026-12-14T15:40:52+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "ALTER, DAS IST JA GEISTSKRANKEN",
+   "quality": 4.56,
+   "game": "IRL",
+   "file": "clipforge_eliasn97_20261214_153601.mp4",
+   "streamer": "eliasn97",
+   "score": 6.37,
+   "caption": "ALTER, DAS IST JA GEISTSKRANKEN – Eli\n\nRate this 1-10 👇\n\n#eliasn97",
+   "added": "2026-12-14T15:40:37Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_eliasn97_20261214_153601.mp4",
+   "bytes": 42779374,
+   "asset_updated": "2026-12-14T15:40:40Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797262850/oc6dsncanhum1s1rfjhh.mp4",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "Warte bis zum Ende",
    "quality": 5.86,
@@ -1621,22 +1637,6 @@
    "bytes": 21351044,
    "asset_updated": "2026-12-10T20:28:26Z",
    "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796934534/qerq73pkgvugiiczyjfm.mp4"
-  },
-  {
-   "hook": "Kai Cenat just ruined everything",
-   "quality": 2.34,
-   "game": "Movie Night",
-   "file": "clipforge_kaicenat_20261210_200333.mp4",
-   "streamer": "kaicenat",
-   "score": 10.82,
-   "caption": "Kai Cenat just ruined everything\n\nWho's wrong here? 👇\n\n#kaicenat",
-   "added": "2026-12-10T20:06:49Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_kaicenat_20261210_200333.mp4",
-   "bytes": 24354369,
-   "asset_updated": "2026-12-10T20:06:50Z",
-   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796933221/gdqedrl30gn4h6bmdpgt.mp4",
-   "campaign": "",
-   "source": ""
   },
   {
    "hook": "TJR on the $10M question",
