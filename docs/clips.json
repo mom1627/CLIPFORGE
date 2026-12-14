@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-14T15:55:46+00:00",
+ "updated": "2026-12-14T16:00:38+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "Das darf nicht wahr sein",
+   "quality": 4.28,
+   "game": "IRL",
+   "file": "clipforge_eliasn97_20261214_155548.mp4",
+   "streamer": "eliasn97",
+   "score": 5.88,
+   "caption": "Das darf nicht wahr sein – Eli\n\nWould you forgive him? 👇\n\n#eliasn97",
+   "added": "2026-12-14T16:00:22Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_eliasn97_20261214_155548.mp4",
+   "bytes": 42786250,
+   "asset_updated": "2026-12-14T16:00:25Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797264035/ciixbfcfdnnimoidmtcn.mp4",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "Das ging komplett schief",
    "quality": 3.85,
@@ -1378,22 +1394,6 @@
    "bytes": 38568507,
    "asset_updated": "2026-12-11T12:12:41Z",
    "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796991172/usdvx5jylv1omze7i7e0.mp4",
-   "campaign": "",
-   "source": ""
-  },
-  {
-   "hook": "Chat went silent after this",
-   "quality": 2.91,
-   "game": "Counter-Strike",
-   "file": "clipforge_ohnepixel_20261211_104833.mp4",
-   "streamer": "ohnepixel",
-   "score": 5.56,
-   "caption": "Chat went silent after this – ohnePixel\n\nTag someone who would do this\n\n#ohnepixel",
-   "added": "2026-12-11T10:52:54Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_ohnepixel_20261211_104833.mp4",
-   "bytes": 67586579,
-   "asset_updated": "2026-12-11T10:52:57Z",
-   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796986392/pt3jjfszo851ghq0ks6j.mp4",
    "campaign": "",
    "source": ""
   },
