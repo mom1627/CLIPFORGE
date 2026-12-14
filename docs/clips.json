@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-14T15:45:51+00:00",
+ "updated": "2026-12-14T15:50:43+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "Niemand hat damit gerechnet",
+   "quality": 7.08,
+   "game": "IRL",
+   "file": "clipforge_eliasn97_20261214_154553.mp4",
+   "streamer": "eliasn97",
+   "score": 6.15,
+   "caption": "Niemand hat damit gerechnet – Eli\n\nType 🔥 if you saw it coming\n\n#eliasn97",
+   "added": "2026-12-14T15:50:29Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_eliasn97_20261214_154553.mp4",
+   "bytes": 42043156,
+   "asset_updated": "2026-12-14T15:50:31Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797263442/uwyixlzklqjln4vjahhv.mp4",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "Wie kann das passieren",
    "quality": 4.19,
@@ -1466,22 +1482,6 @@
    "bytes": 18462526,
    "asset_updated": "2026-12-11T01:58:11Z",
    "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796954303/lj1ss4nnurus6vuih8h5.mp4"
-  },
-  {
-   "hook": "Watch till the end",
-   "quality": 2.58,
-   "game": "Rainbow Six Siege",
-   "file": "clipforge_jynxzi_20261211_010348.mp4",
-   "streamer": "jynxzi",
-   "score": 5.97,
-   "caption": "Watch till the end – Jynxzi\n\nType 🔥 if you saw it coming\n\n#jynxzi",
-   "added": "2026-12-11T01:08:15Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_jynxzi_20261211_010348.mp4",
-   "bytes": 89724478,
-   "asset_updated": "2026-12-11T01:08:18Z",
-   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796951315/ie6v7jvv4sodus2ulgwr.mp4",
-   "campaign": "",
-   "source": ""
   },
   {
    "file": "edit_tjr_n_jet.mp4",
