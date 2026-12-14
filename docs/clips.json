@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-14T10:06:30+00:00",
+ "updated": "2026-12-14T10:09:34+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "Chat went silent after this",
+   "quality": 4.12,
+   "game": "World of Warcraft",
+   "file": "clipforge_summit1g_20261214_100638.mp4",
+   "streamer": "summit1g",
+   "score": 5.5,
+   "caption": "Chat went silent after this – summit1g\n\nWas he right or wrong? 👇\n\n#summit1g",
+   "added": "2026-12-14T10:09:21Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_summit1g_20261214_100638.mp4",
+   "bytes": 38495657,
+   "asset_updated": "2026-12-14T10:09:23Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797242972/bwanwiku98nst5xnub1q.mp4",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "Watch till the end",
    "quality": 2.39,
@@ -1798,21 +1814,6 @@
    "bytes": 95827872,
    "asset_updated": "2026-12-10T07:30:33Z",
    "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796887848/rnes4efkd2ke4vl8dh4i.mp4",
-   "campaign": ""
-  },
-  {
-   "hook": "Did he really mean that?",
-   "quality": 2.74,
-   "file": "shroud_20261210_024339.mp4",
-   "streamer": "shroud",
-   "score": 190.68,
-   "caption": "Did he really mean that? – shroud\n\nBe honest… 👇\n\n#shroud",
-   "source": "https://www.twitch.tv/videos/2954051721",
-   "added": "2026-12-10T07:30:26Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/shroud_20261210_024339.mp4",
-   "bytes": 80075544,
-   "asset_updated": "2026-12-10T07:30:29Z",
-   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796887858/yjzitinawmnkg2i0a9uz.mp4",
    "campaign": ""
   },
   {
