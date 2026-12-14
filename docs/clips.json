@@ -3,6 +3,34 @@
  "repo": "mom1627/CLIPFORGE",
  "clips": [
   {
+   "file": "edit_tjr_f_never.mp4",
+   "streamer": "tjr",
+   "kind": "edit",
+   "score": 0,
+   "campaign": "tjr",
+   "caption": "they said he'd never make it with day trading… 🔥 TJR #tjr #tjrtrades #daytrading #motivation #mindset",
+   "added": "2026-12-14T01:31:39Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/edit_tjr_f_never.mp4",
+   "bytes": 38333188,
+   "asset_updated": "2026-12-14T01:31:39Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797211870/s0kogrzwvgnt2wdskqnc.mp4",
+   "hook": "They said he would never make it"
+  },
+  {
+   "file": "edit_tjr_f_brother.mp4",
+   "streamer": "tjr",
+   "kind": "edit",
+   "score": 0,
+   "campaign": "tjr",
+   "caption": "he surprised his little brother with his dream car 🥹 TJR #tjr #tjrtrades #maybach #brother #motivation",
+   "added": "2026-12-14T01:31:39Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/edit_tjr_f_brother.mp4",
+   "bytes": 14501340,
+   "asset_updated": "2026-12-14T01:31:39Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797211872/kf9ddfkny53dpg0p9sqc.mp4",
+   "hook": "He surprised his brother"
+  },
+  {
    "hook": "TJR's biggest lesson",
    "quality": 2.09,
    "file": "tjr_20261213_214235.mp4",
