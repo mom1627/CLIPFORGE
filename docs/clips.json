@@ -1,7 +1,22 @@
 {
- "updated": "2026-12-14T10:49:38+00:00",
+ "updated": "2026-12-14T10:52:48+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "Chat could not believe it",
+   "quality": 2.23,
+   "file": "clipforge_39daph_20261214_104945.mp4",
+   "streamer": "39daph",
+   "score": 10.99,
+   "caption": "Chat could not believe it – Daph\n\nType 🔥 if you saw it coming\n\n#39daph",
+   "added": "2026-12-14T10:52:36Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_39daph_20261214_104945.mp4",
+   "bytes": 28066693,
+   "asset_updated": "2026-12-14T10:52:37Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797245566/egnsafb1itzopirr4bik.mp4",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "Daph should NOT have done that",
    "quality": 2.21,
@@ -1724,22 +1739,6 @@
    "bytes": 22781254,
    "asset_updated": "2026-12-10T14:58:01Z",
    "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796914708/mxnpjjcl5eirplpn5gzs.mp4"
-  },
-  {
-   "hook": "He was NOT ready",
-   "quality": 4.29,
-   "game": "Counter-Strike",
-   "file": "clipforge_ohnepixel_20261210_135935.mp4",
-   "streamer": "ohnepixel",
-   "score": 5.52,
-   "caption": "He was NOT ready – ohnePixel\n\nWho's wrong here? 👇\n\n#ohnepixel",
-   "added": "2026-12-10T14:02:30Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_ohnepixel_20261210_135935.mp4",
-   "bytes": 69861268,
-   "asset_updated": "2026-12-10T14:02:32Z",
-   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1796911364/eqtqulkt9cqe2agzwrfs.mp4",
-   "campaign": "",
-   "source": ""
   },
   {
    "hook": "This is why TJR wins",
