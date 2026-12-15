@@ -1,7 +1,52 @@
 {
- "updated": "2026-12-15T16:32:08+00:00",
+ "updated": "2026-12-15T16:55:54+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "TJR on the $10M question",
+   "quality": 3.63,
+   "file": "tjr_20261215_160405.mp4",
+   "streamer": "tjr",
+   "score": 5.0,
+   "campaign": "tjr",
+   "caption": "TJR on the $10M question\n\nType 🔥 if you saw it coming\n\n#TJR #trading #daytrading #viral",
+   "source": "https://clips.kick.com/clips/a9/clip_01M9X72V20BJ688KWCFVDV2GK9/master.m3u8",
+   "added": "2026-12-15T16:55:06Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/tjr_20261215_160405.mp4",
+   "bytes": 43506263,
+   "asset_updated": "2026-12-15T16:55:08Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797353723/z0qzrvj1bwaiqhg4uuui.mp4"
+  },
+  {
+   "hook": "TJR on discipline vs luck",
+   "quality": 4.02,
+   "file": "tjr_20261215_155044.mp4",
+   "streamer": "tjr",
+   "score": 5.0,
+   "campaign": "tjr",
+   "caption": "TJR on discipline vs luck\n\nBe honest… 👇\n\n#TJR #trading #daytrading #viral",
+   "source": "https://clips.kick.com/clips/af/clip_01M9X66X7JTRGNPB2CR7KH9EN9/master.m3u8",
+   "added": "2026-12-15T16:55:01Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/tjr_20261215_155044.mp4",
+   "bytes": 60725969,
+   "asset_updated": "2026-12-15T16:55:05Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797353737/udacnctkrwavrmzfer44.mp4"
+  },
+  {
+   "hook": "TJR can't believe this 😂",
+   "quality": 3.85,
+   "file": "tjr_20261215_154331.mp4",
+   "streamer": "tjr",
+   "score": 5.0,
+   "campaign": "tjr",
+   "caption": "TJR can't believe this 😂\n\nBe honest… 👇\n\n#TJR #trading #daytrading #viral",
+   "source": "https://clips.kick.com/clips/26/clip_01M9X5WSTMJTKYZTB831YZZVTK/master.m3u8",
+   "added": "2026-12-15T16:54:55Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/tjr_20261215_154331.mp4",
+   "bytes": 59372125,
+   "asset_updated": "2026-12-15T16:55:00Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797353751/qgnayeekpzikpmlwc5uu.mp4"
+  },
   {
    "hook": "TJR's best moment on stream",
    "quality": 3.1,
