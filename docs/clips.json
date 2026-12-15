@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-15T13:16:19+00:00",
+ "updated": "2026-12-15T14:01:10+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "Trymacs war nicht bereit",
+   "quality": 2.86,
+   "game": "ARK: Survival Ascended",
+   "file": "clipforge_trymacs_20261215_135544.mp4",
+   "streamer": "trymacs",
+   "score": 6.11,
+   "caption": "Trymacs war nicht bereit\n\nBe honest… 👇\n\n#trymacs",
+   "added": "2026-12-15T14:00:35Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_trymacs_20261215_135544.mp4",
+   "bytes": 99766316,
+   "asset_updated": "2026-12-15T14:00:38Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797343257/ageccyr89zbj9y233xxi.mp4",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "Eli hat es übertrieben",
    "quality": 4.42,
@@ -47,6 +63,22 @@
    "bytes": 66001559,
    "asset_updated": "2026-12-15T12:54:25Z",
    "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797339279/onlty9yhnn04u0s56ew7.mp4",
+   "campaign": "",
+   "source": ""
+  },
+  {
+   "hook": "Er hat es wirklich gesagt",
+   "quality": 2.34,
+   "game": "IRL",
+   "file": "clipforge_trymacs_20261215_124310.mp4",
+   "streamer": "trymacs",
+   "score": 5.8,
+   "caption": "Er hat es wirklich gesagt – Trymacs\n\nBe honest… 👇\n\n#trymacs",
+   "added": "2026-12-15T12:48:26Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_trymacs_20261215_124310.mp4",
+   "bytes": 58858021,
+   "asset_updated": "2026-12-15T12:48:32Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797343268/wtkhfse76ehtuy92ivpu.mp4",
    "campaign": "",
    "source": ""
   },
@@ -1154,38 +1186,6 @@
    "bytes": 24382234,
    "asset_updated": "2026-12-12T14:16:12Z",
    "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797085012/oxghe8brzlyo8crfkmbd.mp4"
-  },
-  {
-   "hook": "Is this even allowed on stream?",
-   "quality": 4.77,
-   "game": "Counter-Strike",
-   "file": "clipforge_ohnepixel_20261212_134908.mp4",
-   "streamer": "ohnepixel",
-   "score": 5.96,
-   "caption": "Is this even allowed on stream? – ohnePixel\n\nTag someone who would do this\n\n#ohnepixel",
-   "added": "2026-12-12T13:53:39Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_ohnepixel_20261212_134908.mp4",
-   "bytes": 63870615,
-   "asset_updated": "2026-12-12T13:53:42Z",
-   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797083637/bvvyj0yc5iziuwcn62su.mp4",
-   "campaign": "",
-   "source": ""
-  },
-  {
-   "hook": "The way he reacted",
-   "quality": 3.93,
-   "game": "Counter-Strike",
-   "file": "clipforge_ohnepixel_20261212_134430.mp4",
-   "streamer": "ohnepixel",
-   "score": 5.78,
-   "caption": "The way he reacted – ohnePixel\n\nWho's wrong here? 👇\n\n#ohnepixel",
-   "added": "2026-12-12T13:48:41Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_ohnepixel_20261212_134430.mp4",
-   "bytes": 56752466,
-   "asset_updated": "2026-12-12T13:48:43Z",
-   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797083338/ninh8mwf6cwpzqf4k5xi.mp4",
-   "campaign": "",
-   "source": ""
   },
   {
    "hook": "TJR can't believe this 😂",
