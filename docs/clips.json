@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-15T13:11:47+00:00",
+ "updated": "2026-12-15T13:16:19+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "Eli hat es übertrieben",
+   "quality": 4.42,
+   "game": "ARK: Survival Ascended",
+   "file": "clipforge_eliasn97_20261215_131156.mp4",
+   "streamer": "eliasn97",
+   "score": 5.83,
+   "caption": "Eli hat es übertrieben\n\nWas he right or wrong? 👇\n\n#eliasn97",
+   "added": "2026-12-15T13:15:57Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_eliasn97_20261215_131156.mp4",
+   "bytes": 64410359,
+   "asset_updated": "2026-12-15T13:16:01Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797340575/ftggvnkfpipcicdfzeth.mp4",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "Eli hat das wirklich gemacht",
    "quality": 3.31,
@@ -299,22 +315,6 @@
    "bytes": 63539590,
    "asset_updated": "2026-12-14T15:04:25Z",
    "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797260679/pgno7oh5eny6vuv3jnuy.mp4",
-   "campaign": "",
-   "source": ""
-  },
-  {
-   "hook": "Diese Reaktion von Trymacs",
-   "quality": 2.55,
-   "game": "Just Chatting",
-   "file": "clipforge_trymacs_20261214_145233.mp4",
-   "streamer": "trymacs",
-   "score": 5.77,
-   "caption": "Diese Reaktion von Trymacs\n\nWho's wrong here? 👇\n\n#trymacs",
-   "added": "2026-12-14T14:56:00Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_trymacs_20261214_145233.mp4",
-   "bytes": 53599447,
-   "asset_updated": "2026-12-14T14:56:02Z",
-   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797260174/ni69odxpxmiezxzqnc68.mp4",
    "campaign": "",
    "source": ""
   },
