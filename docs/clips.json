@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-15T12:48:34+00:00",
+ "updated": "2026-12-15T12:54:41+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "OKAY, DANN LET'S GO",
+   "quality": 3.29,
+   "game": "IRL",
+   "file": "clipforge_trymacs_20261215_124843.mp4",
+   "streamer": "trymacs",
+   "score": 5.55,
+   "caption": "OKAY, DANN LET'S GO – Trymacs\n\nType 🔥 if you saw it coming\n\n#trymacs",
+   "added": "2026-12-15T12:54:21Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_trymacs_20261215_124843.mp4",
+   "bytes": 66001559,
+   "asset_updated": "2026-12-15T12:54:25Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797339279/onlty9yhnn04u0s56ew7.mp4",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "DAS WEISS ICH EHRLICH GESAGT GAR NICHT",
    "quality": 3.25,
@@ -394,22 +410,6 @@
    "bytes": 38495657,
    "asset_updated": "2026-12-14T10:09:23Z",
    "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797242972/bwanwiku98nst5xnub1q.mp4",
-   "campaign": "",
-   "source": ""
-  },
-  {
-   "hook": "Watch till the end",
-   "quality": 2.39,
-   "game": "World of Warcraft",
-   "file": "clipforge_summit1g_20261214_100323.mp4",
-   "streamer": "summit1g",
-   "score": 6.83,
-   "caption": "Watch till the end – summit1g\n\nRate this 1-10 👇\n\n#summit1g",
-   "added": "2026-12-14T10:06:17Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_summit1g_20261214_100323.mp4",
-   "bytes": 42132063,
-   "asset_updated": "2026-12-14T10:06:19Z",
-   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797242788/b7dsnvmh94cshitjcwva.mp4",
    "campaign": "",
    "source": ""
   },
