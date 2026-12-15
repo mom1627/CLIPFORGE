@@ -3,6 +3,20 @@
  "repo": "mom1627/CLIPFORGE",
  "clips": [
   {
+   "file": "edit_tjr_f_luck.mp4",
+   "streamer": "tjr",
+   "kind": "edit",
+   "score": 0,
+   "campaign": "tjr",
+   "caption": "you need to start taking action today… 🙏 TJR #tjr #tjrtrades #motivation #mindset #daytrading",
+   "added": "2026-12-15T00:01:25Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/edit_tjr_f_luck.mp4",
+   "bytes": 35883427,
+   "asset_updated": "2026-12-15T00:01:25Z",
+   "hook": "Start taking action today",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797292862/cpmq7cg6bqgsrvq8npns.mp4"
+  },
+  {
    "hook": "Is this even allowed on stream?",
    "quality": 5.71,
    "game": "Rainbow Six Siege",
@@ -361,9 +375,9 @@
    "added": "2026-12-14T01:31:39Z",
    "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/edit_tjr_f_never.mp4",
    "bytes": 37856849,
-   "asset_updated": "2026-12-14T23:59:09Z",
+   "asset_updated": "2026-12-15T00:01:25Z",
    "hook": "They said he would never make it",
-   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797292758/niiktfhtbgtxyumem1vj.mp4"
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797292733/auiybnmdtsf93blmmgkx.mp4"
   },
   {
    "file": "edit_tjr_f_brother.mp4",
