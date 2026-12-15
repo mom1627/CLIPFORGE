@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-15T04:36:52+00:00",
+ "updated": "2026-12-15T04:40:14+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "Das Ende ist unglaublich",
+   "quality": 3.82,
+   "game": "IRL",
+   "file": "clipforge_trymacs_20261215_043700.mp4",
+   "streamer": "trymacs",
+   "score": 6.01,
+   "caption": "Das Ende ist unglaublich – Trymacs\n\nType 🔥 if you saw it coming\n\n#trymacs",
+   "added": "2026-12-15T04:40:03Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_trymacs_20261215_043700.mp4",
+   "bytes": 31020665,
+   "asset_updated": "2026-12-15T04:40:05Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797309613/hxdqvdpt0chm1mhukgoo.mp4",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "Trymacs hat das wirklich gemacht",
    "quality": 5.96,
@@ -713,22 +729,6 @@
    "bytes": 101124023,
    "asset_updated": "2026-12-13T14:19:11Z",
    "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797171568/rml1mpnu6uw6ztgnroyk.mp4",
-   "campaign": "",
-   "source": ""
-  },
-  {
-   "hook": "Did Daph go too far?",
-   "quality": 2.34,
-   "game": "Hollow Knight: Silksong",
-   "file": "clipforge_39daph_20261213_111856.mp4",
-   "streamer": "39daph",
-   "score": 5.81,
-   "caption": "Did Daph go too far?\n\nWas he right or wrong? 👇\n\n#39daph",
-   "added": "2026-12-13T11:23:12Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_39daph_20261213_111856.mp4",
-   "bytes": 58068262,
-   "asset_updated": "2026-12-13T11:23:15Z",
-   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797161010/fvl6t1iplrn18grdppah.mp4",
    "campaign": "",
    "source": ""
   },
