@@ -1,7 +1,52 @@
 {
- "updated": "2026-12-15T15:24:56+00:00",
+ "updated": "2026-12-15T15:43:01+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "TJR's best moment on stream",
+   "quality": 3.1,
+   "file": "tjr_20261215_151455.mp4",
+   "streamer": "tjr",
+   "score": 5.0,
+   "campaign": "tjr",
+   "caption": "TJR's best moment on stream\n\nTag someone who would do this\n\n#TJR #trading #daytrading #viral",
+   "source": "https://clips.kick.com/clips/9f/clip_01M9X4883EWB4HJ8146HDXCKR9/master.m3u8",
+   "added": "2026-12-15T15:42:24Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/tjr_20261215_151455.mp4",
+   "bytes": 20288806,
+   "asset_updated": "2026-12-15T15:42:26Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797349358/jkcmmjaxmffd8s0govcv.mp4"
+  },
+  {
+   "hook": "Why TJR says this matters",
+   "quality": 3.42,
+   "file": "tjr_20261215_150901.mp4",
+   "streamer": "tjr",
+   "score": 5.0,
+   "campaign": "tjr",
+   "caption": "Why TJR says this matters\n\nRate this 1-10 👇\n\n#TJR #trading #daytrading #viral",
+   "source": "https://clips.kick.com/clips/db/clip_01M9X3YA4HPASSRJR3XFMT9WES/master.m3u8",
+   "added": "2026-12-15T15:42:21Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/tjr_20261215_150901.mp4",
+   "bytes": 49124213,
+   "asset_updated": "2026-12-15T15:42:23Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797349371/e6v5g3ebhkkgvent7fvx.mp4"
+  },
+  {
+   "hook": "TJR on what it really takes 💰",
+   "quality": 4.83,
+   "file": "tjr_20261215_145954.mp4",
+   "streamer": "tjr",
+   "score": 5.0,
+   "campaign": "tjr",
+   "caption": "TJR on what it really takes 💰\n\nType 🔥 if you saw it coming\n\n#TJR #trading #daytrading #viral",
+   "source": "https://clips.kick.com/clips/df/clip_01M9X3BYXN854D45WGXBH88BVK/master.m3u8",
+   "added": "2026-12-15T15:42:18Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/tjr_20261215_145954.mp4",
+   "bytes": 23294812,
+   "asset_updated": "2026-12-15T15:42:19Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797349379/ggycedals1xvfmp7q6nd.mp4"
+  },
   {
    "hook": "Trymacs hat es übertrieben",
    "quality": 3.37,
