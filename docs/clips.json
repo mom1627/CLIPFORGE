@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-15T12:54:41+00:00",
+ "updated": "2026-12-15T13:11:47+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "Eli hat das wirklich gemacht",
+   "quality": 3.31,
+   "game": "ARK: Survival Ascended",
+   "file": "clipforge_eliasn97_20261215_130736.mp4",
+   "streamer": "eliasn97",
+   "score": 7.15,
+   "caption": "Eli hat das wirklich gemacht\n\nRate this 1-10 👇\n\n#eliasn97",
+   "added": "2026-12-15T13:11:28Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_eliasn97_20261215_130736.mp4",
+   "bytes": 66578306,
+   "asset_updated": "2026-12-15T13:11:30Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797340305/oiyrskxuzzclwtfp0nvm.mp4",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "OKAY, DANN LET'S GO",
    "quality": 3.29,
@@ -187,22 +203,6 @@
    "bytes": 35391181,
    "asset_updated": "2026-12-14T16:59:18Z",
    "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797267568/s73b0snx2ifnd01jpltm.mp4",
-   "campaign": "",
-   "source": ""
-  },
-  {
-   "hook": "Der Chat konnte es nicht glauben",
-   "quality": 2.5,
-   "game": "Just Chatting",
-   "file": "clipforge_trymacs_20261214_161454.mp4",
-   "streamer": "trymacs",
-   "score": 5.83,
-   "caption": "Der Chat konnte es nicht glauben – Trymacs\n\nBe honest… 👇\n\n#trymacs",
-   "added": "2026-12-14T16:18:31Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_trymacs_20261214_161454.mp4",
-   "bytes": 52175010,
-   "asset_updated": "2026-12-14T16:18:34Z",
-   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797265125/mtvtnmmxhyulcfze1cdb.mp4",
    "campaign": "",
    "source": ""
   },
