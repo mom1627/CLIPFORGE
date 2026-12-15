@@ -1,7 +1,22 @@
 {
- "updated": "2026-12-15T10:58:34+00:00",
+ "updated": "2026-12-15T11:01:00+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "TJR didn't expect this 😳",
+   "quality": 5.17,
+   "file": "tjr_20261215_094336.mp4",
+   "streamer": "tjr",
+   "score": 5.0,
+   "campaign": "tjr",
+   "caption": "TJR didn't expect this 😳\n\nRate this 1-10 👇\n\n#TJR #trading #daytrading #viral",
+   "source": "https://clips.kick.com/clips/3f/clip_01M9WH84NPH1WA1M0M161E2RRA/master.m3u8",
+   "added": "2026-12-15T11:00:47Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/tjr_20261215_094336.mp4",
+   "bytes": 13887895,
+   "asset_updated": "2026-12-15T11:00:48Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797332458/yeqfo39vpplnuujscpc4.mp4"
+  },
   {
    "hook": "Das Ende ist unglaublich",
    "quality": 3.82,
