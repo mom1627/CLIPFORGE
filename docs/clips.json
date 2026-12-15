@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-15T03:15:31+00:00",
+ "updated": "2026-12-15T04:36:52+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "Trymacs hat das wirklich gemacht",
+   "quality": 5.96,
+   "game": "IRL",
+   "file": "clipforge_trymacs_20261215_043329.mp4",
+   "streamer": "trymacs",
+   "score": 5.84,
+   "caption": "Trymacs hat das wirklich gemacht\n\nBe honest… 👇\n\n#trymacs",
+   "added": "2026-12-15T04:36:40Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_trymacs_20261215_043329.mp4",
+   "bytes": 35434339,
+   "asset_updated": "2026-12-15T04:36:42Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797309410/s3rziejr9gyreb5uit1l.mp4",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "Damit hat Trymacs alles zerstört",
    "quality": 4.15,
@@ -790,22 +806,6 @@
    "bytes": 28488521,
    "asset_updated": "2026-12-13T02:02:26Z",
    "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797132903/bll4loa6sombwdfy4bl1.mp4"
-  },
-  {
-   "hook": "zackrawrr just ruined everything",
-   "quality": 2.33,
-   "game": "Path of Exile 2",
-   "file": "clipforge_zackrawrr_20261213_013637.mp4",
-   "streamer": "zackrawrr",
-   "score": 7.61,
-   "caption": "zackrawrr just ruined everything\n\nType 🔥 if you saw it coming\n\n#zackrawrr",
-   "added": "2026-12-13T01:41:29Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_zackrawrr_20261213_013637.mp4",
-   "bytes": 138761782,
-   "asset_updated": "2026-12-13T01:41:34Z",
-   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797126112/crdrescrfuv2pjh9oyqr.mp4",
-   "campaign": "",
-   "source": ""
   },
   {
    "hook": "TJR on what it really takes 💰",
