@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-15T17:18:12+00:00",
+ "updated": "2026-12-15T18:36:15+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "Das hat keiner kommen sehen",
+   "quality": 3.29,
+   "game": "ARK: Survival Ascended",
+   "file": "clipforge_eliasn97_20261215_183306.mp4",
+   "streamer": "eliasn97",
+   "score": 5.77,
+   "caption": "Das hat keiner kommen sehen – Eli\n\nWas he right or wrong? 👇\n\n#eliasn97",
+   "added": "2026-12-15T18:36:00Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_eliasn97_20261215_183306.mp4",
+   "bytes": 72312398,
+   "asset_updated": "2026-12-15T18:36:03Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797359774/e51mtht4dftdgp4kxst1.mp4",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "Diese Reaktion von Eli",
    "quality": 3.73,
@@ -1111,22 +1127,6 @@
    "bytes": 70691482,
    "asset_updated": "2026-12-12T19:31:34Z",
    "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797103905/mgwqqljfqnw3sz4tyszi.mp4",
-   "campaign": "",
-   "source": ""
-  },
-  {
-   "hook": "Warte bis zum Ende",
-   "quality": 2.67,
-   "game": "Just Chatting",
-   "file": "clipforge_trymacs_20261212_184453.mp4",
-   "streamer": "trymacs",
-   "score": 8.21,
-   "caption": "Warte bis zum Ende – Trymacs\n\nBe honest… 👇\n\n#trymacs",
-   "added": "2026-12-12T18:48:10Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_trymacs_20261212_184453.mp4",
-   "bytes": 64361980,
-   "asset_updated": "2026-12-12T18:48:13Z",
-   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797101303/agcbhqo1oaivyn2ehkv0.mp4",
    "campaign": "",
    "source": ""
   },
