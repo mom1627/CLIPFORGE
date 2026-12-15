@@ -1,7 +1,37 @@
 {
- "updated": "2026-12-15T22:04:16+00:00",
+ "updated": "2026-12-15T22:22:11+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "TJR's craziest trading story",
+   "quality": 3.15,
+   "file": "tjr_20261215_213342.mp4",
+   "streamer": "tjr",
+   "score": 5.0,
+   "campaign": "tjr",
+   "caption": "TJR's craziest trading story\n\nRate this 1-10 👇\n\n#TJR #trading #daytrading #viral",
+   "source": "https://clips.kick.com/clips/1c/clip_01M9XSY6ZHM287FJ8AZPJEQ6PB/master.m3u8",
+   "added": "2026-12-15T22:21:48Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/tjr_20261215_213342.mp4",
+   "bytes": 16052908,
+   "asset_updated": "2026-12-15T22:21:50Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797373319/yawyafn5oqenqf1tggez.mp4"
+  },
+  {
+   "hook": "TJR's reaction says it all",
+   "quality": 5.15,
+   "file": "tjr_20261215_212956.mp4",
+   "streamer": "tjr",
+   "score": 5.0,
+   "campaign": "tjr",
+   "caption": "TJR's reaction says it all\n\nBe honest… 👇\n\n#TJR #trading #daytrading #viral",
+   "source": "https://clips.kick.com/clips/d0/clip_01M9XSPD9FZJNQ1TC1YVP62TXN/master.m3u8",
+   "added": "2026-12-15T22:21:44Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/tjr_20261215_212956.mp4",
+   "bytes": 48602220,
+   "asset_updated": "2026-12-15T22:21:47Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797373329/pow0lbp2m8npdc0jzksf.mp4"
+  },
   {
    "hook": "Der Chat konnte es nicht glauben",
    "quality": 3.03,
