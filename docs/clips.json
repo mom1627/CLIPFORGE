@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-16T00:50:43+00:00",
+ "updated": "2026-12-16T00:55:05+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "This can't be real",
+   "quality": 3.24,
+   "game": "Rainbow Six Siege",
+   "file": "clipforge_jynxzi_20261216_005052.mp4",
+   "streamer": "jynxzi",
+   "score": 7.26,
+   "caption": "This can't be real – Jynxzi\n\nTag someone who would do this\n\n#jynxzi",
+   "added": "2026-12-16T00:54:50Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_jynxzi_20261216_005052.mp4",
+   "bytes": 46966993,
+   "asset_updated": "2026-12-16T00:54:52Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797382504/r6w2v17ils36x5sy5v6y.mp4",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "Things went wrong so fast",
    "quality": 4.52,
@@ -1154,22 +1170,6 @@
    "bytes": 16830708,
    "asset_updated": "2026-12-12T22:16:24Z",
    "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797113811/liefnjzr2d9qdv6ls5re.mp4"
-  },
-  {
-   "hook": "Jynxzi was NOT ready",
-   "quality": 3.63,
-   "game": "Rocket League",
-   "file": "clipforge_jynxzi_20261212_205644.mp4",
-   "streamer": "jynxzi",
-   "score": 6.0,
-   "caption": "Jynxzi was NOT ready\n\nTag someone who would do this\n\n#jynxzi",
-   "added": "2026-12-12T21:00:41Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_jynxzi_20261212_205644.mp4",
-   "bytes": 111043218,
-   "asset_updated": "2026-12-12T21:00:45Z",
-   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797109260/b9cgodd3os7wibgpc5rf.mp4",
-   "campaign": "",
-   "source": ""
   },
   {
    "hook": "TJR didn't expect this 😳",
