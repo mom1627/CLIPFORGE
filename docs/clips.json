@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-16T00:55:05+00:00",
+ "updated": "2026-12-16T01:00:45+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "Did Jynxzi go too far?",
+   "quality": 2.81,
+   "game": "Rainbow Six Siege",
+   "file": "clipforge_jynxzi_20261216_005514.mp4",
+   "streamer": "jynxzi",
+   "score": 6.92,
+   "caption": "Did Jynxzi go too far?\n\nWas he right or wrong? 👇\n\n#jynxzi",
+   "added": "2026-12-16T01:00:19Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_jynxzi_20261216_005514.mp4",
+   "bytes": 112072002,
+   "asset_updated": "2026-12-16T01:00:24Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797382842/jwgnmzcqdk3tlfioacgx.mp4",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "This can't be real",
    "quality": 3.24,
@@ -171,18 +187,6 @@
    "bytes": 59372125,
    "asset_updated": "2026-12-15T16:55:00Z",
    "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797353751/qgnayeekpzikpmlwc5uu.mp4"
-  },
-  {
-   "file": "clipforge_eliasn97_20261215_155016.mp4",
-   "streamer": "eliasn97",
-   "score": 0,
-   "caption": "Eli can't believe this 😭\n\nBe honest… 👇\n\n#eliasn97",
-   "added": "2026-12-15T15:53:40Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_eliasn97_20261215_155016.mp4",
-   "bytes": 52232234,
-   "asset_updated": "2026-12-15T15:53:43Z",
-   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797363615/jqfki6gdvmsbongr23u3.mp4",
-   "campaign": ""
   },
   {
    "hook": "TJR's best moment on stream",
