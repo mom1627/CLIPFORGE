@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-16T09:15:50+00:00",
+ "updated": "2026-12-16T09:21:39+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "Der Chat konnte es nicht glauben",
+   "quality": 3.24,
+   "game": "ARK: Survival Ascended",
+   "file": "clipforge_trymacs_20261216_091559.mp4",
+   "streamer": "trymacs",
+   "score": 5.79,
+   "caption": "Der Chat konnte es nicht glauben – Trymacs\n\nBe honest… 👇\n\n#trymacs",
+   "added": "2026-12-16T09:21:13Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_trymacs_20261216_091559.mp4",
+   "bytes": 128891031,
+   "asset_updated": "2026-12-16T09:21:18Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797412897/lf0kfhnetpfiehbcnsin.mp4",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "Diese Reaktion von Trymacs",
    "quality": 4.19,
@@ -158,22 +174,6 @@
    "bytes": 48602220,
    "asset_updated": "2026-12-15T22:21:47Z",
    "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797373329/pow0lbp2m8npdc0jzksf.mp4"
-  },
-  {
-   "hook": "Der Chat konnte es nicht glauben",
-   "quality": 3.03,
-   "game": "ARK: Survival Ascended",
-   "file": "clipforge_trymacs_20261215_203815.mp4",
-   "streamer": "trymacs",
-   "score": 5.52,
-   "caption": "Der Chat konnte es nicht glauben – Trymacs\n\nBe honest… 👇\n\n#trymacs",
-   "added": "2026-12-15T20:41:46Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_trymacs_20261215_203815.mp4",
-   "bytes": 93362646,
-   "asset_updated": "2026-12-15T20:41:50Z",
-   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797367322/s9wuvvvywgxl2kljx2d0.mp4",
-   "campaign": "",
-   "source": ""
   },
   {
    "hook": "This is why TJR wins",
