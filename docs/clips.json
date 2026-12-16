@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-16T11:21:28+00:00",
+ "updated": "2026-12-16T11:25:34+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "How did this even happen",
+   "quality": 5.11,
+   "game": "World of Warcraft",
+   "file": "clipforge_summit1g_20261216_112135.mp4",
+   "streamer": "summit1g",
+   "score": 6.16,
+   "caption": "How did this even happen – summit1g\n\nWas he right or wrong? 👇\n\n#summit1g",
+   "added": "2026-12-16T11:25:18Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_summit1g_20261216_112135.mp4",
+   "bytes": 50362756,
+   "asset_updated": "2026-12-16T11:25:20Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797420332/ex9dalob9j92dpqgjffu.mp4",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "Der Chat konnte es nicht glauben",
    "quality": 3.24,
@@ -752,22 +768,6 @@
    "bytes": 65502258,
    "asset_updated": "2026-12-14T02:39:57Z",
    "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797216011/dqliyyrhqds0lxbxk3m7.mp4",
-   "campaign": "",
-   "source": ""
-  },
-  {
-   "hook": "zackrawrr was NOT ready",
-   "quality": 3.03,
-   "game": "Silver Palace",
-   "file": "clipforge_zackrawrr_20261214_023023.mp4",
-   "streamer": "zackrawrr",
-   "score": 6.4,
-   "caption": "zackrawrr was NOT ready\n\nType 🔥 if you saw it coming\n\n#zackrawrr",
-   "added": "2026-12-14T02:34:48Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_zackrawrr_20261214_023023.mp4",
-   "bytes": 55193773,
-   "asset_updated": "2026-12-14T02:34:50Z",
-   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797215704/qoytzhii2fejpe8daxok.mp4",
    "campaign": "",
    "source": ""
   },
