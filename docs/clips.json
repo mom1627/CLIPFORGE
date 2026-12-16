@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-16T20:25:50+00:00",
+ "updated": "2026-12-16T22:25:41+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "Watch till the end",
+   "quality": 3.42,
+   "game": "Chess",
+   "file": "clipforge_jynxzi_20261216_222250.mp4",
+   "streamer": "jynxzi",
+   "score": 6.02,
+   "caption": "Watch till the end – Jynxzi\n\nType 🔥 if you saw it coming\n\n#jynxzi",
+   "added": "2026-12-16T22:25:28Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_jynxzi_20261216_222250.mp4",
+   "bytes": 35252747,
+   "asset_updated": "2026-12-16T22:25:30Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797459939/xk388vfrfkxkgwwjxy1j.mp4",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "Niemand hat damit gerechnet",
    "quality": 3.23,
@@ -31,22 +47,6 @@
    "bytes": 45785632,
    "asset_updated": "2026-12-16T18:11:04Z",
    "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797444676/satpw0nps9hzb6djjexj.mp4",
-   "campaign": "",
-   "source": ""
-  },
-  {
-   "hook": "Diese Reaktion von Eli",
-   "quality": 2.95,
-   "game": "ARK: Survival Ascended",
-   "file": "clipforge_eliasn97_20261216_164711.mp4",
-   "streamer": "eliasn97",
-   "score": 5.58,
-   "caption": "Diese Reaktion von Eli\n\nBe honest… 👇\n\n#eliasn97",
-   "added": "2026-12-16T16:51:16Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_eliasn97_20261216_164711.mp4",
-   "bytes": 45413166,
-   "asset_updated": "2026-12-16T16:51:18Z",
-   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797439891/swhrc5dvy2rvcuye20vg.mp4",
    "campaign": "",
    "source": ""
   },
