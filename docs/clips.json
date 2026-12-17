@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-17T11:28:45+00:00",
+ "updated": "2026-12-17T12:09:46+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "Wie kann das passieren",
+   "quality": 2.82,
+   "game": "ARK: Survival Ascended",
+   "file": "clipforge_trymacs_20261217_120524.mp4",
+   "streamer": "trymacs",
+   "score": 9.7,
+   "caption": "Wie kann das passieren – Trymacs\n\nType 🔥 if you saw it coming\n\n#trymacs",
+   "added": "2026-12-17T12:09:19Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_trymacs_20261217_120524.mp4",
+   "bytes": 116750139,
+   "asset_updated": "2026-12-17T12:09:28Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797509384/jipyxaufhfri9fiyrlt8.mp4",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "Should SingSing get banned for this?",
    "quality": 2.67,
@@ -813,22 +829,6 @@
    "bytes": 28087964,
    "asset_updated": "2026-12-14T14:19:57Z",
    "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797258007/wp6rnpcemn1uhi8cfc8q.mp4",
-   "campaign": "",
-   "source": ""
-  },
-  {
-   "hook": "Instant regret",
-   "quality": 3.36,
-   "game": "Just Chatting",
-   "file": "clipforge_jinnytty_20261214_115819.mp4",
-   "streamer": "jinnytty",
-   "score": 5.51,
-   "caption": "Instant regret – Jinny\n\nType 🔥 if you saw it coming\n\n#jinnytty",
-   "added": "2026-12-14T12:01:33Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_jinnytty_20261214_115819.mp4",
-   "bytes": 52779886,
-   "asset_updated": "2026-12-14T12:01:36Z",
-   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797249706/o7d99i2ojnthmlffinab.mp4",
    "campaign": "",
    "source": ""
   },
