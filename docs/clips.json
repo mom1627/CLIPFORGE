@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-17T12:17:24+00:00",
+ "updated": "2026-12-17T12:53:30+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "NEIN, DIE SIND EINFACH DUMM",
+   "quality": 2.8,
+   "game": "IRL",
+   "file": "clipforge_eliasn97_20261217_124920.mp4",
+   "streamer": "eliasn97",
+   "score": 6.71,
+   "caption": "NEIN, DIE SIND EINFACH DUMM – Eli\n\nBe honest… 👇\n\n#eliasn97",
+   "added": "2026-12-17T12:53:15Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_eliasn97_20261217_124920.mp4",
+   "bytes": 38728432,
+   "asset_updated": "2026-12-17T12:53:17Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797512008/dfo49q1urpavd7jbivcq.mp4",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "Diese Reaktion von Trymacs",
    "quality": 2.98,
@@ -15,22 +31,6 @@
    "bytes": 74403059,
    "asset_updated": "2026-12-17T12:17:09Z",
    "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797509842/q43cdw08hglizacizlol.mp4",
-   "campaign": "",
-   "source": ""
-  },
-  {
-   "hook": "Das ist komplett eskaliert",
-   "quality": 2.52,
-   "game": "ARK: Survival Ascended",
-   "file": "clipforge_trymacs_20261217_120955.mp4",
-   "streamer": "trymacs",
-   "score": 5.66,
-   "caption": "Das ist komplett eskaliert – Trymacs\n\nType 🔥 if you saw it coming\n\n#trymacs",
-   "added": "2026-12-17T12:13:07Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_trymacs_20261217_120955.mp4",
-   "bytes": 56918644,
-   "asset_updated": "2026-12-17T12:13:09Z",
-   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797509600/l6jtw43fggnl2bzz0z4q.mp4",
    "campaign": "",
    "source": ""
   },
