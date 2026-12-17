@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-17T12:09:46+00:00",
+ "updated": "2026-12-17T12:13:22+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "Das ist komplett eskaliert",
+   "quality": 2.52,
+   "game": "ARK: Survival Ascended",
+   "file": "clipforge_trymacs_20261217_120955.mp4",
+   "streamer": "trymacs",
+   "score": 5.66,
+   "caption": "Das ist komplett eskaliert – Trymacs\n\nType 🔥 if you saw it coming\n\n#trymacs",
+   "added": "2026-12-17T12:13:07Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_trymacs_20261217_120955.mp4",
+   "bytes": 56918644,
+   "asset_updated": "2026-12-17T12:13:09Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797509600/l6jtw43fggnl2bzz0z4q.mp4",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "Wie kann das passieren",
    "quality": 2.82,
@@ -49,18 +65,6 @@
    "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797502301/d4i0ejlj4ddhs40fgcoc.mp4",
    "campaign": "",
    "source": ""
-  },
-  {
-   "file": "clipforge_caseoh__20261217_070451.mp4",
-   "streamer": "caseoh_",
-   "score": 0,
-   "caption": "CaseOh can't believe this 😭\n\nTag someone who would do this\n\n#caseoh_",
-   "added": "2026-12-17T07:08:14Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_caseoh__20261217_070451.mp4",
-   "bytes": 50018202,
-   "asset_updated": "2026-12-17T07:08:16Z",
-   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797492123/vlcxp1kv7a4ljc1zlv9i.mp4",
-   "campaign": ""
   },
   {
    "hook": "Should CaseOh get banned for this?",
