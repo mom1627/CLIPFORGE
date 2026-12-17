@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-17T13:04:14+00:00",
+ "updated": "2026-12-17T13:08:34+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "Das ging komplett schief",
+   "quality": 3.11,
+   "game": "ARK: Survival Ascended",
+   "file": "clipforge_trymacs_20261217_130422.mp4",
+   "streamer": "trymacs",
+   "score": 5.55,
+   "caption": "Das ging komplett schief – Trymacs\n\nWould you forgive him? 👇\n\n#trymacs",
+   "added": "2026-12-17T13:08:13Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_trymacs_20261217_130422.mp4",
+   "bytes": 135725800,
+   "asset_updated": "2026-12-17T13:08:18Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797512912/hvrnfratxlkwlj0lr8cv.mp4",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "NEIN, DIE SIND EINFACH DUMM",
    "quality": 2.8,
@@ -47,22 +63,6 @@
    "bytes": 116750139,
    "asset_updated": "2026-12-17T12:09:28Z",
    "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797509384/jipyxaufhfri9fiyrlt8.mp4",
-   "campaign": "",
-   "source": ""
-  },
-  {
-   "hook": "Should SingSing get banned for this?",
-   "quality": 2.67,
-   "game": "Path of Exile 2",
-   "file": "clipforge_singsing_20261217_112457.mp4",
-   "streamer": "singsing",
-   "score": 6.2,
-   "caption": "Should SingSing get banned for this?\n\nRate this 1-10 👇\n\n#singsing",
-   "added": "2026-12-17T11:28:25Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_singsing_20261217_112457.mp4",
-   "bytes": 107538706,
-   "asset_updated": "2026-12-17T11:28:29Z",
-   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797506923/hw4mmtvhxlhexa2ruotl.mp4",
    "campaign": "",
    "source": ""
   },
