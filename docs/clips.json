@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-17T13:08:34+00:00",
+ "updated": "2026-12-17T13:41:37+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "JA, WARUM HEISST ER NICHT HUNSON?",
+   "quality": 4.85,
+   "game": "ARK: Survival Ascended",
+   "file": "clipforge_eliasn97_20261217_133834.mp4",
+   "streamer": "eliasn97",
+   "score": 7.04,
+   "caption": "JA, WARUM HEISST ER NICHT HUNSON? – Eli\n\nRate this 1-10 👇\n\n#eliasn97",
+   "added": "2026-12-17T13:41:23Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_eliasn97_20261217_133834.mp4",
+   "bytes": 57420403,
+   "asset_updated": "2026-12-17T13:41:25Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797514895/ra4xfjrxesqyreoxwn2y.mp4",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "Das ging komplett schief",
    "quality": 3.11,
@@ -15,22 +31,6 @@
    "bytes": 135725800,
    "asset_updated": "2026-12-17T13:08:18Z",
    "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797512912/hvrnfratxlkwlj0lr8cv.mp4",
-   "campaign": "",
-   "source": ""
-  },
-  {
-   "hook": "NEIN, DIE SIND EINFACH DUMM",
-   "quality": 2.8,
-   "game": "IRL",
-   "file": "clipforge_eliasn97_20261217_124920.mp4",
-   "streamer": "eliasn97",
-   "score": 6.71,
-   "caption": "NEIN, DIE SIND EINFACH DUMM – Eli\n\nBe honest… 👇\n\n#eliasn97",
-   "added": "2026-12-17T12:53:15Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_eliasn97_20261217_124920.mp4",
-   "bytes": 38728432,
-   "asset_updated": "2026-12-17T12:53:17Z",
-   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797512008/dfo49q1urpavd7jbivcq.mp4",
    "campaign": "",
    "source": ""
   },
