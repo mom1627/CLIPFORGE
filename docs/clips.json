@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-17T12:13:22+00:00",
+ "updated": "2026-12-17T12:17:24+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "Diese Reaktion von Trymacs",
+   "quality": 2.98,
+   "game": "ARK: Survival Ascended",
+   "file": "clipforge_trymacs_20261217_121330.mp4",
+   "streamer": "trymacs",
+   "score": 5.94,
+   "caption": "Diese Reaktion von Trymacs\n\nWho's wrong here? 👇\n\n#trymacs",
+   "added": "2026-12-17T12:17:06Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_trymacs_20261217_121330.mp4",
+   "bytes": 74403059,
+   "asset_updated": "2026-12-17T12:17:09Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797509842/q43cdw08hglizacizlol.mp4",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "Das ist komplett eskaliert",
    "quality": 2.52,
@@ -47,22 +63,6 @@
    "bytes": 107538706,
    "asset_updated": "2026-12-17T11:28:29Z",
    "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797506923/hw4mmtvhxlhexa2ruotl.mp4",
-   "campaign": "",
-   "source": ""
-  },
-  {
-   "hook": "The way he reacted",
-   "quality": 2.37,
-   "game": "World of Warcraft",
-   "file": "clipforge_summit1g_20261217_100847.mp4",
-   "streamer": "summit1g",
-   "score": 6.38,
-   "caption": "The way he reacted – summit1g\n\nType 🔥 if you saw it coming\n\n#summit1g",
-   "added": "2026-12-17T10:11:29Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_summit1g_20261217_100847.mp4",
-   "bytes": 40592065,
-   "asset_updated": "2026-12-17T10:11:30Z",
-   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797502301/d4i0ejlj4ddhs40fgcoc.mp4",
    "campaign": "",
    "source": ""
   },
