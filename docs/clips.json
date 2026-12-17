@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-17T17:45:30+00:00",
+ "updated": "2026-12-17T17:49:01+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "Das Ende ist unglaublich",
+   "quality": 2.65,
+   "game": "ARK: Survival Ascended",
+   "file": "clipforge_eliasn97_20261217_174538.mp4",
+   "streamer": "eliasn97",
+   "score": 7.04,
+   "caption": "Das Ende ist unglaublich – Eli\n\nTag someone who would do this\n\n#eliasn97",
+   "added": "2026-12-17T17:48:43Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_eliasn97_20261217_174538.mp4",
+   "bytes": 89848647,
+   "asset_updated": "2026-12-17T17:48:47Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797529738/yt6mkcfzvjpx3nrvuxje.mp4",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "Eli war nicht bereit",
    "quality": 2.52,
@@ -801,22 +817,6 @@
    "bytes": 35391181,
    "asset_updated": "2026-12-14T16:59:18Z",
    "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797267568/s73b0snx2ifnd01jpltm.mp4",
-   "campaign": "",
-   "source": ""
-  },
-  {
-   "hook": "Das darf nicht wahr sein",
-   "quality": 4.28,
-   "game": "IRL",
-   "file": "clipforge_eliasn97_20261214_155548.mp4",
-   "streamer": "eliasn97",
-   "score": 5.88,
-   "caption": "Das darf nicht wahr sein – Eli\n\nWould you forgive him? 👇\n\n#eliasn97",
-   "added": "2026-12-14T16:00:22Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_eliasn97_20261214_155548.mp4",
-   "bytes": 42786250,
-   "asset_updated": "2026-12-14T16:00:25Z",
-   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797264035/ciixbfcfdnnimoidmtcn.mp4",
    "campaign": "",
    "source": ""
   },
