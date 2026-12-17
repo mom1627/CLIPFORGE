@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-17T01:08:47+00:00",
+ "updated": "2026-12-17T01:12:18+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "I can't believe he did this",
+   "quality": 3.63,
+   "game": "Rainbow Six Siege",
+   "file": "clipforge_jynxzi_20261217_010855.mp4",
+   "streamer": "jynxzi",
+   "score": 5.86,
+   "caption": "I can't believe he did this – Jynxzi\n\nType 🔥 if you saw it coming\n\n#jynxzi",
+   "added": "2026-12-17T01:12:01Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_jynxzi_20261217_010855.mp4",
+   "bytes": 63284911,
+   "asset_updated": "2026-12-17T01:12:04Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797469935/sarqqfccjbi5a1fscy1g.mp4",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "He did NOT just say that",
    "quality": 3.83,
@@ -31,22 +47,6 @@
    "bytes": 35252747,
    "asset_updated": "2026-12-16T22:25:30Z",
    "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797459939/xk388vfrfkxkgwwjxy1j.mp4",
-   "campaign": "",
-   "source": ""
-  },
-  {
-   "hook": "Niemand hat damit gerechnet",
-   "quality": 3.23,
-   "game": "ARK: Survival Ascended",
-   "file": "clipforge_trymacs_20261216_202210.mp4",
-   "streamer": "trymacs",
-   "score": 6.6,
-   "caption": "Niemand hat damit gerechnet – Trymacs\n\nWho's wrong here? 👇\n\n#trymacs",
-   "added": "2026-12-16T20:25:34Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_trymacs_20261216_202210.mp4",
-   "bytes": 60910810,
-   "asset_updated": "2026-12-16T20:25:37Z",
-   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797452748/oxx9e8dfw44xcmgt35na.mp4",
    "campaign": "",
    "source": ""
   },
