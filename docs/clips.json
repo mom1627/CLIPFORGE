@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-18T00:46:19+00:00",
+ "updated": "2026-12-18T00:50:26+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "Chat could not believe it",
+   "quality": 4.71,
+   "game": "Rainbow Six Siege",
+   "file": "clipforge_jynxzi_20261218_004627.mp4",
+   "streamer": "jynxzi",
+   "score": 6.64,
+   "caption": "Chat could not believe it – Jynxzi\n\nBe honest… 👇\n\n#jynxzi",
+   "added": "2026-12-18T00:50:07Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_jynxzi_20261218_004627.mp4",
+   "bytes": 93296845,
+   "asset_updated": "2026-12-18T00:50:10Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797555024/sczcaiysz5vz004plmzq.mp4",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "Should Jynxzi get banned for this?",
    "quality": 4.51,
@@ -204,18 +220,6 @@
    "bytes": 54534415,
    "asset_updated": "2026-12-17T06:22:37Z",
    "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797523042/ie3okdqornpp0m1cqmhm.mp4",
-   "campaign": ""
-  },
-  {
-   "file": "clipforge_zackrawrr_20261217_030249.mp4",
-   "streamer": "zackrawrr",
-   "score": 0,
-   "caption": "zackrawrr can't believe this 😭\n\nWho's wrong here? 👇\n\n#zackrawrr",
-   "added": "2026-12-17T03:06:37Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_zackrawrr_20261217_030249.mp4",
-   "bytes": 92363023,
-   "asset_updated": "2026-12-17T03:06:40Z",
-   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797523055/fnek6dckwdqwldmdsupz.mp4",
    "campaign": ""
   },
   {
