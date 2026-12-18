@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-18T07:42:37+00:00",
+ "updated": "2026-12-18T07:45:53+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "Should summit1g get banned for this?",
+   "quality": 2.7,
+   "game": "World of Warcraft",
+   "file": "clipforge_summit1g_20261218_074244.mp4",
+   "streamer": "summit1g",
+   "score": 6.21,
+   "caption": "Should summit1g get banned for this?\n\nWas he right or wrong? 👇\n\n#summit1g",
+   "added": "2026-12-18T07:45:39Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_summit1g_20261218_074244.mp4",
+   "bytes": 64815472,
+   "asset_updated": "2026-12-18T07:45:41Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797579952/xewzn4hsnctpmnp8jr5x.mp4",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "Did summit1g go too far?",
    "quality": 2.48,
@@ -790,22 +806,6 @@
    "bytes": 13887895,
    "asset_updated": "2026-12-15T11:00:48Z",
    "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797332458/yeqfo39vpplnuujscpc4.mp4"
-  },
-  {
-   "hook": "Das Ende ist unglaublich",
-   "quality": 3.82,
-   "game": "IRL",
-   "file": "clipforge_trymacs_20261215_043700.mp4",
-   "streamer": "trymacs",
-   "score": 6.01,
-   "caption": "Das Ende ist unglaublich – Trymacs\n\nType 🔥 if you saw it coming\n\n#trymacs",
-   "added": "2026-12-15T04:40:03Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_trymacs_20261215_043700.mp4",
-   "bytes": 31020665,
-   "asset_updated": "2026-12-15T04:40:05Z",
-   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797309613/hxdqvdpt0chm1mhukgoo.mp4",
-   "campaign": "",
-   "source": ""
   },
   {
    "file": "edit_tjr_f_luck.mp4",
