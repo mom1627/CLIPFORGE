@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-18T07:39:38+00:00",
+ "updated": "2026-12-18T07:42:37+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "Did summit1g go too far?",
+   "quality": 2.48,
+   "game": "World of Warcraft",
+   "file": "clipforge_summit1g_20261218_073946.mp4",
+   "streamer": "summit1g",
+   "score": 6.01,
+   "caption": "Did summit1g go too far?\n\nTag someone who would do this\n\n#summit1g",
+   "added": "2026-12-18T07:42:24Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_summit1g_20261218_073946.mp4",
+   "bytes": 49100779,
+   "asset_updated": "2026-12-18T07:42:26Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797579755/wle6brnjisz7hqf2jnq7.mp4",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "This went way too far",
    "quality": 2.78,
@@ -788,22 +804,6 @@
    "bytes": 31020665,
    "asset_updated": "2026-12-15T04:40:05Z",
    "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797309613/hxdqvdpt0chm1mhukgoo.mp4",
-   "campaign": "",
-   "source": ""
-  },
-  {
-   "hook": "Trymacs hat das wirklich gemacht",
-   "quality": 5.96,
-   "game": "IRL",
-   "file": "clipforge_trymacs_20261215_043329.mp4",
-   "streamer": "trymacs",
-   "score": 5.84,
-   "caption": "Trymacs hat das wirklich gemacht\n\nBe honest… 👇\n\n#trymacs",
-   "added": "2026-12-15T04:36:40Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_trymacs_20261215_043329.mp4",
-   "bytes": 35434339,
-   "asset_updated": "2026-12-15T04:36:42Z",
-   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797309410/s3rziejr9gyreb5uit1l.mp4",
    "campaign": "",
    "source": ""
   },
