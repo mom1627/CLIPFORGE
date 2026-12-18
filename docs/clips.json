@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-18T12:38:45+00:00",
+ "updated": "2026-12-18T13:51:58+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "SingSing just ruined everything",
+   "quality": 2.48,
+   "game": "Path of Exile 2",
+   "file": "clipforge_singsing_20261218_134912.mp4",
+   "streamer": "singsing",
+   "score": 5.73,
+   "caption": "SingSing just ruined everything\n\nWould you forgive him? 👇\n\n#singsing",
+   "added": "2026-12-18T13:51:44Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_singsing_20261218_134912.mp4",
+   "bytes": 38606473,
+   "asset_updated": "2026-12-18T13:51:47Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797601916/l2vswuomf8mdbt4ard8b.mp4",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "Daph actually did this",
    "quality": 2.9,
@@ -773,22 +789,6 @@
    "bytes": 66001559,
    "asset_updated": "2026-12-15T12:54:25Z",
    "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797339279/onlty9yhnn04u0s56ew7.mp4",
-   "campaign": "",
-   "source": ""
-  },
-  {
-   "hook": "DAS WEISS ICH EHRLICH GESAGT GAR NICHT",
-   "quality": 3.25,
-   "game": "IRL",
-   "file": "clipforge_trymacs_20261215_123720.mp4",
-   "streamer": "trymacs",
-   "score": 6.34,
-   "caption": "DAS WEISS ICH EHRLICH GESAGT GAR NICHT – Trymacs\n\nType 🔥 if you saw it coming\n\n#trymacs",
-   "added": "2026-12-15T12:42:49Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_trymacs_20261215_123720.mp4",
-   "bytes": 64012489,
-   "asset_updated": "2026-12-15T12:42:52Z",
-   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797338586/ijoywvjnzt3ehzzhvant.mp4",
    "campaign": "",
    "source": ""
   },
