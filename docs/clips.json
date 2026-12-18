@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-18T07:45:53+00:00",
+ "updated": "2026-12-18T08:33:59+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "Should Daph get banned for this?",
+   "quality": 3.53,
+   "game": "Art",
+   "file": "clipforge_39daph_20261218_083038.mp4",
+   "streamer": "39daph",
+   "score": 6.58,
+   "caption": "Should Daph get banned for this?\n\nTag someone who would do this\n\n#39daph",
+   "added": "2026-12-18T08:33:48Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_39daph_20261218_083038.mp4",
+   "bytes": 31374879,
+   "asset_updated": "2026-12-18T08:33:50Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797582837/nbcdq3yjobmmuheigzmq.mp4",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "Should summit1g get banned for this?",
    "quality": 2.7,
@@ -15,22 +31,6 @@
    "bytes": 64815472,
    "asset_updated": "2026-12-18T07:45:41Z",
    "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797579952/xewzn4hsnctpmnp8jr5x.mp4",
-   "campaign": "",
-   "source": ""
-  },
-  {
-   "hook": "Did summit1g go too far?",
-   "quality": 2.48,
-   "game": "World of Warcraft",
-   "file": "clipforge_summit1g_20261218_073946.mp4",
-   "streamer": "summit1g",
-   "score": 6.01,
-   "caption": "Did summit1g go too far?\n\nTag someone who would do this\n\n#summit1g",
-   "added": "2026-12-18T07:42:24Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_summit1g_20261218_073946.mp4",
-   "bytes": 49100779,
-   "asset_updated": "2026-12-18T07:42:26Z",
-   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797579755/wle6brnjisz7hqf2jnq7.mp4",
    "campaign": "",
    "source": ""
   },
