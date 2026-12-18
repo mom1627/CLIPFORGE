@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-18T00:50:26+00:00",
+ "updated": "2026-12-18T00:54:43+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "Did Jynxzi go too far?",
+   "quality": 4.41,
+   "game": "Rainbow Six Siege",
+   "file": "clipforge_jynxzi_20261218_005034.mp4",
+   "streamer": "jynxzi",
+   "score": 5.53,
+   "caption": "Did Jynxzi go too far?\n\nWas he right or wrong? 👇\n\n#jynxzi",
+   "added": "2026-12-18T00:54:22Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_jynxzi_20261218_005034.mp4",
+   "bytes": 97606553,
+   "asset_updated": "2026-12-18T00:54:27Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797555281/azapdy3ahkjqsvtdsb0x.mp4",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "Chat could not believe it",
    "quality": 4.71,
@@ -209,18 +225,6 @@
    "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797491080/zazp6vo6srxx8jfgnscx.mp4",
    "campaign": "",
    "source": ""
-  },
-  {
-   "file": "clipforge_xqc_20261217_061912.mp4",
-   "streamer": "xqc",
-   "score": 0,
-   "caption": "xQc can't believe this 😭\n\nTag someone who would do this\n\n#xqc",
-   "added": "2026-12-17T06:22:34Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_xqc_20261217_061912.mp4",
-   "bytes": 54534415,
-   "asset_updated": "2026-12-17T06:22:37Z",
-   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797523042/ie3okdqornpp0m1cqmhm.mp4",
-   "campaign": ""
   },
   {
    "hook": "I can't believe he did this",
