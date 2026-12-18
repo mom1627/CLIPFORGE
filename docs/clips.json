@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-18T15:50:43+00:00",
+ "updated": "2026-12-18T15:57:55+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "TJR gets real about trading",
+   "quality": 3.99,
+   "game": "Slots & Casino",
+   "file": "clipforge_tjr_20261218_155409.mp4",
+   "streamer": "tjr",
+   "score": 7.63,
+   "campaign": "tjr",
+   "caption": "TJR gets real about trading\n\nTag someone who would do this\n\n#TJR #trading #daytrading #viral",
+   "added": "2026-12-18T15:57:43Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_tjr_20261218_155409.mp4",
+   "bytes": 26469462,
+   "asset_updated": "2026-12-18T15:57:45Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797609473/cphhasup3qoocf5v4a66.mp4",
+   "source": ""
+  },
   {
    "hook": "TJR reveals his real strategy",
    "quality": 2.52,
