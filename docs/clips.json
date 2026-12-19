@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-19T20:28:53+00:00",
+ "updated": "2026-12-19T22:33:12+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "Nobody saw this coming",
+   "quality": 4.38,
+   "game": "Rainbow Six Siege",
+   "file": "clipforge_jynxzi_20261219_223002.mp4",
+   "streamer": "jynxzi",
+   "score": 6.48,
+   "caption": "Nobody saw this coming – Jynxzi\n\nWould you forgive him? 👇\n\n#jynxzi",
+   "added": "2026-12-19T22:32:57Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_jynxzi_20261219_223002.mp4",
+   "bytes": 35840604,
+   "asset_updated": "2026-12-19T22:33:00Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797719590/kp5iclmaeib13gj5eozd.mp4",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "This got out of hand FAST",
    "quality": 2.59,
@@ -655,22 +671,6 @@
    "bytes": 112330591,
    "asset_updated": "2026-12-16T09:15:30Z",
    "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797412548/khtfanivnqffvqqrv0ju.mp4",
-   "campaign": "",
-   "source": ""
-  },
-  {
-   "hook": "Trymacs war nicht bereit",
-   "quality": 3.98,
-   "game": "ARK: Survival Ascended",
-   "file": "clipforge_trymacs_20261216_082519.mp4",
-   "streamer": "trymacs",
-   "score": 5.7,
-   "caption": "Trymacs war nicht bereit\n\nBe honest… 👇\n\n#trymacs",
-   "added": "2026-12-16T08:30:29Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_trymacs_20261216_082519.mp4",
-   "bytes": 127153702,
-   "asset_updated": "2026-12-16T08:30:36Z",
-   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797409855/luh8t7jphfl2phkpjnbf.mp4",
    "campaign": "",
    "source": ""
   },
