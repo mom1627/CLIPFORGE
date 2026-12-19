@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-19T11:02:02+00:00",
+ "updated": "2026-12-19T11:05:11+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "Daph was NOT ready",
+   "quality": 2.86,
+   "game": "Wolfenstein: The New Order",
+   "file": "clipforge_39daph_20261219_110204.mp4",
+   "streamer": "39daph",
+   "score": 9.99,
+   "caption": "Daph was NOT ready\n\nBe honest… 👇\n\n#39daph",
+   "added": "2026-12-19T11:04:57Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_39daph_20261219_110204.mp4",
+   "bytes": 66794406,
+   "asset_updated": "2026-12-19T11:05:00Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797678310/lbv3wntzs07uyudglpbd.mp4",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "The way he reacted",
    "quality": 3.39,
@@ -670,22 +686,6 @@
    "bytes": 46966993,
    "asset_updated": "2026-12-16T00:54:52Z",
    "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797382504/r6w2v17ils36x5sy5v6y.mp4",
-   "campaign": "",
-   "source": ""
-  },
-  {
-   "hook": "Things went wrong so fast",
-   "quality": 4.52,
-   "game": "Rainbow Six Siege",
-   "file": "clipforge_jynxzi_20261216_004617.mp4",
-   "streamer": "jynxzi",
-   "score": 5.82,
-   "caption": "Things went wrong so fast – Jynxzi\n\nBe honest… 👇\n\n#jynxzi",
-   "added": "2026-12-16T00:50:26Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_jynxzi_20261216_004617.mp4",
-   "bytes": 55260915,
-   "asset_updated": "2026-12-16T00:50:28Z",
-   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797382241/nx09pijz6qjbs6vsgble.mp4",
    "campaign": "",
    "source": ""
   },
