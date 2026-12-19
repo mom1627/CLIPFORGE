@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-19T09:25:01+00:00",
+ "updated": "2026-12-19T11:02:02+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "The way he reacted",
+   "quality": 3.39,
+   "game": "Wolfenstein: The New Order",
+   "file": "clipforge_39daph_20261219_105816.mp4",
+   "streamer": "39daph",
+   "score": 7.8,
+   "caption": "The way he reacted – Daph\n\nType 🔥 if you saw it coming\n\n#39daph",
+   "added": "2026-12-19T11:01:44Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_39daph_20261219_105816.mp4",
+   "bytes": 110043182,
+   "asset_updated": "2026-12-19T11:01:48Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797678121/l2ymd6sbkhxufdimuovl.mp4",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "Things went wrong so fast",
    "quality": 3.57,
@@ -717,22 +733,6 @@
    "bytes": 34108661,
    "asset_updated": "2026-12-15T19:39:48Z",
    "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797363602/p7ylhixslxowng031qlu.mp4"
-  },
-  {
-   "hook": "Das hat keiner kommen sehen",
-   "quality": 3.29,
-   "game": "ARK: Survival Ascended",
-   "file": "clipforge_eliasn97_20261215_183306.mp4",
-   "streamer": "eliasn97",
-   "score": 5.77,
-   "caption": "Das hat keiner kommen sehen – Eli\n\nWas he right or wrong? 👇\n\n#eliasn97",
-   "added": "2026-12-15T18:36:00Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_eliasn97_20261215_183306.mp4",
-   "bytes": 72312398,
-   "asset_updated": "2026-12-15T18:36:03Z",
-   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797359774/e51mtht4dftdgp4kxst1.mp4",
-   "campaign": "",
-   "source": ""
   },
   {
    "hook": "TJR on the $10M question",
