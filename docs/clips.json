@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-20T13:10:14+00:00",
+ "updated": "2026-12-20T13:14:54+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "Das darf nicht wahr sein",
+   "quality": 4.57,
+   "game": "Special Events",
+   "file": "clipforge_montanablack88_20261220_131022.mp4",
+   "streamer": "montanablack88",
+   "score": 5.59,
+   "caption": "Das darf nicht wahr sein – Monte\n\nTag someone who would do this\n\n#montanablack88",
+   "added": "2026-12-20T13:14:40Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_montanablack88_20261220_131022.mp4",
+   "bytes": 43204738,
+   "asset_updated": "2026-12-20T13:14:42Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797772493/lugllz5lpyjoeqqnb3np.mp4",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "Monte war nicht bereit",
    "quality": 4.75,
@@ -655,22 +671,6 @@
    "bytes": 63284911,
    "asset_updated": "2026-12-17T01:12:04Z",
    "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797469935/sarqqfccjbi5a1fscy1g.mp4",
-   "campaign": "",
-   "source": ""
-  },
-  {
-   "hook": "He did NOT just say that",
-   "quality": 3.83,
-   "game": "Rainbow Six Siege",
-   "file": "clipforge_jynxzi_20261217_010526.mp4",
-   "streamer": "jynxzi",
-   "score": 5.6,
-   "caption": "He did NOT just say that – Jynxzi\n\nType 🔥 if you saw it coming\n\n#jynxzi",
-   "added": "2026-12-17T01:08:30Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_jynxzi_20261217_010526.mp4",
-   "bytes": 62983829,
-   "asset_updated": "2026-12-17T01:08:33Z",
-   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797469725/xfh836f8exumhm08hzvu.mp4",
    "campaign": "",
    "source": ""
   },
