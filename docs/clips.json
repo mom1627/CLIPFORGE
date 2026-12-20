@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-20T13:14:54+00:00",
+ "updated": "2026-12-20T13:19:56+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "Das ist komplett eskaliert",
+   "quality": 3.71,
+   "game": "Special Events",
+   "file": "clipforge_montanablack88_20261220_131502.mp4",
+   "streamer": "montanablack88",
+   "score": 6.28,
+   "caption": "Das ist komplett eskaliert – Monte\n\nRate this 1-10 👇\n\n#montanablack88",
+   "added": "2026-12-20T13:19:38Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_montanablack88_20261220_131502.mp4",
+   "bytes": 63090667,
+   "asset_updated": "2026-12-20T13:19:41Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797772794/gwkq3wbeyinzilszdrio.mp4",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "Das darf nicht wahr sein",
    "quality": 4.57,
@@ -655,22 +671,6 @@
    "bytes": 48506465,
    "asset_updated": "2026-12-17T07:04:29Z",
    "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797491080/zazp6vo6srxx8jfgnscx.mp4",
-   "campaign": "",
-   "source": ""
-  },
-  {
-   "hook": "I can't believe he did this",
-   "quality": 3.63,
-   "game": "Rainbow Six Siege",
-   "file": "clipforge_jynxzi_20261217_010855.mp4",
-   "streamer": "jynxzi",
-   "score": 5.86,
-   "caption": "I can't believe he did this – Jynxzi\n\nType 🔥 if you saw it coming\n\n#jynxzi",
-   "added": "2026-12-17T01:12:01Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_jynxzi_20261217_010855.mp4",
-   "bytes": 63284911,
-   "asset_updated": "2026-12-17T01:12:04Z",
-   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797469935/sarqqfccjbi5a1fscy1g.mp4",
    "campaign": "",
    "source": ""
   },
