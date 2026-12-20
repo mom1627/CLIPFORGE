@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-20T12:27:46+00:00",
+ "updated": "2026-12-20T12:32:23+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "Monte hat das wirklich gemacht",
+   "quality": 2.97,
+   "game": "Special Events",
+   "file": "clipforge_montanablack88_20261220_122754.mp4",
+   "streamer": "montanablack88",
+   "score": 6.77,
+   "caption": "Monte hat das wirklich gemacht\n\nBe honest… 👇\n\n#montanablack88",
+   "added": "2026-12-20T12:32:06Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_montanablack88_20261220_122754.mp4",
+   "bytes": 62868756,
+   "asset_updated": "2026-12-20T12:32:09Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797769941/wxxqkcadsf93h0vjy9qr.mp4",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "Diese Reaktion von Monte",
    "quality": 3.45,
@@ -655,22 +671,6 @@
    "bytes": 49888964,
    "asset_updated": "2026-12-16T12:50:34Z",
    "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797425448/afmmec8jq26wyqhaesuj.mp4",
-   "campaign": "",
-   "source": ""
-  },
-  {
-   "hook": "How did this even happen",
-   "quality": 5.11,
-   "game": "World of Warcraft",
-   "file": "clipforge_summit1g_20261216_112135.mp4",
-   "streamer": "summit1g",
-   "score": 6.16,
-   "caption": "How did this even happen – summit1g\n\nWas he right or wrong? 👇\n\n#summit1g",
-   "added": "2026-12-16T11:25:18Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_summit1g_20261216_112135.mp4",
-   "bytes": 50362756,
-   "asset_updated": "2026-12-16T11:25:20Z",
-   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797420332/ex9dalob9j92dpqgjffu.mp4",
    "campaign": "",
    "source": ""
   },
