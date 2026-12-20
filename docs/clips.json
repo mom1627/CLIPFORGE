@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-20T12:36:49+00:00",
+ "updated": "2026-12-20T12:44:40+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "Damit hat Monte alles zerstört",
+   "quality": 2.46,
+   "game": "Special Events",
+   "file": "clipforge_montanablack88_20261220_124035.mp4",
+   "streamer": "montanablack88",
+   "score": 5.86,
+   "caption": "Damit hat Monte alles zerstört\n\nWho's wrong here? 👇\n\n#montanablack88",
+   "added": "2026-12-20T12:44:23Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_montanablack88_20261220_124035.mp4",
+   "bytes": 59578782,
+   "asset_updated": "2026-12-20T12:44:26Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797770678/d4nqgohdjemaqhdjiihl.mp4",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "Warte bis zum Ende",
    "quality": 3.18,
@@ -655,22 +671,6 @@
    "bytes": 35252747,
    "asset_updated": "2026-12-16T22:25:30Z",
    "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797459939/xk388vfrfkxkgwwjxy1j.mp4",
-   "campaign": "",
-   "source": ""
-  },
-  {
-   "hook": "WIESO FLIEGEN WIR NICHT LOS?",
-   "quality": 4.0,
-   "game": "ARK: Survival Ascended",
-   "file": "clipforge_eliasn97_20261216_180732.mp4",
-   "streamer": "eliasn97",
-   "score": 5.62,
-   "caption": "WIESO FLIEGEN WIR NICHT LOS? – Eli\n\nTag someone who would do this\n\n#eliasn97",
-   "added": "2026-12-16T18:11:02Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_eliasn97_20261216_180732.mp4",
-   "bytes": 45785632,
-   "asset_updated": "2026-12-16T18:11:04Z",
-   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797444676/satpw0nps9hzb6djjexj.mp4",
    "campaign": "",
    "source": ""
   },
