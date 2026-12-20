@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-20T12:32:23+00:00",
+ "updated": "2026-12-20T12:36:49+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "Warte bis zum Ende",
+   "quality": 3.18,
+   "game": "Special Events",
+   "file": "clipforge_montanablack88_20261220_123225.mp4",
+   "streamer": "montanablack88",
+   "score": 5.97,
+   "caption": "Warte bis zum Ende – Monte\n\nTag someone who would do this\n\n#montanablack88",
+   "added": "2026-12-20T12:36:32Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_montanablack88_20261220_123225.mp4",
+   "bytes": 62914606,
+   "asset_updated": "2026-12-20T12:36:35Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797770207/dgggcppyeedkfnbgnzes.mp4",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "Monte hat das wirklich gemacht",
    "quality": 2.97,
@@ -655,22 +671,6 @@
    "bytes": 45785632,
    "asset_updated": "2026-12-16T18:11:04Z",
    "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797444676/satpw0nps9hzb6djjexj.mp4",
-   "campaign": "",
-   "source": ""
-  },
-  {
-   "hook": "Damit hat Eli alles zerstört",
-   "quality": 3.62,
-   "game": "IRL",
-   "file": "clipforge_eliasn97_20261216_124506.mp4",
-   "streamer": "eliasn97",
-   "score": 5.8,
-   "caption": "Damit hat Eli alles zerstört\n\nWas he right or wrong? 👇\n\n#eliasn97",
-   "added": "2026-12-16T12:50:32Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_eliasn97_20261216_124506.mp4",
-   "bytes": 49888964,
-   "asset_updated": "2026-12-16T12:50:34Z",
-   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797425448/afmmec8jq26wyqhaesuj.mp4",
    "campaign": "",
    "source": ""
   },
