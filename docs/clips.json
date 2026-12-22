@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-22T20:27:37+00:00",
+ "updated": "2026-12-22T22:27:39+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "Wait for the ending",
+   "quality": 3.28,
+   "game": "Just Chatting",
+   "file": "clipforge_xqc_20261222_222506.mp4",
+   "streamer": "xqc",
+   "score": 8.59,
+   "caption": "Wait for the ending – xQc\n\nType 🔥 if you saw it coming\n\n#xqc",
+   "added": "2026-12-22T22:27:23Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_xqc_20261222_222506.mp4",
+   "bytes": 51450057,
+   "asset_updated": "2026-12-22T22:27:27Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797978456/jcclvhzrthnrqs03jg0p.mp4",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "He really said that",
    "quality": 2.25,
@@ -655,22 +671,6 @@
    "bytes": 44358002,
    "asset_updated": "2026-12-18T07:39:28Z",
    "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797579577/smcrr7gwf61n0yhs0lbo.mp4",
-   "campaign": "",
-   "source": ""
-  },
-  {
-   "hook": "CHAT I'M DEAD",
-   "quality": 4.38,
-   "game": "ROBLOX",
-   "file": "clipforge_caseoh__20261218_044205.mp4",
-   "streamer": "caseoh_",
-   "score": 5.56,
-   "caption": "CHAT I'M DEAD – CaseOh\n\nWho's wrong here? 👇\n\n#caseoh_",
-   "added": "2026-12-18T04:45:06Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_caseoh__20261218_044205.mp4",
-   "bytes": 71441803,
-   "asset_updated": "2026-12-18T04:45:09Z",
-   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797569121/i9cld5jikibgpx8zr9mh.mp4",
    "campaign": "",
    "source": ""
   },
