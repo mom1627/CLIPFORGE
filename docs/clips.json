@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-22T17:04:08+00:00",
+ "updated": "2026-12-22T17:48:59+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "Er hat es wirklich gesagt",
+   "quality": 3.05,
+   "game": "Special Events",
+   "file": "clipforge_eliasn97_20261222_174434.mp4",
+   "streamer": "eliasn97",
+   "score": 5.85,
+   "caption": "Er hat es wirklich gesagt – Eli\n\nWho's wrong here? 👇\n\n#eliasn97",
+   "added": "2026-12-22T17:48:45Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_eliasn97_20261222_174434.mp4",
+   "bytes": 37301537,
+   "asset_updated": "2026-12-22T17:48:47Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797961737/kaygrlmohbeqdte4sauo.mp4",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "He did NOT just say that",
    "quality": 2.8,
@@ -655,22 +671,6 @@
    "bytes": 33514034,
    "asset_updated": "2026-12-18T00:46:08Z",
    "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797554777/ebgo8ku1wdxmqp9aaeit.mp4",
-   "campaign": "",
-   "source": ""
-  },
-  {
-   "hook": "DAS IST KRASS",
-   "quality": 3.39,
-   "game": "ARK: Survival Ascended",
-   "file": "clipforge_trymacs_20261217_223243.mp4",
-   "streamer": "trymacs",
-   "score": 5.81,
-   "caption": "DAS IST KRASS – Trymacs\n\nRate this 1-10 👇\n\n#trymacs",
-   "added": "2026-12-17T22:36:09Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_trymacs_20261217_223243.mp4",
-   "bytes": 107099174,
-   "asset_updated": "2026-12-17T22:36:14Z",
-   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797546987/mncvll4hnx940qvjcqmu.mp4",
    "campaign": "",
    "source": ""
   },
