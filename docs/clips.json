@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-22T20:25:16+00:00",
+ "updated": "2026-12-22T20:27:37+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "He really said that",
+   "quality": 2.25,
+   "game": "Just Chatting",
+   "file": "clipforge_kaicenat_20261222_202523.mp4",
+   "streamer": "kaicenat",
+   "score": 5.52,
+   "caption": "He really said that – Kai Cenat\n\nTag someone who would do this\n\n#kaicenat",
+   "added": "2026-12-22T20:27:24Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_kaicenat_20261222_202523.mp4",
+   "bytes": 36383705,
+   "asset_updated": "2026-12-22T20:27:27Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797971256/gsufmkwburpiudmfowr9.mp4",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "Why did nobody stop him?",
    "quality": 3.45,
@@ -655,22 +671,6 @@
    "bytes": 71441803,
    "asset_updated": "2026-12-18T04:45:09Z",
    "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797569121/i9cld5jikibgpx8zr9mh.mp4",
-   "campaign": "",
-   "source": ""
-  },
-  {
-   "hook": "I'M NOT LYING",
-   "quality": 3.19,
-   "game": "Just Chatting",
-   "file": "clipforge_stableronaldo_20261218_020137.mp4",
-   "streamer": "stableronaldo",
-   "score": 6.48,
-   "caption": "I'M NOT LYING – StableRonaldo\n\nRate this 1-10 👇\n\n#stableronaldo",
-   "added": "2026-12-18T02:05:06Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_stableronaldo_20261218_020137.mp4",
-   "bytes": 54728648,
-   "asset_updated": "2026-12-18T02:05:09Z",
-   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797559521/ff7jcynvbyqnmtcl1fjk.mp4",
    "campaign": "",
    "source": ""
   },
