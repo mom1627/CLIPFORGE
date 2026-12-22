@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-22T02:09:30+00:00",
+ "updated": "2026-12-22T02:13:04+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "Should xQc get banned for this?",
+   "quality": 2.41,
+   "game": "Just Chatting",
+   "file": "clipforge_xqc_20261222_020938.mp4",
+   "streamer": "xqc",
+   "score": 6.12,
+   "caption": "Should xQc get banned for this?\n\nWho's wrong here? 👇\n\n#xqc",
+   "added": "2026-12-22T02:12:49Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_xqc_20261222_020938.mp4",
+   "bytes": 30671141,
+   "asset_updated": "2026-12-22T02:12:51Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797905582/w6n0pm1tcwen3fcf7jbb.mp4",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "This changed everything",
    "quality": 4.12,
@@ -655,22 +671,6 @@
    "bytes": 36201123,
    "asset_updated": "2026-12-17T20:36:20Z",
    "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797539789/ok5xndyvufmkywcem9qw.mp4",
-   "campaign": "",
-   "source": ""
-  },
-  {
-   "hook": "Das Ende ist unglaublich",
-   "quality": 2.65,
-   "game": "ARK: Survival Ascended",
-   "file": "clipforge_eliasn97_20261217_174538.mp4",
-   "streamer": "eliasn97",
-   "score": 7.04,
-   "caption": "Das Ende ist unglaublich – Eli\n\nTag someone who would do this\n\n#eliasn97",
-   "added": "2026-12-17T17:48:43Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_eliasn97_20261217_174538.mp4",
-   "bytes": 89848647,
-   "asset_updated": "2026-12-17T17:48:47Z",
-   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797529738/yt6mkcfzvjpx3nrvuxje.mp4",
    "campaign": "",
    "source": ""
   },
