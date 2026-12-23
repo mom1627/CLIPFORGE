@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-23T02:47:04+00:00",
+ "updated": "2026-12-23T02:57:41+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "Das Ende ist unglaublich",
+   "quality": 3.27,
+   "game": "Special Events",
+   "file": "clipforge_eliasn97_20261223_025221.mp4",
+   "streamer": "eliasn97",
+   "score": 5.59,
+   "caption": "Das Ende ist unglaublich – Eli\n\nTag someone who would do this\n\n#eliasn97",
+   "added": "2026-12-23T02:57:24Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_eliasn97_20261223_025221.mp4",
+   "bytes": 34543210,
+   "asset_updated": "2026-12-23T02:57:27Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797994659/mezvedcqgugagberp7ke.mp4",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "Eli war nicht bereit",
    "quality": 3.53,
@@ -623,22 +639,6 @@
    "bytes": 41410914,
    "asset_updated": "2026-12-19T06:36:00Z",
    "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797662172/nppjezcjg6ojeagmk5dv.mp4",
-   "campaign": "",
-   "source": ""
-  },
-  {
-   "hook": "YOU KNOW WHAT?",
-   "quality": 4.03,
-   "game": "Grand Theft Auto VI",
-   "file": "clipforge_peter_20261218_173534.mp4",
-   "streamer": "peter",
-   "score": 6.1,
-   "caption": "YOU KNOW WHAT? – Peter\n\nWould you forgive him? 👇\n\n#peter",
-   "added": "2026-12-18T17:39:22Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_peter_20261218_173534.mp4",
-   "bytes": 53283547,
-   "asset_updated": "2026-12-18T17:39:25Z",
-   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797615579/cm6fib7dtg3ung091rrt.mp4",
    "campaign": "",
    "source": ""
   },
