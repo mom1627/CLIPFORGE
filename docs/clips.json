@@ -1,7 +1,22 @@
 {
- "updated": "2026-12-23T19:30:58+00:00",
+ "updated": "2026-12-23T19:45:24+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "Das hat keiner kommen sehen",
+   "quality": 2.58,
+   "game": "Just Chatting",
+   "file": "clipforge_trymacs_20261223_193724.mp4",
+   "streamer": "trymacs",
+   "score": 18.27,
+   "caption": "Das hat keiner kommen sehen – Trymacs\n\nWas he right or wrong? 👇\n\n#trymacs",
+   "added": "2026-12-23T19:40:49Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_trymacs_20261223_193724.mp4",
+   "bytes": 63624365,
+   "asset_updated": "2026-12-23T19:40:52Z",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "Trymacs hat es übertrieben",
    "quality": 3.02,
@@ -608,22 +623,6 @@
    "bytes": 72841037,
    "asset_updated": "2026-12-21T02:44:34Z",
    "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797821085/ou6dgnmuugnwfua7ogpl.mp4",
-   "campaign": "",
-   "source": ""
-  },
-  {
-   "hook": "WAIT, CAN I USE ANY GUN?",
-   "quality": 6.15,
-   "game": "Fortnite",
-   "file": "clipforge_stableronaldo_20261220_191628.mp4",
-   "streamer": "stableronaldo",
-   "score": 6.64,
-   "caption": "WAIT, CAN I USE ANY GUN? – StableRonaldo\n\nWould you forgive him? 👇\n\n#stableronaldo",
-   "added": "2026-12-20T19:20:09Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_stableronaldo_20261220_191628.mp4",
-   "bytes": 77284456,
-   "asset_updated": "2026-12-20T19:20:13Z",
-   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797794425/y1lyulkoqce959phjaww.mp4",
    "campaign": "",
    "source": ""
   },
