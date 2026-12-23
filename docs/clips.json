@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-23T02:42:14+00:00",
+ "updated": "2026-12-23T02:47:04+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "Eli war nicht bereit",
+   "quality": 3.53,
+   "game": "Special Events",
+   "file": "clipforge_eliasn97_20261223_024223.mp4",
+   "streamer": "eliasn97",
+   "score": 5.56,
+   "caption": "Eli war nicht bereit\n\nWas he right or wrong? 👇\n\n#eliasn97",
+   "added": "2026-12-23T02:46:49Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_eliasn97_20261223_024223.mp4",
+   "bytes": 31226188,
+   "asset_updated": "2026-12-23T02:46:51Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797994022/rxtrgr5vbh7efu8lmm4l.mp4",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "Damit hat Eli alles zerstört",
    "quality": 5.34,
@@ -656,22 +672,6 @@
    "bytes": 18562955,
    "asset_updated": "2026-12-18T15:50:34Z",
    "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797609041/fldoptbfbw83d4aclaym.mp4",
-   "source": ""
-  },
-  {
-   "hook": "Peter crossed the line",
-   "quality": 2.86,
-   "game": "Grand Theft Auto VI",
-   "file": "clipforge_peter_20261218_150735.mp4",
-   "streamer": "peter",
-   "score": 5.71,
-   "caption": "Peter crossed the line\n\nType 🔥 if you saw it coming\n\n#peter",
-   "added": "2026-12-18T15:11:07Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_peter_20261218_150735.mp4",
-   "bytes": 63183571,
-   "asset_updated": "2026-12-18T15:11:10Z",
-   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797606682/bz3cy8wkzx1qrzgm1ew4.mp4",
-   "campaign": "",
    "source": ""
   },
   {
