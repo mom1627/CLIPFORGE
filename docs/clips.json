@@ -1,7 +1,22 @@
 {
- "updated": "2026-12-23T13:58:53+00:00",
+ "updated": "2026-12-23T14:04:50+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "Eli hat es übertrieben",
+   "quality": 2.55,
+   "game": "Special Events",
+   "file": "clipforge_eliasn97_20261223_135855.mp4",
+   "streamer": "eliasn97",
+   "score": 9.93,
+   "caption": "Eli hat es übertrieben\n\nWas he right or wrong? 👇\n\n#eliasn97",
+   "added": "2026-12-23T14:02:36Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_eliasn97_20261223_135855.mp4",
+   "bytes": 5736249,
+   "asset_updated": "2026-12-23T14:02:37Z",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "Eli hat das wirklich gemacht",
    "quality": 3.5,
@@ -615,22 +630,6 @@
    "bytes": 62868756,
    "asset_updated": "2026-12-20T12:32:09Z",
    "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797769941/wxxqkcadsf93h0vjy9qr.mp4",
-   "campaign": "",
-   "source": ""
-  },
-  {
-   "hook": "Diese Reaktion von Monte",
-   "quality": 3.45,
-   "game": "Special Events",
-   "file": "clipforge_montanablack88_20261220_122322.mp4",
-   "streamer": "montanablack88",
-   "score": 7.64,
-   "caption": "Diese Reaktion von Monte\n\nTag someone who would do this\n\n#montanablack88",
-   "added": "2026-12-20T12:27:27Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_montanablack88_20261220_122322.mp4",
-   "bytes": 62195637,
-   "asset_updated": "2026-12-20T12:27:30Z",
-   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797769663/x78hqkyjmo57wdlsoyei.mp4",
    "campaign": "",
    "source": ""
   },
