@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-23T07:55:23+00:00",
+ "updated": "2026-12-23T09:31:05+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "HOW MUCH DO I OWE YOU?",
+   "quality": 3.97,
+   "file": "clipforge_39daph_20261223_092754.mp4",
+   "streamer": "39daph",
+   "score": 6.18,
+   "caption": "HOW MUCH DO I OWE YOU? – Daph\n\nWho's wrong here? 👇\n\n#39daph",
+   "added": "2026-12-23T09:30:44Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_39daph_20261223_092754.mp4",
+   "bytes": 36304784,
+   "asset_updated": "2026-12-23T09:30:46Z",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "Did Daph go too far?",
    "quality": 2.51,
@@ -623,22 +637,6 @@
    "bytes": 36950798,
    "asset_updated": "2026-12-19T20:21:23Z",
    "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797711692/itzeyrqdcgetwjbdgq52.mp4",
-   "campaign": "",
-   "source": ""
-  },
-  {
-   "hook": "Did SingSing go too far?",
-   "quality": 2.97,
-   "game": "Path of Exile 2",
-   "file": "clipforge_singsing_20261219_165822.mp4",
-   "streamer": "singsing",
-   "score": 5.72,
-   "caption": "Did SingSing go too far?\n\nBe honest… 👇\n\n#singsing",
-   "added": "2026-12-19T17:01:35Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_singsing_20261219_165822.mp4",
-   "bytes": 113710478,
-   "asset_updated": "2026-12-19T17:01:40Z",
-   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797699712/zatahii8wbjb0v1uaacg.mp4",
    "campaign": "",
    "source": ""
   },
