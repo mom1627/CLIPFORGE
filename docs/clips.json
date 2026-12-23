@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-23T07:40:16+00:00",
+ "updated": "2026-12-23T07:42:57+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "The way he reacted",
+   "quality": 3.09,
+   "game": "Just Chatting",
+   "file": "clipforge_xqc_20261223_074024.mp4",
+   "streamer": "xqc",
+   "score": 9.43,
+   "caption": "The way he reacted – xQc\n\nWho's wrong here? 👇\n\n#xqc",
+   "added": "2026-12-23T07:42:44Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_xqc_20261223_074024.mp4",
+   "bytes": 30538777,
+   "asset_updated": "2026-12-23T07:42:47Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1798011775/al1aawxjmolodxrlfjk7.mp4",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "This can't be real",
    "quality": 2.55,
@@ -623,22 +639,6 @@
    "bytes": 58591943,
    "asset_updated": "2026-12-19T13:45:52Z",
    "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797687963/tcsteaquwq2ip5v1m8sp.mp4",
-   "campaign": "",
-   "source": ""
-  },
-  {
-   "hook": "Daph was NOT ready",
-   "quality": 2.86,
-   "game": "Wolfenstein: The New Order",
-   "file": "clipforge_39daph_20261219_110204.mp4",
-   "streamer": "39daph",
-   "score": 9.99,
-   "caption": "Daph was NOT ready\n\nBe honest… 👇\n\n#39daph",
-   "added": "2026-12-19T11:04:57Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_39daph_20261219_110204.mp4",
-   "bytes": 66794406,
-   "asset_updated": "2026-12-19T11:05:00Z",
-   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797678310/lbv3wntzs07uyudglpbd.mp4",
    "campaign": "",
    "source": ""
   },
