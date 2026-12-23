@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-23T02:02:50+00:00",
+ "updated": "2026-12-23T02:06:55+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "Watch till the end",
+   "quality": 3.16,
+   "game": "Just Chatting",
+   "file": "clipforge_xqc_20261223_020259.mp4",
+   "streamer": "xqc",
+   "score": 5.66,
+   "caption": "Watch till the end – xQc\n\nRate this 1-10 👇\n\n#xqc",
+   "added": "2026-12-23T02:06:39Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_xqc_20261223_020259.mp4",
+   "bytes": 38975916,
+   "asset_updated": "2026-12-23T02:06:41Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797991612/jhlj2b33jpqoc1pwoqyr.mp4",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "WHY IS IT SO OLDER?",
    "quality": 2.6,
@@ -655,22 +671,6 @@
    "bytes": 46055587,
    "asset_updated": "2026-12-18T12:38:31Z",
    "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797597522/fos927watlgrk54mley5.mp4",
-   "campaign": "",
-   "source": ""
-  },
-  {
-   "hook": "summit1g was NOT ready",
-   "quality": 4.32,
-   "game": "World of Warcraft",
-   "file": "clipforge_summit1g_20261218_090647.mp4",
-   "streamer": "summit1g",
-   "score": 6.68,
-   "caption": "summit1g was NOT ready\n\nType 🔥 if you saw it coming\n\n#summit1g",
-   "added": "2026-12-18T09:09:08Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_summit1g_20261218_090647.mp4",
-   "bytes": 38244666,
-   "asset_updated": "2026-12-18T09:09:10Z",
-   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797584958/enxv35ymnecxv4wxiqhe.mp4",
    "campaign": "",
    "source": ""
   },
