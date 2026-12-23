@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-23T02:06:55+00:00",
+ "updated": "2026-12-23T02:10:56+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "xQc was NOT ready",
+   "quality": 2.66,
+   "game": "Just Chatting",
+   "file": "clipforge_xqc_20261223_020703.mp4",
+   "streamer": "xqc",
+   "score": 6.13,
+   "caption": "xQc was NOT ready\n\nWould you forgive him? 👇\n\n#xqc",
+   "added": "2026-12-23T02:10:40Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_xqc_20261223_020703.mp4",
+   "bytes": 38969803,
+   "asset_updated": "2026-12-23T02:10:42Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797991854/c2bldcnjddav1mc1ldjf.mp4",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "Watch till the end",
    "quality": 3.16,
@@ -655,22 +671,6 @@
    "bytes": 38606473,
    "asset_updated": "2026-12-18T13:51:47Z",
    "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797601916/l2vswuomf8mdbt4ard8b.mp4",
-   "campaign": "",
-   "source": ""
-  },
-  {
-   "hook": "Daph actually did this",
-   "quality": 2.9,
-   "game": "Art",
-   "file": "clipforge_39daph_20261218_123234.mp4",
-   "streamer": "39daph",
-   "score": 9.13,
-   "caption": "Daph actually did this\n\nRate this 1-10 👇\n\n#39daph",
-   "added": "2026-12-18T12:38:29Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_39daph_20261218_123234.mp4",
-   "bytes": 46055587,
-   "asset_updated": "2026-12-18T12:38:31Z",
-   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797597522/fos927watlgrk54mley5.mp4",
    "campaign": "",
    "source": ""
   },
