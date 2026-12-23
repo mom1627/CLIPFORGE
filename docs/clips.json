@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-23T09:31:05+00:00",
+ "updated": "2026-12-23T09:40:16+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "Daph crossed the line",
+   "quality": 3.51,
+   "file": "clipforge_39daph_20261223_093613.mp4",
+   "streamer": "39daph",
+   "score": 6.75,
+   "caption": "Daph crossed the line\n\nBe honest… 👇\n\n#39daph",
+   "added": "2026-12-23T09:39:31Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_39daph_20261223_093613.mp4",
+   "bytes": 43684219,
+   "asset_updated": "2026-12-23T09:39:40Z",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "HOW MUCH DO I OWE YOU?",
    "quality": 3.97,
@@ -621,22 +635,6 @@
    "bytes": 31552909,
    "asset_updated": "2026-12-19T20:28:41Z",
    "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797712131/qantwdfezfalj53l8qbj.mp4",
-   "campaign": "",
-   "source": ""
-  },
-  {
-   "hook": "Did xQc go too far?",
-   "quality": 2.74,
-   "game": "Just Chatting",
-   "file": "clipforge_xqc_20261219_201856.mp4",
-   "streamer": "xqc",
-   "score": 8.36,
-   "caption": "Did xQc go too far?\n\nWould you forgive him? 👇\n\n#xqc",
-   "added": "2026-12-19T20:21:22Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_xqc_20261219_201856.mp4",
-   "bytes": 36950798,
-   "asset_updated": "2026-12-19T20:21:23Z",
-   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797711692/itzeyrqdcgetwjbdgq52.mp4",
    "campaign": "",
    "source": ""
   },
