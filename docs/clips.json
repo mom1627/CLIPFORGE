@@ -1,7 +1,22 @@
 {
- "updated": "2026-12-23T14:18:09+00:00",
+ "updated": "2026-12-23T15:16:10+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "WIESO HABEN DIE KEINE WAFFEN?",
+   "quality": 3.93,
+   "game": "Special Events",
+   "file": "clipforge_eliasn97_20261223_150703.mp4",
+   "streamer": "eliasn97",
+   "score": 5.67,
+   "caption": "WIESO HABEN DIE KEINE WAFFEN? – Eli\n\nTag someone who would do this\n\n#eliasn97",
+   "added": "2026-12-23T15:13:08Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_eliasn97_20261223_150703.mp4",
+   "bytes": 69517349,
+   "asset_updated": "2026-12-23T15:13:11Z",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "Wie kann das passieren",
    "quality": 7.28,
@@ -613,22 +628,6 @@
    "bytes": 59578782,
    "asset_updated": "2026-12-20T12:44:26Z",
    "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797770678/d4nqgohdjemaqhdjiihl.mp4",
-   "campaign": "",
-   "source": ""
-  },
-  {
-   "hook": "Warte bis zum Ende",
-   "quality": 3.18,
-   "game": "Special Events",
-   "file": "clipforge_montanablack88_20261220_123225.mp4",
-   "streamer": "montanablack88",
-   "score": 5.97,
-   "caption": "Warte bis zum Ende – Monte\n\nTag someone who would do this\n\n#montanablack88",
-   "added": "2026-12-20T12:36:32Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_montanablack88_20261220_123225.mp4",
-   "bytes": 62914606,
-   "asset_updated": "2026-12-20T12:36:35Z",
-   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797770207/dgggcppyeedkfnbgnzes.mp4",
    "campaign": "",
    "source": ""
   },
