@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-23T07:42:57+00:00",
+ "updated": "2026-12-23T07:55:23+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "Did Daph go too far?",
+   "quality": 2.51,
+   "game": "Two Point Hospital",
+   "file": "clipforge_39daph_20261223_075237.mp4",
+   "streamer": "39daph",
+   "score": 6.23,
+   "caption": "Did Daph go too far?\n\nWas he right or wrong? 👇\n\n#39daph",
+   "added": "2026-12-23T07:55:09Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_39daph_20261223_075237.mp4",
+   "bytes": 41287643,
+   "asset_updated": "2026-12-23T07:55:12Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1798012521/huozuhc4cyzmirxaootd.mp4",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "The way he reacted",
    "quality": 3.09,
@@ -623,22 +639,6 @@
    "bytes": 113710478,
    "asset_updated": "2026-12-19T17:01:40Z",
    "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797699712/zatahii8wbjb0v1uaacg.mp4",
-   "campaign": "",
-   "source": ""
-  },
-  {
-   "hook": "Should Peter get banned for this?",
-   "quality": 2.32,
-   "game": "Grand Theft Auto VI",
-   "file": "clipforge_peter_20261219_134252.mp4",
-   "streamer": "peter",
-   "score": 6.55,
-   "caption": "Should Peter get banned for this?\n\nWho's wrong here? 👇\n\n#peter",
-   "added": "2026-12-19T13:45:50Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_peter_20261219_134252.mp4",
-   "bytes": 58591943,
-   "asset_updated": "2026-12-19T13:45:52Z",
-   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797687963/tcsteaquwq2ip5v1m8sp.mp4",
    "campaign": "",
    "source": ""
   },
