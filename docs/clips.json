@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-23T02:57:41+00:00",
+ "updated": "2026-12-23T03:18:28+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "Is xQc wrong for this?",
+   "quality": 2.7,
+   "game": "Just Chatting",
+   "file": "clipforge_xqc_20261223_031421.mp4",
+   "streamer": "xqc",
+   "score": 6.35,
+   "caption": "Is xQc wrong for this?\n\nWould you forgive him? 👇\n\n#xqc",
+   "added": "2026-12-23T03:18:09Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_xqc_20261223_031421.mp4",
+   "bytes": 53454137,
+   "asset_updated": "2026-12-23T03:18:13Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797995906/eppvruaazfs4ebpvdnpn.mp4",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "Das Ende ist unglaublich",
    "quality": 3.27,
@@ -623,22 +639,6 @@
    "bytes": 46432744,
    "asset_updated": "2026-12-19T07:57:52Z",
    "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797667084/xlvgijjmm9r6kypse6sd.mp4",
-   "campaign": "",
-   "source": ""
-  },
-  {
-   "hook": "I CAN'T BELIEVE THAT",
-   "quality": 3.99,
-   "game": "MELISA",
-   "file": "clipforge_caseoh__20261219_063243.mp4",
-   "streamer": "caseoh_",
-   "score": 5.64,
-   "caption": "I CAN'T BELIEVE THAT – CaseOh\n\nWas he right or wrong? 👇\n\n#caseoh_",
-   "added": "2026-12-19T06:35:58Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_caseoh__20261219_063243.mp4",
-   "bytes": 41410914,
-   "asset_updated": "2026-12-19T06:36:00Z",
-   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797662172/nppjezcjg6ojeagmk5dv.mp4",
    "campaign": "",
    "source": ""
   },
