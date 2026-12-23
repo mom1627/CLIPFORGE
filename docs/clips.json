@@ -1,7 +1,22 @@
 {
- "updated": "2026-12-23T14:04:50+00:00",
+ "updated": "2026-12-23T14:18:09+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "Wie kann das passieren",
+   "quality": 7.28,
+   "game": "Special Events",
+   "file": "clipforge_eliasn97_20261223_141013.mp4",
+   "streamer": "eliasn97",
+   "score": 5.74,
+   "caption": "Wie kann das passieren – Eli\n\nBe honest… 👇\n\n#eliasn97",
+   "added": "2026-12-23T14:15:34Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_eliasn97_20261223_141013.mp4",
+   "bytes": 43005748,
+   "asset_updated": "2026-12-23T14:15:36Z",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "Eli hat es übertrieben",
    "quality": 2.55,
@@ -614,22 +629,6 @@
    "bytes": 62914606,
    "asset_updated": "2026-12-20T12:36:35Z",
    "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797770207/dgggcppyeedkfnbgnzes.mp4",
-   "campaign": "",
-   "source": ""
-  },
-  {
-   "hook": "Monte hat das wirklich gemacht",
-   "quality": 2.97,
-   "game": "Special Events",
-   "file": "clipforge_montanablack88_20261220_122754.mp4",
-   "streamer": "montanablack88",
-   "score": 6.77,
-   "caption": "Monte hat das wirklich gemacht\n\nBe honest… 👇\n\n#montanablack88",
-   "added": "2026-12-20T12:32:06Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_montanablack88_20261220_122754.mp4",
-   "bytes": 62868756,
-   "asset_updated": "2026-12-20T12:32:09Z",
-   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797769941/wxxqkcadsf93h0vjy9qr.mp4",
    "campaign": "",
    "source": ""
   },
