@@ -1,7 +1,22 @@
 {
- "updated": "2026-12-23T15:16:10+00:00",
+ "updated": "2026-12-23T15:25:12+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "BOAH, NICHT GESEHEN",
+   "quality": 4.92,
+   "game": "Special Events",
+   "file": "clipforge_eliasn97_20261223_151621.mp4",
+   "streamer": "eliasn97",
+   "score": 5.99,
+   "caption": "BOAH, NICHT GESEHEN – Eli\n\nBe honest… 👇\n\n#eliasn97",
+   "added": "2026-12-23T15:21:47Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_eliasn97_20261223_151621.mp4",
+   "bytes": 64363776,
+   "asset_updated": "2026-12-23T15:21:50Z",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "WIESO HABEN DIE KEINE WAFFEN?",
    "quality": 3.93,
@@ -612,22 +627,6 @@
    "bytes": 43540804,
    "asset_updated": "2026-12-20T13:10:01Z",
    "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797772212/tcjrs9azjytewviwsjmn.mp4",
-   "campaign": "",
-   "source": ""
-  },
-  {
-   "hook": "Damit hat Monte alles zerstört",
-   "quality": 2.46,
-   "game": "Special Events",
-   "file": "clipforge_montanablack88_20261220_124035.mp4",
-   "streamer": "montanablack88",
-   "score": 5.86,
-   "caption": "Damit hat Monte alles zerstört\n\nWho's wrong here? 👇\n\n#montanablack88",
-   "added": "2026-12-20T12:44:23Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_montanablack88_20261220_124035.mp4",
-   "bytes": 59578782,
-   "asset_updated": "2026-12-20T12:44:26Z",
-   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797770678/d4nqgohdjemaqhdjiihl.mp4",
    "campaign": "",
    "source": ""
   },
