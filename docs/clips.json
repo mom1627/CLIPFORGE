@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-23T02:10:56+00:00",
+ "updated": "2026-12-23T02:42:14+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "Damit hat Eli alles zerstört",
+   "quality": 5.34,
+   "game": "Special Events",
+   "file": "clipforge_eliasn97_20261223_023812.mp4",
+   "streamer": "eliasn97",
+   "score": 6.49,
+   "caption": "Damit hat Eli alles zerstört\n\nWas he right or wrong? 👇\n\n#eliasn97",
+   "added": "2026-12-23T02:42:01Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_eliasn97_20261223_023812.mp4",
+   "bytes": 16681083,
+   "asset_updated": "2026-12-23T02:42:02Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797993732/z0w2izokf6dli10isfg5.mp4",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "xQc was NOT ready",
    "quality": 2.66,
@@ -655,22 +671,6 @@
    "bytes": 63183571,
    "asset_updated": "2026-12-18T15:11:10Z",
    "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797606682/bz3cy8wkzx1qrzgm1ew4.mp4",
-   "campaign": "",
-   "source": ""
-  },
-  {
-   "hook": "SingSing just ruined everything",
-   "quality": 2.48,
-   "game": "Path of Exile 2",
-   "file": "clipforge_singsing_20261218_134912.mp4",
-   "streamer": "singsing",
-   "score": 5.73,
-   "caption": "SingSing just ruined everything\n\nWould you forgive him? 👇\n\n#singsing",
-   "added": "2026-12-18T13:51:44Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_singsing_20261218_134912.mp4",
-   "bytes": 38606473,
-   "asset_updated": "2026-12-18T13:51:47Z",
-   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797601916/l2vswuomf8mdbt4ard8b.mp4",
    "campaign": "",
    "source": ""
   },
