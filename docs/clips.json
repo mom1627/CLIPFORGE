@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-23T00:31:59+00:00",
+ "updated": "2026-12-23T01:53:42+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "Niemand hat damit gerechnet",
+   "quality": 3.62,
+   "game": "Special Events",
+   "file": "clipforge_eliasn97_20261223_015002.mp4",
+   "streamer": "eliasn97",
+   "score": 5.67,
+   "caption": "Niemand hat damit gerechnet – Eli\n\nType 🔥 if you saw it coming\n\n#eliasn97",
+   "added": "2026-12-23T01:53:25Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_eliasn97_20261223_015002.mp4",
+   "bytes": 75496984,
+   "asset_updated": "2026-12-23T01:53:28Z",
+   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797990820/bcpdc3y3sj6qbb325gxj.mp4",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "Is Jynxzi wrong for this?",
    "quality": 5.41,
@@ -655,22 +671,6 @@
    "bytes": 31374879,
    "asset_updated": "2026-12-18T08:33:50Z",
    "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797582837/nbcdq3yjobmmuheigzmq.mp4",
-   "campaign": "",
-   "source": ""
-  },
-  {
-   "hook": "Should summit1g get banned for this?",
-   "quality": 2.7,
-   "game": "World of Warcraft",
-   "file": "clipforge_summit1g_20261218_074244.mp4",
-   "streamer": "summit1g",
-   "score": 6.21,
-   "caption": "Should summit1g get banned for this?\n\nWas he right or wrong? 👇\n\n#summit1g",
-   "added": "2026-12-18T07:45:39Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_summit1g_20261218_074244.mp4",
-   "bytes": 64815472,
-   "asset_updated": "2026-12-18T07:45:41Z",
-   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797579952/xewzn4hsnctpmnp8jr5x.mp4",
    "campaign": "",
    "source": ""
   },
