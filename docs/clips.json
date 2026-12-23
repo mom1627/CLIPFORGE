@@ -1,7 +1,22 @@
 {
- "updated": "2026-12-23T15:25:12+00:00",
+ "updated": "2026-12-23T15:44:01+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "Warte bis zum Ende",
+   "quality": 3.0,
+   "game": "Special Events",
+   "file": "clipforge_eliasn97_20261223_153521.mp4",
+   "streamer": "eliasn97",
+   "score": 6.4,
+   "caption": "Warte bis zum Ende – Eli\n\nTag someone who would do this\n\n#eliasn97",
+   "added": "2026-12-23T15:40:19Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_eliasn97_20261223_153521.mp4",
+   "bytes": 32621407,
+   "asset_updated": "2026-12-23T15:40:20Z",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "BOAH, NICHT GESEHEN",
    "quality": 4.92,
@@ -611,22 +626,6 @@
    "bytes": 43204738,
    "asset_updated": "2026-12-20T13:14:42Z",
    "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797772493/lugllz5lpyjoeqqnb3np.mp4",
-   "campaign": "",
-   "source": ""
-  },
-  {
-   "hook": "Monte war nicht bereit",
-   "quality": 4.75,
-   "game": "Special Events",
-   "file": "clipforge_montanablack88_20261220_130542.mp4",
-   "streamer": "montanablack88",
-   "score": 6.34,
-   "caption": "Monte war nicht bereit\n\nWas he right or wrong? 👇\n\n#montanablack88",
-   "added": "2026-12-20T13:09:59Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_montanablack88_20261220_130542.mp4",
-   "bytes": 43540804,
-   "asset_updated": "2026-12-20T13:10:01Z",
-   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797772212/tcjrs9azjytewviwsjmn.mp4",
    "campaign": "",
    "source": ""
   },
