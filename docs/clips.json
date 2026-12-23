@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-23T09:40:16+00:00",
+ "updated": "2026-12-23T09:44:15+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "Would you forgive Daph?",
+   "quality": 3.7,
+   "file": "clipforge_39daph_20261223_094024.mp4",
+   "streamer": "39daph",
+   "score": 5.93,
+   "caption": "Would you forgive Daph?\n\nTag someone who would do this\n\n#39daph",
+   "added": "2026-12-23T09:43:22Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_39daph_20261223_094024.mp4",
+   "bytes": 41350421,
+   "asset_updated": "2026-12-23T09:43:24Z",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "Daph crossed the line",
    "quality": 3.51,
@@ -619,22 +633,6 @@
    "bytes": 35840604,
    "asset_updated": "2026-12-19T22:33:00Z",
    "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797719590/kp5iclmaeib13gj5eozd.mp4",
-   "campaign": "",
-   "source": ""
-  },
-  {
-   "hook": "This got out of hand FAST",
-   "quality": 2.59,
-   "game": "Just Chatting",
-   "file": "clipforge_xqc_20261219_202549.mp4",
-   "streamer": "xqc",
-   "score": 6.93,
-   "caption": "This got out of hand FAST – xQc\n\nRate this 1-10 👇\n\n#xqc",
-   "added": "2026-12-19T20:28:39Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_xqc_20261219_202549.mp4",
-   "bytes": 31552909,
-   "asset_updated": "2026-12-19T20:28:41Z",
-   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797712131/qantwdfezfalj53l8qbj.mp4",
    "campaign": "",
    "source": ""
   },
