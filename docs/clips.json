@@ -1,7 +1,22 @@
 {
- "updated": "2026-12-24T20:33:34+00:00",
+ "updated": "2026-12-24T20:46:16+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "I LIKE HOW THEY STACK",
+   "quality": 4.81,
+   "game": "Just Chatting",
+   "file": "clipforge_kaicenat_20261224_203336.mp4",
+   "streamer": "kaicenat",
+   "score": 7.61,
+   "caption": "I LIKE HOW THEY STACK – Kai Cenat\n\nRate this 1-10 👇\n\n#kaicenat",
+   "added": "2026-12-24T20:37:41Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_kaicenat_20261224_203336.mp4",
+   "bytes": 84232157,
+   "asset_updated": "2026-12-24T20:37:44Z",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "He was NOT ready",
    "quality": 3.51,
@@ -372,22 +387,6 @@
    "bytes": 30538777,
    "asset_updated": "2026-12-23T07:42:47Z",
    "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1798011775/al1aawxjmolodxrlfjk7.mp4",
-   "campaign": "",
-   "source": ""
-  },
-  {
-   "hook": "Is xQc wrong for this?",
-   "quality": 2.7,
-   "game": "Just Chatting",
-   "file": "clipforge_xqc_20261223_031421.mp4",
-   "streamer": "xqc",
-   "score": 6.35,
-   "caption": "Is xQc wrong for this?\n\nWould you forgive him? 👇\n\n#xqc",
-   "added": "2026-12-23T03:18:09Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_xqc_20261223_031421.mp4",
-   "bytes": 53454137,
-   "asset_updated": "2026-12-23T03:18:13Z",
-   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797995906/eppvruaazfs4ebpvdnpn.mp4",
    "campaign": "",
    "source": ""
   },
