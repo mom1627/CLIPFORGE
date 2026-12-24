@@ -1,7 +1,22 @@
 {
- "updated": "2026-12-24T05:43:07+00:00",
+ "updated": "2026-12-24T05:56:48+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "Did Kelo go too far?",
+   "quality": 5.06,
+   "game": "IRL",
+   "file": "clipforge_kelo_20261224_054318.mp4",
+   "streamer": "kelo",
+   "score": 8.6,
+   "caption": "Did Kelo go too far?\n\nRate this 1-10 👇\n\n#kelo",
+   "added": "2026-12-24T05:48:42Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_kelo_20261224_054318.mp4",
+   "bytes": 54736045,
+   "asset_updated": "2026-12-24T05:48:58Z",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "Kelo was NOT ready",
    "quality": 5.22,
@@ -136,21 +151,6 @@
    "hook": "I'M DONE ASKING",
    "quality": 4.65,
    "game": "Chess"
-  },
-  {
-   "hook": "Das hat keiner kommen sehen",
-   "quality": 2.58,
-   "game": "Just Chatting",
-   "file": "clipforge_trymacs_20261223_193724.mp4",
-   "streamer": "trymacs",
-   "score": 18.27,
-   "caption": "Das hat keiner kommen sehen – Trymacs\n\nWas he right or wrong? 👇\n\n#trymacs",
-   "added": "2026-12-23T19:40:49Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_trymacs_20261223_193724.mp4",
-   "bytes": 63624365,
-   "asset_updated": "2026-12-23T19:40:52Z",
-   "campaign": "",
-   "source": ""
   },
   {
    "hook": "Trymacs hat es übertrieben",
