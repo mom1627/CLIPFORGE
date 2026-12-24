@@ -1,7 +1,22 @@
 {
- "updated": "2026-12-24T04:29:26+00:00",
+ "updated": "2026-12-24T04:43:06+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "This escalated fast",
+   "quality": 4.02,
+   "game": "Just Chatting",
+   "file": "clipforge_stableronaldo_20261224_043226.mp4",
+   "streamer": "stableronaldo",
+   "score": 6.15,
+   "caption": "This escalated fast – StableRonaldo\n\nWho's wrong here? 👇\n\n#stableronaldo",
+   "added": "2026-12-24T04:35:40Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_stableronaldo_20261224_043226.mp4",
+   "bytes": 30662693,
+   "asset_updated": "2026-12-24T04:35:42Z",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "I can't believe he did this",
    "quality": 4.39,
@@ -297,22 +312,6 @@
    "bytes": 30538777,
    "asset_updated": "2026-12-23T07:42:47Z",
    "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1798011775/al1aawxjmolodxrlfjk7.mp4",
-   "campaign": "",
-   "source": ""
-  },
-  {
-   "hook": "This can't be real",
-   "quality": 2.55,
-   "game": "Just Chatting",
-   "file": "clipforge_xqc_20261223_073653.mp4",
-   "streamer": "xqc",
-   "score": 8.11,
-   "caption": "This can't be real – xQc\n\nWho's wrong here? 👇\n\n#xqc",
-   "added": "2026-12-23T07:40:00Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_xqc_20261223_073653.mp4",
-   "bytes": 57352530,
-   "asset_updated": "2026-12-23T07:40:03Z",
-   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1798011614/zxghjdg2xcjpda8jnvib.mp4",
    "campaign": "",
    "source": ""
   },
