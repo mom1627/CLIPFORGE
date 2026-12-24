@@ -1,7 +1,22 @@
 {
- "updated": "2026-12-24T20:20:56+00:00",
+ "updated": "2026-12-24T20:33:34+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "He was NOT ready",
+   "quality": 3.51,
+   "game": "Just Chatting",
+   "file": "clipforge_kaicenat_20261224_202105.mp4",
+   "streamer": "kaicenat",
+   "score": 6.94,
+   "caption": "He was NOT ready – Kai Cenat\n\nBe honest… 👇\n\n#kaicenat",
+   "added": "2026-12-24T20:25:03Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_kaicenat_20261224_202105.mp4",
+   "bytes": 89634204,
+   "asset_updated": "2026-12-24T20:25:22Z",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "Things went wrong so fast",
    "quality": 3.74,
@@ -421,22 +436,6 @@
    "bytes": 16681083,
    "asset_updated": "2026-12-23T02:42:02Z",
    "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797993732/z0w2izokf6dli10isfg5.mp4",
-   "campaign": "",
-   "source": ""
-  },
-  {
-   "hook": "xQc was NOT ready",
-   "quality": 2.66,
-   "game": "Just Chatting",
-   "file": "clipforge_xqc_20261223_020703.mp4",
-   "streamer": "xqc",
-   "score": 6.13,
-   "caption": "xQc was NOT ready\n\nWould you forgive him? 👇\n\n#xqc",
-   "added": "2026-12-23T02:10:40Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_xqc_20261223_020703.mp4",
-   "bytes": 38969803,
-   "asset_updated": "2026-12-23T02:10:42Z",
-   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797991854/c2bldcnjddav1mc1ldjf.mp4",
    "campaign": "",
    "source": ""
   },
