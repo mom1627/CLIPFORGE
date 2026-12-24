@@ -1,7 +1,22 @@
 {
- "updated": "2026-12-24T00:43:12+00:00",
+ "updated": "2026-12-24T00:53:50+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "Did Jynxzi go too far?",
+   "quality": 2.62,
+   "game": "Chess",
+   "file": "clipforge_jynxzi_20261224_004314.mp4",
+   "streamer": "jynxzi",
+   "score": 5.59,
+   "caption": "Did Jynxzi go too far?\n\nWas he right or wrong? 👇\n\n#jynxzi",
+   "added": "2026-12-24T00:47:44Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_jynxzi_20261224_004314.mp4",
+   "bytes": 64924269,
+   "asset_updated": "2026-12-24T00:47:47Z",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "He really said that",
    "quality": 7.2,
@@ -606,22 +621,6 @@
    "bytes": 58138635,
    "asset_updated": "2026-12-21T07:07:23Z",
    "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797836855/w5k6wf2qywmg0nja4qri.mp4",
-   "campaign": "",
-   "source": ""
-  },
-  {
-   "hook": "Is zackrawrr wrong for this?",
-   "quality": 2.36,
-   "game": "Defilade",
-   "file": "clipforge_zackrawrr_20261221_024107.mp4",
-   "streamer": "zackrawrr",
-   "score": 6.15,
-   "caption": "Is zackrawrr wrong for this?\n\nBe honest… 👇\n\n#zackrawrr",
-   "added": "2026-12-21T02:44:31Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_zackrawrr_20261221_024107.mp4",
-   "bytes": 72841037,
-   "asset_updated": "2026-12-21T02:44:34Z",
-   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797821085/ou6dgnmuugnwfua7ogpl.mp4",
    "campaign": "",
    "source": ""
   },
