@@ -1,7 +1,19 @@
 {
- "updated": "2026-12-24T00:23:22+00:00",
+ "updated": "2026-12-24T00:27:17+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "file": "clipforge_jynxzi_20261224_001908.mp4",
+   "streamer": "jynxzi",
+   "score": 0,
+   "campaign": "",
+   "caption": "Jynxzi can't believe this 😭\n\nWould you forgive him? 👇\n\n#gta6 #gtavi #viral #jynxzi",
+   "source": "",
+   "added": "2026-12-24T00:23:22Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_jynxzi_20261224_001908.mp4",
+   "bytes": 53845600,
+   "asset_updated": "2026-12-24T00:23:24Z"
+  },
   {
    "hook": "Das hat keiner kommen sehen",
    "quality": 2.58,
@@ -431,22 +443,6 @@
    "bytes": 51450057,
    "asset_updated": "2026-12-22T22:27:27Z",
    "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797978456/jcclvhzrthnrqs03jg0p.mp4",
-   "campaign": "",
-   "source": ""
-  },
-  {
-   "hook": "He really said that",
-   "quality": 2.25,
-   "game": "Just Chatting",
-   "file": "clipforge_kaicenat_20261222_202523.mp4",
-   "streamer": "kaicenat",
-   "score": 5.52,
-   "caption": "He really said that – Kai Cenat\n\nTag someone who would do this\n\n#gta6 #gtavi #viral #kaicenat",
-   "added": "2026-12-22T20:27:24Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_kaicenat_20261222_202523.mp4",
-   "bytes": 36383705,
-   "asset_updated": "2026-12-22T20:27:27Z",
-   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797971256/gsufmkwburpiudmfowr9.mp4",
    "campaign": "",
    "source": ""
   },
