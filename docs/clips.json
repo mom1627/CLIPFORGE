@@ -1,7 +1,22 @@
 {
- "updated": "2026-12-24T04:18:49+00:00",
+ "updated": "2026-12-24T04:29:26+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "I can't believe he did this",
+   "quality": 4.39,
+   "game": "Just Chatting",
+   "file": "clipforge_stableronaldo_20261224_041858.mp4",
+   "streamer": "stableronaldo",
+   "score": 7.09,
+   "caption": "I can't believe he did this – StableRonaldo\n\nRate this 1-10 👇\n\n#stableronaldo",
+   "added": "2026-12-24T04:22:03Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_stableronaldo_20261224_041858.mp4",
+   "bytes": 24293016,
+   "asset_updated": "2026-12-24T04:22:04Z",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "Should StableRonaldo get banned for this?",
    "quality": 4.22,
@@ -266,22 +281,6 @@
    "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_39daph_20261223_092754.mp4",
    "bytes": 36304784,
    "asset_updated": "2026-12-23T09:30:46Z",
-   "campaign": "",
-   "source": ""
-  },
-  {
-   "hook": "Did Daph go too far?",
-   "quality": 2.51,
-   "game": "Two Point Hospital",
-   "file": "clipforge_39daph_20261223_075237.mp4",
-   "streamer": "39daph",
-   "score": 6.23,
-   "caption": "Did Daph go too far?\n\nWas he right or wrong? 👇\n\n#39daph",
-   "added": "2026-12-23T07:55:09Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_39daph_20261223_075237.mp4",
-   "bytes": 41287643,
-   "asset_updated": "2026-12-23T07:55:12Z",
-   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1798012521/huozuhc4cyzmirxaootd.mp4",
    "campaign": "",
    "source": ""
   },
