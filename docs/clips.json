@@ -1,7 +1,22 @@
 {
- "updated": "2026-12-24T04:43:06+00:00",
+ "updated": "2026-12-24T05:43:07+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "Kelo was NOT ready",
+   "quality": 5.22,
+   "game": "IRL",
+   "file": "clipforge_kelo_20261224_053028.mp4",
+   "streamer": "kelo",
+   "score": 5.94,
+   "caption": "Kelo was NOT ready\n\nRate this 1-10 👇\n\n#kelo",
+   "added": "2026-12-24T05:35:16Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_kelo_20261224_053028.mp4",
+   "bytes": 35672686,
+   "asset_updated": "2026-12-24T05:35:18Z",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "This escalated fast",
    "quality": 4.02,
@@ -209,21 +224,6 @@
    "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_eliasn97_20261223_141013.mp4",
    "bytes": 43005748,
    "asset_updated": "2026-12-23T14:15:36Z",
-   "campaign": "",
-   "source": ""
-  },
-  {
-   "hook": "Eli hat es übertrieben",
-   "quality": 2.55,
-   "game": "Special Events",
-   "file": "clipforge_eliasn97_20261223_135855.mp4",
-   "streamer": "eliasn97",
-   "score": 9.93,
-   "caption": "Eli hat es übertrieben\n\nWas he right or wrong? 👇\n\n#eliasn97",
-   "added": "2026-12-23T14:02:36Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_eliasn97_20261223_135855.mp4",
-   "bytes": 5736249,
-   "asset_updated": "2026-12-23T14:02:37Z",
    "campaign": "",
    "source": ""
   },
