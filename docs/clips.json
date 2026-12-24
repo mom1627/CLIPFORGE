@@ -1,7 +1,22 @@
 {
- "updated": "2026-12-24T00:32:07+00:00",
+ "updated": "2026-12-24T00:43:12+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "He really said that",
+   "quality": 7.2,
+   "game": "Chess",
+   "file": "clipforge_jynxzi_20261224_003218.mp4",
+   "streamer": "jynxzi",
+   "score": 6.35,
+   "caption": "He really said that – Jynxzi\n\nType 🔥 if you saw it coming\n\n#jynxzi",
+   "added": "2026-12-24T00:37:15Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_jynxzi_20261224_003218.mp4",
+   "bytes": 69871632,
+   "asset_updated": "2026-12-24T00:37:32Z",
+   "campaign": "",
+   "source": ""
+  },
   {
    "file": "clipforge_jynxzi_20261224_001908.mp4",
    "streamer": "jynxzi",
@@ -44,21 +59,6 @@
    "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_trymacs_20261223_192306.mp4",
    "bytes": 63710777,
    "asset_updated": "2026-12-23T19:26:41Z",
-   "campaign": "",
-   "source": ""
-  },
-  {
-   "hook": "Warte bis zum Ende",
-   "quality": 2.29,
-   "game": "Special Events",
-   "file": "clipforge_eliasn97_20261223_174840.mp4",
-   "streamer": "eliasn97",
-   "score": 7.0,
-   "caption": "Warte bis zum Ende – Eli\n\nTag someone who would do this\n\n#eliasn97",
-   "added": "2026-12-23T17:53:42Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_eliasn97_20261223_174840.mp4",
-   "bytes": 44640218,
-   "asset_updated": "2026-12-23T17:53:45Z",
    "campaign": "",
    "source": ""
   },
