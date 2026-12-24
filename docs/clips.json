@@ -1,7 +1,22 @@
 {
- "updated": "2026-12-24T04:05:38+00:00",
+ "updated": "2026-12-24T04:18:49+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "Should StableRonaldo get banned for this?",
+   "quality": 4.22,
+   "game": "Just Chatting",
+   "file": "clipforge_stableronaldo_20261224_040832.mp4",
+   "streamer": "stableronaldo",
+   "score": 5.5,
+   "caption": "Should StableRonaldo get banned for this?\n\nRate this 1-10 👇\n\n#stableronaldo",
+   "added": "2026-12-24T04:11:42Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_stableronaldo_20261224_040832.mp4",
+   "bytes": 27232146,
+   "asset_updated": "2026-12-24T04:11:44Z",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "StableRonaldo was NOT ready",
    "quality": 5.21,
@@ -587,22 +602,6 @@
    "bytes": 30804883,
    "asset_updated": "2026-12-22T02:09:16Z",
    "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797905367/yrj7duij8ghdmqgbho3p.mp4",
-   "campaign": "",
-   "source": ""
-  },
-  {
-   "hook": "The ending is insane",
-   "quality": 2.46,
-   "game": "Grand Theft Auto VI",
-   "file": "clipforge_peter_20261221_131516.mp4",
-   "streamer": "peter",
-   "score": 6.34,
-   "caption": "The ending is insane – Peter\n\nRate this 1-10 👇\n\n#peter",
-   "added": "2026-12-21T13:18:17Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_peter_20261221_131516.mp4",
-   "bytes": 63354419,
-   "asset_updated": "2026-12-21T13:18:21Z",
-   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797859113/vj6zwmbfwlataaxwgdmg.mp4",
    "campaign": "",
    "source": ""
   },
