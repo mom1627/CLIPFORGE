@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T14:30:45+00:00",
+ "updated": "2026-12-25T16:22:43+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
   {
@@ -29,6 +29,21 @@
    "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_trymacs_20261225_140601.mp4",
    "bytes": 102593427,
    "asset_updated": "2026-12-25T14:09:47Z",
+   "campaign": "",
+   "source": ""
+  },
+  {
+   "hook": "Der Chat konnte es nicht glauben",
+   "quality": 2.49,
+   "game": "SCRAPSCRAP",
+   "file": "clipforge_trymacs_20261225_135045.mp4",
+   "streamer": "trymacs",
+   "score": 7.56,
+   "caption": "Der Chat konnte es nicht glauben – Trymacs\n\nBe honest… 👇\n\n#trymacs",
+   "added": "2026-12-25T13:54:28Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_trymacs_20261225_135045.mp4",
+   "bytes": 107883975,
+   "asset_updated": "2026-12-25T13:54:34Z",
    "campaign": "",
    "source": ""
   },
@@ -590,22 +605,6 @@
    "bytes": 9142084,
    "asset_updated": "2026-12-22T17:52:32Z",
    "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797961960/pzu0dkbxotx5ihnixnai.mp4",
-   "campaign": "",
-   "source": ""
-  },
-  {
-   "hook": "Das ging komplett schief",
-   "quality": 3.28,
-   "game": "Just Chatting",
-   "file": "clipforge_eliasn97_20261222_145451.mp4",
-   "streamer": "eliasn97",
-   "score": 5.68,
-   "caption": "Das ging komplett schief – Eli\n\nWas he right or wrong? 👇\n\n#eliasn97",
-   "added": "2026-12-22T14:57:16Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_eliasn97_20261222_145451.mp4",
-   "bytes": 21113234,
-   "asset_updated": "2026-12-22T14:57:18Z",
-   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797951446/g8ulsusfxdr5sefbggza.mp4",
    "campaign": "",
    "source": ""
   },
