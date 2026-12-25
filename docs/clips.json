@@ -1,7 +1,22 @@
 {
- "updated": "2026-12-25T19:06:35+00:00",
+ "updated": "2026-12-25T19:20:47+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "Eli hat es übertrieben",
+   "quality": 2.25,
+   "game": "Just Chatting",
+   "file": "clipforge_eliasn97_20261225_190637.mp4",
+   "streamer": "eliasn97",
+   "score": 5.53,
+   "caption": "Eli hat es übertrieben\n\nWas he right or wrong? 👇\n\n#eliasn97",
+   "added": "2026-12-25T19:09:38Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_eliasn97_20261225_190637.mp4",
+   "bytes": 25446648,
+   "asset_updated": "2026-12-25T19:09:42Z",
+   "campaign": "",
+   "source": ""
+  },
   {
    "file": "clipforge_eliasn97_20261225_184630.mp4",
    "streamer": "eliasn97",
@@ -588,22 +603,6 @@
    "bytes": 37485163,
    "asset_updated": "2026-12-22T20:25:05Z",
    "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797971114/ak1tgllfvewusvsovhyp.mp4",
-   "campaign": "",
-   "source": ""
-  },
-  {
-   "hook": "Diese Reaktion von Eli",
-   "quality": 4.31,
-   "game": "Special Events",
-   "file": "clipforge_eliasn97_20261222_190322.mp4",
-   "streamer": "eliasn97",
-   "score": 5.64,
-   "caption": "Diese Reaktion von Eli\n\nBe honest… 👇\n\n#eliasn97",
-   "added": "2026-12-22T19:08:05Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_eliasn97_20261222_190322.mp4",
-   "bytes": 75195244,
-   "asset_updated": "2026-12-22T19:08:12Z",
-   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797966505/xbx3e6x56i5atrhtnjdv.mp4",
    "campaign": "",
    "source": ""
   },
