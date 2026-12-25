@@ -1,7 +1,18 @@
 {
- "updated": "2026-12-25T01:31:38+00:00",
+ "updated": "2026-12-25T02:18:15+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "file": "clipforge_kaicenat_20261224_214333.mp4",
+   "streamer": "kaicenat",
+   "score": 0,
+   "caption": "Kai Cenat can't believe this 😭\n\nWas he right or wrong? 👇\n\n#gta6 #gtavi #viral #kaicenat",
+   "added": "2026-12-24T21:47:02Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_kaicenat_20261224_214333.mp4",
+   "bytes": 64049958,
+   "asset_updated": "2026-12-24T21:47:18Z",
+   "campaign": ""
+  },
   {
    "hook": "BRO, HOW MUCH PACKAGING?",
    "quality": 3.98,
@@ -594,22 +605,6 @@
    "bytes": 21113234,
    "asset_updated": "2026-12-22T14:57:18Z",
    "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797951446/g8ulsusfxdr5sefbggza.mp4",
-   "campaign": "",
-   "source": ""
-  },
-  {
-   "hook": "This changed everything",
-   "quality": 4.12,
-   "game": "Just Chatting",
-   "file": "clipforge_xqc_20261222_020610.mp4",
-   "streamer": "xqc",
-   "score": 8.85,
-   "caption": "This changed everything – xQc\n\nRate this 1-10 👇\n\n#gta6 #gtavi #viral #xqc",
-   "added": "2026-12-22T02:09:14Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_xqc_20261222_020610.mp4",
-   "bytes": 30804883,
-   "asset_updated": "2026-12-22T02:09:16Z",
-   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797905367/yrj7duij8ghdmqgbho3p.mp4",
    "campaign": "",
    "source": ""
   },
