@@ -1,7 +1,22 @@
 {
- "updated": "2026-12-25T04:32:56+00:00",
+ "updated": "2026-12-25T04:42:55+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "THE GAME NEVER ENDS",
+   "quality": 3.2,
+   "game": "Just Chatting",
+   "file": "clipforge_xqc_20261225_043305.mp4",
+   "streamer": "xqc",
+   "score": 6.55,
+   "caption": "THE GAME NEVER ENDS – xQc\n\nBe honest… 👇\n\n#xqc",
+   "added": "2026-12-25T04:35:26Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_xqc_20261225_043305.mp4",
+   "bytes": 34157830,
+   "asset_updated": "2026-12-25T04:35:28Z",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "This changed everything",
    "quality": 3.16,
@@ -271,21 +286,6 @@
    "hook": "I'M DONE ASKING",
    "quality": 4.65,
    "game": "Chess"
-  },
-  {
-   "hook": "Trymacs hat es übertrieben",
-   "quality": 3.02,
-   "game": "Just Chatting",
-   "file": "clipforge_trymacs_20261223_192306.mp4",
-   "streamer": "trymacs",
-   "score": 8.16,
-   "caption": "Trymacs hat es übertrieben\n\nTag someone who would do this\n\n#trymacs",
-   "added": "2026-12-23T19:26:37Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_trymacs_20261223_192306.mp4",
-   "bytes": 63710777,
-   "asset_updated": "2026-12-23T19:26:41Z",
-   "campaign": "",
-   "source": ""
   },
   {
    "hook": "BOAH, NICHT GESEHEN",
