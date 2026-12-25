@@ -1,7 +1,22 @@
 {
- "updated": "2026-12-25T23:19:55+00:00",
+ "updated": "2026-12-25T23:37:55+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "Das ging komplett schief",
+   "quality": 3.54,
+   "game": "Just Chatting",
+   "file": "clipforge_eliasn97_20261225_232305.mp4",
+   "streamer": "eliasn97",
+   "score": 5.73,
+   "caption": "Das ging komplett schief – Eli\n\nWas he right or wrong? 👇\n\n#eliasn97",
+   "added": "2026-12-25T23:26:54Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_eliasn97_20261225_232305.mp4",
+   "bytes": 33230932,
+   "asset_updated": "2026-12-25T23:26:56Z",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "Das ist komplett eskaliert",
    "quality": 4.87,
@@ -239,21 +254,6 @@
    "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_trymacs_20261224_131245.mp4",
    "bytes": 130504612,
    "asset_updated": "2026-12-24T13:17:09Z",
-   "campaign": "",
-   "source": ""
-  },
-  {
-   "hook": "Nobody saw this coming",
-   "quality": 3.24,
-   "game": "Just Chatting",
-   "file": "clipforge_kelo_20261224_065253.mp4",
-   "streamer": "kelo",
-   "score": 5.74,
-   "caption": "Nobody saw this coming – Kelo\n\nWould you forgive him? 👇\n\n#kelo",
-   "added": "2026-12-24T06:55:29Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_kelo_20261224_065253.mp4",
-   "bytes": 16025394,
-   "asset_updated": "2026-12-24T06:55:42Z",
    "campaign": "",
    "source": ""
   },
