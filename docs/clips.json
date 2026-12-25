@@ -1,7 +1,19 @@
 {
- "updated": "2026-12-25T18:51:53+00:00",
+ "updated": "2026-12-25T18:58:49+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "file": "clipforge_eliasn97_20261225_184630.mp4",
+   "streamer": "eliasn97",
+   "score": 0,
+   "campaign": "",
+   "caption": "Eli can't believe this 😭\n\nBe honest… 👇\n\n#gta6 #gtavi #viral #eliasn97",
+   "source": "",
+   "added": "2026-12-25T18:49:31Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_eliasn97_20261225_184630.mp4",
+   "bytes": 25085797,
+   "asset_updated": "2026-12-25T18:49:32Z"
+  },
   {
    "hook": "Das hat keiner kommen sehen",
    "quality": 2.71,
@@ -14,21 +26,6 @@
    "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_eliasn97_20261225_183114.mp4",
    "bytes": 39062771,
    "asset_updated": "2026-12-25T18:35:07Z",
-   "campaign": "",
-   "source": ""
-  },
-  {
-   "hook": "Das ging komplett schief",
-   "quality": 2.68,
-   "game": "Just Chatting",
-   "file": "clipforge_eliasn97_20261225_181211.mp4",
-   "streamer": "eliasn97",
-   "score": 14.02,
-   "caption": "Das ging komplett schief – Eli\n\nWas he right or wrong? 👇\n\n#gta6 #gtavi #viral #eliasn97",
-   "added": "2026-12-25T18:16:17Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_eliasn97_20261225_181211.mp4",
-   "bytes": 42833047,
-   "asset_updated": "2026-12-25T18:16:31Z",
    "campaign": "",
    "source": ""
   },
