@@ -1,7 +1,22 @@
 {
- "updated": "2026-12-25T21:38:37+00:00",
+ "updated": "2026-12-25T21:53:16+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "This went way too far",
+   "quality": 4.83,
+   "game": "Just Chatting",
+   "file": "clipforge_stableronaldo_20261225_213849.mp4",
+   "streamer": "stableronaldo",
+   "score": 6.72,
+   "caption": "This went way too far – StableRonaldo\n\nTag someone who would do this\n\n#stableronaldo",
+   "added": "2026-12-25T21:42:02Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_stableronaldo_20261225_213849.mp4",
+   "bytes": 37108877,
+   "asset_updated": "2026-12-25T21:42:16Z",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "WHY AM I VIP?",
    "quality": 10.79,
@@ -14,21 +29,6 @@
    "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_stableronaldo_20261225_212400.mp4",
    "bytes": 38942043,
    "asset_updated": "2026-12-25T21:27:29Z",
-   "campaign": "",
-   "source": ""
-  },
-  {
-   "hook": "Eli hat es übertrieben",
-   "quality": 2.25,
-   "game": "Just Chatting",
-   "file": "clipforge_eliasn97_20261225_190637.mp4",
-   "streamer": "eliasn97",
-   "score": 5.53,
-   "caption": "Eli hat es übertrieben\n\nWas he right or wrong? 👇\n\n#eliasn97",
-   "added": "2026-12-25T19:09:38Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_eliasn97_20261225_190637.mp4",
-   "bytes": 25446648,
-   "asset_updated": "2026-12-25T19:09:42Z",
    "campaign": "",
    "source": ""
   },
