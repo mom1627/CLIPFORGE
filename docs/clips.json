@@ -1,7 +1,22 @@
 {
- "updated": "2026-12-25T18:28:13+00:00",
+ "updated": "2026-12-25T18:46:27+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "Das hat keiner kommen sehen",
+   "quality": 2.71,
+   "game": "Just Chatting",
+   "file": "clipforge_eliasn97_20261225_183114.mp4",
+   "streamer": "eliasn97",
+   "score": 5.8,
+   "caption": "Das hat keiner kommen sehen – Eli\n\nWas he right or wrong? 👇\n\n#eliasn97",
+   "added": "2026-12-25T18:35:05Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_eliasn97_20261225_183114.mp4",
+   "bytes": 39062771,
+   "asset_updated": "2026-12-25T18:35:07Z",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "Das ging komplett schief",
    "quality": 2.68,
@@ -44,21 +59,6 @@
    "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_trymacs_20261225_140601.mp4",
    "bytes": 102593427,
    "asset_updated": "2026-12-25T14:09:47Z",
-   "campaign": "",
-   "source": ""
-  },
-  {
-   "hook": "Der Chat konnte es nicht glauben",
-   "quality": 2.49,
-   "game": "SCRAPSCRAP",
-   "file": "clipforge_trymacs_20261225_135045.mp4",
-   "streamer": "trymacs",
-   "score": 7.56,
-   "caption": "Der Chat konnte es nicht glauben – Trymacs\n\nBe honest… 👇\n\n#trymacs",
-   "added": "2026-12-25T13:54:28Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_trymacs_20261225_135045.mp4",
-   "bytes": 107883975,
-   "asset_updated": "2026-12-25T13:54:34Z",
    "campaign": "",
    "source": ""
   },
