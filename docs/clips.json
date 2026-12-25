@@ -1,7 +1,22 @@
 {
- "updated": "2026-12-25T04:42:55+00:00",
+ "updated": "2026-12-25T04:56:44+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "THE WAIT IS OVER",
+   "quality": 4.74,
+   "game": "Just Chatting",
+   "file": "clipforge_xqc_20261225_044257.mp4",
+   "streamer": "xqc",
+   "score": 6.33,
+   "caption": "THE WAIT IS OVER – xQc\n\nType 🔥 if you saw it coming\n\n#xqc",
+   "added": "2026-12-25T04:45:35Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_xqc_20261225_044257.mp4",
+   "bytes": 44404127,
+   "asset_updated": "2026-12-25T04:45:55Z",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "THE GAME NEVER ENDS",
    "quality": 3.2,
@@ -577,22 +592,6 @@
    "bytes": 9142084,
    "asset_updated": "2026-12-22T17:52:32Z",
    "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797961960/pzu0dkbxotx5ihnixnai.mp4",
-   "campaign": "",
-   "source": ""
-  },
-  {
-   "hook": "Er hat es wirklich gesagt",
-   "quality": 3.05,
-   "game": "Special Events",
-   "file": "clipforge_eliasn97_20261222_174434.mp4",
-   "streamer": "eliasn97",
-   "score": 5.85,
-   "caption": "Er hat es wirklich gesagt – Eli\n\nWho's wrong here? 👇\n\n#eliasn97",
-   "added": "2026-12-22T17:48:45Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_eliasn97_20261222_174434.mp4",
-   "bytes": 37301537,
-   "asset_updated": "2026-12-22T17:48:47Z",
-   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797961737/kaygrlmohbeqdte4sauo.mp4",
    "campaign": "",
    "source": ""
   },
