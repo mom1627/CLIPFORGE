@@ -1,7 +1,22 @@
 {
- "updated": "2026-12-25T02:34:44+00:00",
+ "updated": "2026-12-25T04:32:56+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "This changed everything",
+   "quality": 3.16,
+   "game": "Just Chatting",
+   "file": "clipforge_xqc_20261225_042227.mp4",
+   "streamer": "xqc",
+   "score": 6.68,
+   "caption": "This changed everything – xQc\n\nRate this 1-10 👇\n\n#xqc",
+   "added": "2026-12-25T04:25:00Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_xqc_20261225_042227.mp4",
+   "bytes": 42349135,
+   "asset_updated": "2026-12-25T04:25:16Z",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "This is why we watch StableRonaldo",
    "quality": 3.53,
@@ -269,21 +284,6 @@
    "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_trymacs_20261223_192306.mp4",
    "bytes": 63710777,
    "asset_updated": "2026-12-23T19:26:41Z",
-   "campaign": "",
-   "source": ""
-  },
-  {
-   "hook": "Warte bis zum Ende",
-   "quality": 3.0,
-   "game": "Special Events",
-   "file": "clipforge_eliasn97_20261223_153521.mp4",
-   "streamer": "eliasn97",
-   "score": 6.4,
-   "caption": "Warte bis zum Ende – Eli\n\nTag someone who would do this\n\n#eliasn97",
-   "added": "2026-12-23T15:40:19Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_eliasn97_20261223_153521.mp4",
-   "bytes": 32621407,
-   "asset_updated": "2026-12-23T15:40:20Z",
    "campaign": "",
    "source": ""
   },
