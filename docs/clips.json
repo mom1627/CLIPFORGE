@@ -1,7 +1,22 @@
 {
- "updated": "2026-12-26T18:25:48+00:00",
+ "updated": "2026-12-26T18:49:05+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "I THINK AM I CRAZY?",
+   "quality": 4.51,
+   "game": "Escape from Tarkov",
+   "file": "clipforge_shroud_20261226_183421.mp4",
+   "streamer": "shroud",
+   "score": 6.79,
+   "caption": "I THINK AM I CRAZY? – shroud\n\nWas he right or wrong? 👇\n\n#shroud",
+   "added": "2026-12-26T18:39:01Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_shroud_20261226_183421.mp4",
+   "bytes": 76884678,
+   "asset_updated": "2026-12-26T18:39:03Z",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "WAIT, I SEE ALL FOUR",
    "quality": 3.36,
@@ -582,21 +597,6 @@
    "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_eliasn97_20261223_150703.mp4",
    "bytes": 69517349,
    "asset_updated": "2026-12-23T15:13:11Z",
-   "campaign": "",
-   "source": ""
-  },
-  {
-   "hook": "Wie kann das passieren",
-   "quality": 7.28,
-   "game": "Special Events",
-   "file": "clipforge_eliasn97_20261223_141013.mp4",
-   "streamer": "eliasn97",
-   "score": 5.74,
-   "caption": "Wie kann das passieren – Eli\n\nBe honest… 👇\n\n#eliasn97",
-   "added": "2026-12-23T14:15:34Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_eliasn97_20261223_141013.mp4",
-   "bytes": 43005748,
-   "asset_updated": "2026-12-23T14:15:36Z",
    "campaign": "",
    "source": ""
   },
