@@ -1,7 +1,22 @@
 {
- "updated": "2026-12-26T07:57:09+00:00",
+ "updated": "2026-12-26T08:08:04+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "Daph was NOT ready",
+   "quality": 5.64,
+   "game": "Art",
+   "file": "clipforge_39daph_20261226_075711.mp4",
+   "streamer": "39daph",
+   "score": 5.8,
+   "caption": "Daph was NOT ready\n\nBe honest… 👇\n\n#39daph",
+   "added": "2026-12-26T08:00:22Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_39daph_20261226_075711.mp4",
+   "bytes": 35571600,
+   "asset_updated": "2026-12-26T08:00:23Z",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "Should Daph get banned for this?",
    "quality": 4.59,
@@ -207,18 +222,6 @@
    "bytes": 46964521,
    "asset_updated": "2026-12-25T08:52:14Z",
    "campaign": ""
-  },
-  {
-   "file": "clipforge_39daph_20261225_082916.mp4",
-   "streamer": "39daph",
-   "score": 0,
-   "campaign": "",
-   "caption": "Daph can't believe this 😭\n\nWould you forgive him? 👇\n\n#39daph",
-   "source": "",
-   "added": "2026-12-25T08:33:34Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_39daph_20261225_082916.mp4",
-   "bytes": 61421602,
-   "asset_updated": "2026-12-25T08:33:36Z"
   },
   {
    "hook": "THE WAIT IS OVER",
