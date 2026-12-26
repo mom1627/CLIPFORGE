@@ -1,7 +1,22 @@
 {
- "updated": "2026-12-26T21:14:55+00:00",
+ "updated": "2026-12-26T21:28:31+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "Did he really mean that?",
+   "quality": 3.8,
+   "game": "Escape from Tarkov",
+   "file": "clipforge_shroud_20261226_211457.mp4",
+   "streamer": "shroud",
+   "score": 7.29,
+   "caption": "Did he really mean that? – shroud\n\nBe honest… 👇\n\n#shroud",
+   "added": "2026-12-26T21:18:26Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_shroud_20261226_211457.mp4",
+   "bytes": 32893382,
+   "asset_updated": "2026-12-26T21:18:39Z",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "Should shroud get banned for this?",
    "quality": 4.85,
@@ -59,21 +74,6 @@
    "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_shroud_20261226_200157.mp4",
    "bytes": 64566766,
    "asset_updated": "2026-12-26T20:06:42Z",
-   "campaign": "",
-   "source": ""
-  },
-  {
-   "hook": "shroud was NOT ready",
-   "quality": 2.88,
-   "game": "Escape from Tarkov",
-   "file": "clipforge_shroud_20261226_190039.mp4",
-   "streamer": "shroud",
-   "score": 5.85,
-   "caption": "shroud was NOT ready\n\nWas he right or wrong? 👇\n\n#shroud",
-   "added": "2026-12-26T19:05:11Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_shroud_20261226_190039.mp4",
-   "bytes": 91825148,
-   "asset_updated": "2026-12-26T19:05:15Z",
    "campaign": "",
    "source": ""
   },
