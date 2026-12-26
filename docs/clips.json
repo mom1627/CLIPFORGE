@@ -1,7 +1,22 @@
 {
- "updated": "2026-12-26T20:31:48+00:00",
+ "updated": "2026-12-26T20:46:57+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "Watch till the end",
+   "quality": 3.15,
+   "game": "Escape from Tarkov",
+   "file": "clipforge_shroud_20261226_203151.mp4",
+   "streamer": "shroud",
+   "score": 6.74,
+   "caption": "Watch till the end – shroud\n\nWho's wrong here? 👇\n\n#shroud",
+   "added": "2026-12-26T20:36:40Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_shroud_20261226_203151.mp4",
+   "bytes": 80010893,
+   "asset_updated": "2026-12-26T20:36:44Z",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "Did shroud go too far?",
    "quality": 4.23,
@@ -104,21 +119,6 @@
    "bytes": 38959115,
    "asset_updated": "2026-12-26T10:03:24Z",
    "campaign": "",
-   "source": ""
-  },
-  {
-   "file": "clipforge_39daph_20261226_082423.mp4",
-   "streamer": "39daph",
-   "score": 9.74,
-   "caption": "Daph actually did this\n\nRate this 1-10 👇\n\n#39daph",
-   "added": "2026-12-26T08:27:29Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_39daph_20261226_082423.mp4",
-   "bytes": 50048091,
-   "asset_updated": "2026-12-26T08:27:43Z",
-   "campaign": "",
-   "hook": "Daph actually did this",
-   "quality": 2.43,
-   "game": "Art",
    "source": ""
   },
   {
