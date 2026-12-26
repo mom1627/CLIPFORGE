@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T01:26:10+00:00",
+ "updated": "2026-12-26T01:57:49+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
   {
@@ -162,6 +162,18 @@
    "bytes": 46964521,
    "asset_updated": "2026-12-25T08:52:14Z",
    "campaign": ""
+  },
+  {
+   "file": "clipforge_39daph_20261225_082916.mp4",
+   "streamer": "39daph",
+   "score": 0,
+   "campaign": "",
+   "caption": "Daph can't believe this 😭\n\nWould you forgive him? 👇\n\n#gta6 #gtavi #viral #39daph",
+   "source": "",
+   "added": "2026-12-25T08:33:34Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_39daph_20261225_082916.mp4",
+   "bytes": 61421602,
+   "asset_updated": "2026-12-25T08:33:36Z"
   },
   {
    "hook": "THE WAIT IS OVER",
@@ -580,22 +592,6 @@
    "bytes": 16681083,
    "asset_updated": "2026-12-23T02:42:02Z",
    "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797993732/z0w2izokf6dli10isfg5.mp4",
-   "campaign": "",
-   "source": ""
-  },
-  {
-   "hook": "Niemand hat damit gerechnet",
-   "quality": 3.62,
-   "game": "Special Events",
-   "file": "clipforge_eliasn97_20261223_015002.mp4",
-   "streamer": "eliasn97",
-   "score": 5.67,
-   "caption": "Niemand hat damit gerechnet – Eli\n\nType 🔥 if you saw it coming\n\n#gta6 #gtavi #viral #eliasn97",
-   "added": "2026-12-23T01:53:25Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_eliasn97_20261223_015002.mp4",
-   "bytes": 75496984,
-   "asset_updated": "2026-12-23T01:53:28Z",
-   "preview": "https://res.cloudinary.com/rmvh23xt/video/upload/v1797990820/bcpdc3y3sj6qbb325gxj.mp4",
    "campaign": "",
    "source": ""
   },
