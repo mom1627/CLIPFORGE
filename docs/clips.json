@@ -1,7 +1,19 @@
 {
- "updated": "2026-12-26T13:35:48+00:00",
+ "updated": "2026-12-26T13:46:14+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "file": "clipforge_39daph_20261226_133419.mp4",
+   "streamer": "39daph",
+   "score": 0,
+   "campaign": "",
+   "caption": "Daph can't believe this 😭\n\nWould you forgive him? 👇\n\n#gta6 #gtavi #viral #39daph",
+   "source": "",
+   "added": "2026-12-26T13:37:59Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_39daph_20261226_133419.mp4",
+   "bytes": 30688665,
+   "asset_updated": "2026-12-26T13:38:14Z"
+  },
   {
    "hook": "Did Daph go too far?",
    "quality": 3.23,
@@ -583,21 +595,6 @@
    "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_eliasn97_20261223_135115.mp4",
    "bytes": 49770680,
    "asset_updated": "2026-12-23T13:56:53Z",
-   "campaign": "",
-   "source": ""
-  },
-  {
-   "hook": "WHAT THE HELL?",
-   "quality": 4.22,
-   "game": "Grand Theft Auto VI",
-   "file": "clipforge_peter_20261223_125317.mp4",
-   "streamer": "peter",
-   "score": 6.71,
-   "caption": "WHAT THE HELL? – Peter\n\nWould you forgive him? 👇\n\n#gta6 #gtavi #viral #peter",
-   "added": "2026-12-23T12:56:29Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_peter_20261223_125317.mp4",
-   "bytes": 90288355,
-   "asset_updated": "2026-12-23T12:56:33Z",
    "campaign": "",
    "source": ""
   },
