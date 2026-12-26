@@ -1,7 +1,22 @@
 {
- "updated": "2026-12-26T21:01:16+00:00",
+ "updated": "2026-12-26T21:14:55+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "Should shroud get banned for this?",
+   "quality": 4.85,
+   "game": "Escape from Tarkov",
+   "file": "clipforge_shroud_20261226_210118.mp4",
+   "streamer": "shroud",
+   "score": 11.1,
+   "caption": "Should shroud get banned for this?\n\nWas he right or wrong? 👇\n\n#shroud",
+   "added": "2026-12-26T21:04:34Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_shroud_20261226_210118.mp4",
+   "bytes": 24912845,
+   "asset_updated": "2026-12-26T21:04:54Z",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "Watch till the end",
    "quality": 3.15,
@@ -178,21 +193,6 @@
    "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_39daph_20261226_073432.mp4",
    "bytes": 36144919,
    "asset_updated": "2026-12-26T07:37:47Z",
-   "campaign": "",
-   "source": ""
-  },
-  {
-   "hook": "Did summit1g go too far?",
-   "quality": 2.77,
-   "game": "Just Chatting",
-   "file": "clipforge_summit1g_20261226_045526.mp4",
-   "streamer": "summit1g",
-   "score": 7.23,
-   "caption": "Did summit1g go too far?\n\nTag someone who would do this\n\n#summit1g",
-   "added": "2026-12-26T04:58:07Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_summit1g_20261226_045526.mp4",
-   "bytes": 75686001,
-   "asset_updated": "2026-12-26T04:58:10Z",
    "campaign": "",
    "source": ""
   },
