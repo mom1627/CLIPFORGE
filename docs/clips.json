@@ -1,7 +1,22 @@
 {
- "updated": "2026-12-26T20:16:49+00:00",
+ "updated": "2026-12-26T20:31:48+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "Did shroud go too far?",
+   "quality": 4.23,
+   "game": "Escape from Tarkov",
+   "file": "clipforge_shroud_20261226_201700.mp4",
+   "streamer": "shroud",
+   "score": 5.97,
+   "caption": "Did shroud go too far?\n\nWould you forgive him? 👇\n\n#shroud",
+   "added": "2026-12-26T20:21:27Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_shroud_20261226_201700.mp4",
+   "bytes": 65122593,
+   "asset_updated": "2026-12-26T20:21:41Z",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "shroud actually did this",
    "quality": 3.95,
@@ -61,20 +76,6 @@
    "asset_updated": "2026-12-26T18:15:34Z",
    "campaign": "",
    "source": ""
-  },
-  {
-   "file": "clipforge_39daph_20261226_133419.mp4",
-   "streamer": "39daph",
-   "score": 6.68,
-   "campaign": "",
-   "caption": "Watch till the end – Daph\n\nType 🔥 if you saw it coming\n\n#39daph",
-   "source": "",
-   "added": "2026-12-26T13:37:59Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_39daph_20261226_133419.mp4",
-   "bytes": 30688665,
-   "asset_updated": "2026-12-26T13:38:14Z",
-   "hook": "Watch till the end",
-   "quality": 2.41
   },
   {
    "hook": "Did Daph go too far?",
