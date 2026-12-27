@@ -1,7 +1,22 @@
 {
- "updated": "2026-12-27T13:49:40+00:00",
+ "updated": "2026-12-27T14:03:44+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "Diese Reaktion von Trymacs",
+   "quality": 2.4,
+   "game": "SCRAPSCRAP",
+   "file": "clipforge_trymacs_20261227_134942.mp4",
+   "streamer": "trymacs",
+   "score": 5.51,
+   "caption": "Diese Reaktion von Trymacs\n\nWho's wrong here? 👇\n\n#trymacs",
+   "added": "2026-12-27T13:53:37Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_trymacs_20261227_134942.mp4",
+   "bytes": 72849518,
+   "asset_updated": "2026-12-27T13:53:40Z",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "Niemand hat damit gerechnet",
    "quality": 4.27,
@@ -673,21 +688,6 @@
    "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_kelo_20261224_054318.mp4",
    "bytes": 54736045,
    "asset_updated": "2026-12-24T05:48:58Z",
-   "campaign": "",
-   "source": ""
-  },
-  {
-   "hook": "Kelo was NOT ready",
-   "quality": 5.22,
-   "game": "IRL",
-   "file": "clipforge_kelo_20261224_053028.mp4",
-   "streamer": "kelo",
-   "score": 5.94,
-   "caption": "Kelo was NOT ready\n\nRate this 1-10 👇\n\n#kelo",
-   "added": "2026-12-24T05:35:16Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_kelo_20261224_053028.mp4",
-   "bytes": 35672686,
-   "asset_updated": "2026-12-24T05:35:18Z",
    "campaign": "",
    "source": ""
   },
