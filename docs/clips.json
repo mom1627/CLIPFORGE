@@ -1,7 +1,22 @@
 {
- "updated": "2026-12-27T04:45:56+00:00",
+ "updated": "2026-12-27T05:05:58+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "Why did nobody stop him?",
+   "quality": 2.51,
+   "game": "Fortnite",
+   "file": "clipforge_lacy_20261227_045242.mp4",
+   "streamer": "lacy",
+   "score": 5.68,
+   "caption": "Why did nobody stop him? – Lacy\n\nWould you forgive him? 👇\n\n#lacy",
+   "added": "2026-12-27T04:56:28Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_lacy_20261227_045242.mp4",
+   "bytes": 93782196,
+   "asset_updated": "2026-12-27T04:56:42Z",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "Nobody saw this coming",
    "quality": 2.37,
