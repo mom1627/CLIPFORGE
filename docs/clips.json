@@ -1,7 +1,22 @@
 {
- "updated": "2026-12-27T13:34:42+00:00",
+ "updated": "2026-12-27T13:49:40+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "Niemand hat damit gerechnet",
+   "quality": 4.27,
+   "game": "SCRAPSCRAP",
+   "file": "clipforge_trymacs_20261227_133453.mp4",
+   "streamer": "trymacs",
+   "score": 6.11,
+   "caption": "Niemand hat damit gerechnet – Trymacs\n\nWho's wrong here? 👇\n\n#trymacs",
+   "added": "2026-12-27T13:39:28Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_trymacs_20261227_133453.mp4",
+   "bytes": 103946782,
+   "asset_updated": "2026-12-27T13:39:31Z",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "Damit hat Trymacs alles zerstört",
    "quality": 2.87,
@@ -673,21 +688,6 @@
    "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_kelo_20261224_053028.mp4",
    "bytes": 35672686,
    "asset_updated": "2026-12-24T05:35:18Z",
-   "campaign": "",
-   "source": ""
-  },
-  {
-   "hook": "This escalated fast",
-   "quality": 4.02,
-   "game": "Just Chatting",
-   "file": "clipforge_stableronaldo_20261224_043226.mp4",
-   "streamer": "stableronaldo",
-   "score": 6.15,
-   "caption": "This escalated fast – StableRonaldo\n\nWho's wrong here? 👇\n\n#stableronaldo",
-   "added": "2026-12-24T04:35:40Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_stableronaldo_20261224_043226.mp4",
-   "bytes": 30662693,
-   "asset_updated": "2026-12-24T04:35:42Z",
    "campaign": "",
    "source": ""
   },
