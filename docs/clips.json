@@ -1,7 +1,22 @@
 {
- "updated": "2026-12-27T16:38:31+00:00",
+ "updated": "2026-12-27T16:55:06+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "Warte bis zum Ende",
+   "quality": 2.3,
+   "game": "Can 'Em All",
+   "file": "clipforge_trymacs_20261227_164119.mp4",
+   "streamer": "trymacs",
+   "score": 5.93,
+   "caption": "Warte bis zum Ende – Trymacs\n\nBe honest… 👇\n\n#trymacs",
+   "added": "2026-12-27T16:45:25Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_trymacs_20261227_164119.mp4",
+   "bytes": 111384230,
+   "asset_updated": "2026-12-27T16:45:41Z",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "Das hat keiner kommen sehen",
    "quality": 2.35,
@@ -673,21 +688,6 @@
    "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_kaicenat_20261224_195356.mp4",
    "bytes": 86463621,
    "asset_updated": "2026-12-24T19:57:47Z",
-   "campaign": "",
-   "source": ""
-  },
-  {
-   "hook": "Diese Reaktion von Trymacs",
-   "quality": 3.81,
-   "game": "Fortnite",
-   "file": "clipforge_trymacs_20261224_131245.mp4",
-   "streamer": "trymacs",
-   "score": 6.17,
-   "caption": "Diese Reaktion von Trymacs\n\nWho's wrong here? 👇\n\n#trymacs",
-   "added": "2026-12-24T13:17:05Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_trymacs_20261224_131245.mp4",
-   "bytes": 130504612,
-   "asset_updated": "2026-12-24T13:17:09Z",
    "campaign": "",
    "source": ""
   },
