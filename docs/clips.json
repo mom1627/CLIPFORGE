@@ -1,7 +1,22 @@
 {
- "updated": "2026-12-27T18:54:27+00:00",
+ "updated": "2026-12-27T19:09:38+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "Was this planned?",
+   "quality": 4.86,
+   "game": "Just Chatting",
+   "file": "clipforge_lacy_20261227_185700.mp4",
+   "streamer": "lacy",
+   "score": 5.8,
+   "caption": "Was this planned? – Lacy\n\nWho's wrong here? 👇\n\n#lacy",
+   "added": "2026-12-27T19:00:19Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_lacy_20261227_185700.mp4",
+   "bytes": 52909562,
+   "asset_updated": "2026-12-27T19:00:21Z",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "Should Lacy get banned for this?",
    "quality": 2.62,
