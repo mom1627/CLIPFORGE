@@ -1,7 +1,22 @@
 {
- "updated": "2026-12-27T01:50:15+00:00",
+ "updated": "2026-12-27T01:59:45+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "xQc just ruined everything",
+   "quality": 3.58,
+   "game": "Just Chatting",
+   "file": "clipforge_xqc_20261227_015023.mp4",
+   "streamer": "xqc",
+   "score": 6.27,
+   "caption": "xQc just ruined everything\n\nBe honest… 👇\n\n#xqc",
+   "added": "2026-12-27T01:52:52Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_xqc_20261227_015023.mp4",
+   "bytes": 61025755,
+   "asset_updated": "2026-12-27T01:52:54Z",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "xQc was NOT ready",
    "quality": 4.19,
@@ -59,21 +74,6 @@
    "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_shroud_20261226_210118.mp4",
    "bytes": 24912845,
    "asset_updated": "2026-12-26T21:04:54Z",
-   "campaign": "",
-   "source": ""
-  },
-  {
-   "hook": "Watch till the end",
-   "quality": 3.15,
-   "game": "Escape from Tarkov",
-   "file": "clipforge_shroud_20261226_203151.mp4",
-   "streamer": "shroud",
-   "score": 6.74,
-   "caption": "Watch till the end – shroud\n\nWho's wrong here? 👇\n\n#shroud",
-   "added": "2026-12-26T20:36:40Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_shroud_20261226_203151.mp4",
-   "bytes": 80010893,
-   "asset_updated": "2026-12-26T20:36:44Z",
    "campaign": "",
    "source": ""
   },
