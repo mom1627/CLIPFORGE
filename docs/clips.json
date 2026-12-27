@@ -1,7 +1,22 @@
 {
- "updated": "2026-12-27T14:03:44+00:00",
+ "updated": "2026-12-27T14:18:09+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "BOAH, UNSER TURM",
+   "quality": 3.11,
+   "game": "SCRAPSCRAP",
+   "file": "clipforge_trymacs_20261227_140346.mp4",
+   "streamer": "trymacs",
+   "score": 5.88,
+   "caption": "BOAH, UNSER TURM – Trymacs\n\nBe honest… 👇\n\n#trymacs",
+   "added": "2026-12-27T14:08:03Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_trymacs_20261227_140346.mp4",
+   "bytes": 91595709,
+   "asset_updated": "2026-12-27T14:08:06Z",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "Diese Reaktion von Trymacs",
    "quality": 2.4,
@@ -673,21 +688,6 @@
    "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_summit1g_20261224_061259.mp4",
    "bytes": 53227853,
    "asset_updated": "2026-12-24T06:16:02Z",
-   "campaign": "",
-   "source": ""
-  },
-  {
-   "hook": "Did Kelo go too far?",
-   "quality": 5.06,
-   "game": "IRL",
-   "file": "clipforge_kelo_20261224_054318.mp4",
-   "streamer": "kelo",
-   "score": 8.6,
-   "caption": "Did Kelo go too far?\n\nRate this 1-10 👇\n\n#kelo",
-   "added": "2026-12-24T05:48:42Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_kelo_20261224_054318.mp4",
-   "bytes": 54736045,
-   "asset_updated": "2026-12-24T05:48:58Z",
    "campaign": "",
    "source": ""
   },
