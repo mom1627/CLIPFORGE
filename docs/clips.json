@@ -1,7 +1,22 @@
 {
- "updated": "2026-12-28T12:37:08+00:00",
+ "updated": "2026-12-28T12:48:51+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "IT'S JUST FUCKING INSANE",
+   "quality": 4.19,
+   "game": "Path of Exile 2",
+   "file": "clipforge_singsing_20261228_123710.mp4",
+   "streamer": "singsing",
+   "score": 5.67,
+   "caption": "IT'S JUST FUCKING INSANE – SingSing\n\nTag someone who would do this\n\n#singsing",
+   "added": "2026-12-28T12:40:09Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_singsing_20261228_123710.mp4",
+   "bytes": 148152766,
+   "asset_updated": "2026-12-28T12:40:25Z",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "Everyone is talking about this",
    "quality": 3.19,
@@ -44,21 +59,6 @@
    "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_singsing_20261228_112737.mp4",
    "bytes": 132747965,
    "asset_updated": "2026-12-28T11:30:48Z",
-   "campaign": "",
-   "source": ""
-  },
-  {
-   "hook": "SingSing was NOT ready",
-   "quality": 2.55,
-   "game": "Path of Exile 2",
-   "file": "clipforge_singsing_20261228_102009.mp4",
-   "streamer": "singsing",
-   "score": 5.82,
-   "caption": "SingSing was NOT ready\n\nRate this 1-10 👇\n\n#singsing",
-   "added": "2026-12-28T10:22:56Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_singsing_20261228_102009.mp4",
-   "bytes": 122030449,
-   "asset_updated": "2026-12-28T10:23:01Z",
    "campaign": "",
    "source": ""
   },
