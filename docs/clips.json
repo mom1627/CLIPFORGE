@@ -1,7 +1,22 @@
 {
- "updated": "2026-12-28T02:44:04+00:00",
+ "updated": "2026-12-28T03:00:16+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "ARE YOU SERIOUS?",
+   "quality": 2.26,
+   "game": "Just Chatting",
+   "file": "clipforge_xqc_20261228_024823.mp4",
+   "streamer": "xqc",
+   "score": 7.29,
+   "caption": "ARE YOU SERIOUS? – xQc\n\nWho's wrong here? 👇\n\n#xqc",
+   "added": "2026-12-28T02:50:54Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_xqc_20261228_024823.mp4",
+   "bytes": 41766169,
+   "asset_updated": "2026-12-28T02:51:10Z",
+   "campaign": "",
+   "source": ""
+  },
   {
    "file": "clipforge_xqc_20261228_022742.mp4",
    "streamer": "xqc",
@@ -718,21 +733,6 @@
    "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_stableronaldo_20261225_022345.mp4",
    "bytes": 86306060,
    "asset_updated": "2026-12-25T02:27:08Z",
-   "campaign": "",
-   "source": ""
-  },
-  {
-   "hook": "BRO, HOW MUCH PACKAGING?",
-   "quality": 3.98,
-   "game": "Just Chatting",
-   "file": "clipforge_kaicenat_20261224_213127.mp4",
-   "streamer": "kaicenat",
-   "score": 6.18,
-   "caption": "BRO, HOW MUCH PACKAGING? – Kai Cenat\n\nBe honest… 👇\n\n#kaicenat",
-   "added": "2026-12-24T21:34:27Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_kaicenat_20261224_213127.mp4",
-   "bytes": 58687034,
-   "asset_updated": "2026-12-24T21:34:45Z",
    "campaign": "",
    "source": ""
   },
