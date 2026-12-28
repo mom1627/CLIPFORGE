@@ -1,7 +1,19 @@
 {
- "updated": "2026-12-28T02:31:29+00:00",
+ "updated": "2026-12-28T02:38:11+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "file": "clipforge_xqc_20261228_022742.mp4",
+   "streamer": "xqc",
+   "score": 0,
+   "campaign": "",
+   "caption": "xQc can't believe this 😭\n\nTag someone who would do this\n\n#gta6 #gtavi #viral #xqc",
+   "source": "",
+   "added": "2026-12-28T02:30:09Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_xqc_20261228_022742.mp4",
+   "bytes": 32239168,
+   "asset_updated": "2026-12-28T02:30:10Z"
+  },
   {
    "hook": "He was NOT ready",
    "quality": 2.54,
@@ -718,21 +730,6 @@
    "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_kaicenat_20261224_213127.mp4",
    "bytes": 58687034,
    "asset_updated": "2026-12-24T21:34:45Z",
-   "campaign": "",
-   "source": ""
-  },
-  {
-   "hook": "I LIKE HOW THEY STACK",
-   "quality": 4.81,
-   "game": "Just Chatting",
-   "file": "clipforge_kaicenat_20261224_203336.mp4",
-   "streamer": "kaicenat",
-   "score": 7.61,
-   "caption": "I LIKE HOW THEY STACK – Kai Cenat\n\nRate this 1-10 👇\n\n#gta6 #gtavi #viral #kaicenat",
-   "added": "2026-12-24T20:37:41Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_kaicenat_20261224_203336.mp4",
-   "bytes": 84232157,
-   "asset_updated": "2026-12-24T20:37:44Z",
    "campaign": "",
    "source": ""
   },
