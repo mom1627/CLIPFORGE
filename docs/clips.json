@@ -1,7 +1,22 @@
 {
- "updated": "2026-12-28T12:25:00+00:00",
+ "updated": "2026-12-28T12:37:08+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "Everyone is talking about this",
+   "quality": 3.19,
+   "game": "Path of Exile 2",
+   "file": "clipforge_singsing_20261228_122509.mp4",
+   "streamer": "singsing",
+   "score": 6.54,
+   "caption": "Everyone is talking about this – SingSing\n\nBe honest… 👇\n\n#singsing",
+   "added": "2026-12-28T12:28:26Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_singsing_20261228_122509.mp4",
+   "bytes": 158345639,
+   "asset_updated": "2026-12-28T12:28:44Z",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "How is this not illegal?",
    "quality": 3.0,
@@ -106,21 +121,6 @@
    "hook": "Did xQc go too far?",
    "quality": 3.14,
    "game": "Just Chatting"
-  },
-  {
-   "hook": "He was NOT ready",
-   "quality": 2.54,
-   "game": "Just Chatting",
-   "file": "clipforge_xqc_20261228_011128.mp4",
-   "streamer": "xqc",
-   "score": 6.86,
-   "caption": "He was NOT ready – xQc\n\nType 🔥 if you saw it coming\n\n#xqc",
-   "added": "2026-12-28T01:14:17Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_xqc_20261228_011128.mp4",
-   "bytes": 50908255,
-   "asset_updated": "2026-12-28T01:14:19Z",
-   "campaign": "",
-   "source": ""
   },
   {
    "hook": "Chat went silent after this",
