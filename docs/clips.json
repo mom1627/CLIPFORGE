@@ -1,7 +1,22 @@
 {
- "updated": "2026-12-28T06:56:12+00:00",
+ "updated": "2026-12-28T07:12:21+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "CaseOh was NOT ready",
+   "quality": 2.56,
+   "game": "Games + Demos",
+   "file": "clipforge_caseoh__20261228_070043.mp4",
+   "streamer": "caseoh_",
+   "score": 5.95,
+   "caption": "CaseOh was NOT ready\n\nType 🔥 if you saw it coming\n\n#caseoh_",
+   "added": "2026-12-28T07:03:31Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_caseoh__20261228_070043.mp4",
+   "bytes": 47734543,
+   "asset_updated": "2026-12-28T07:03:44Z",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "LOOK AT THE SHIT",
    "quality": 2.32,
@@ -29,21 +44,6 @@
    "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_xqc_20261228_062829.mp4",
    "bytes": 75683055,
    "asset_updated": "2026-12-28T06:31:52Z",
-   "campaign": "",
-   "source": ""
-  },
-  {
-   "hook": "ARE YOU SERIOUS?",
-   "quality": 2.26,
-   "game": "Just Chatting",
-   "file": "clipforge_xqc_20261228_024823.mp4",
-   "streamer": "xqc",
-   "score": 7.29,
-   "caption": "ARE YOU SERIOUS? – xQc\n\nWho's wrong here? 👇\n\n#xqc",
-   "added": "2026-12-28T02:50:54Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_xqc_20261228_024823.mp4",
-   "bytes": 41766169,
-   "asset_updated": "2026-12-28T02:51:10Z",
    "campaign": "",
    "source": ""
   },
