@@ -1,7 +1,22 @@
 {
- "updated": "2026-12-28T06:40:48+00:00",
+ "updated": "2026-12-28T06:56:12+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "LOOK AT THE SHIT",
+   "quality": 2.32,
+   "game": "Just Chatting",
+   "file": "clipforge_xqc_20261228_064335.mp4",
+   "streamer": "xqc",
+   "score": 5.81,
+   "caption": "LOOK AT THE SHIT – xQc\n\nRate this 1-10 👇\n\n#xqc",
+   "added": "2026-12-28T06:47:01Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_xqc_20261228_064335.mp4",
+   "bytes": 104381211,
+   "asset_updated": "2026-12-28T06:47:36Z",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "Things went wrong so fast",
    "quality": 2.39,
@@ -718,21 +733,6 @@
    "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_trymacs_20261225_132542.mp4",
    "bytes": 96767090,
    "asset_updated": "2026-12-25T13:29:37Z",
-   "campaign": "",
-   "source": ""
-  },
-  {
-   "hook": "THE WAIT IS OVER",
-   "quality": 4.74,
-   "game": "Just Chatting",
-   "file": "clipforge_xqc_20261225_044257.mp4",
-   "streamer": "xqc",
-   "score": 6.33,
-   "caption": "THE WAIT IS OVER – xQc\n\nType 🔥 if you saw it coming\n\n#xqc",
-   "added": "2026-12-25T04:45:35Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_xqc_20261225_044257.mp4",
-   "bytes": 44404127,
-   "asset_updated": "2026-12-25T04:45:55Z",
    "campaign": "",
    "source": ""
   },
