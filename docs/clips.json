@@ -1,7 +1,22 @@
 {
- "updated": "2026-12-28T10:19:59+00:00",
+ "updated": "2026-12-28T10:31:05+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "SingSing was NOT ready",
+   "quality": 2.55,
+   "game": "Path of Exile 2",
+   "file": "clipforge_singsing_20261228_102009.mp4",
+   "streamer": "singsing",
+   "score": 5.82,
+   "caption": "SingSing was NOT ready\n\nRate this 1-10 👇\n\n#singsing",
+   "added": "2026-12-28T10:22:56Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_singsing_20261228_102009.mp4",
+   "bytes": 122030449,
+   "asset_updated": "2026-12-28T10:23:01Z",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "This changed everything",
    "quality": 3.06,
@@ -149,21 +164,6 @@
    "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_lacy_20261227_182809.mp4",
    "bytes": 55184913,
    "asset_updated": "2026-12-27T18:31:33Z",
-   "campaign": "",
-   "source": ""
-  },
-  {
-   "hook": "Das hat keiner kommen sehen",
-   "quality": 2.35,
-   "game": "Can 'Em All",
-   "file": "clipforge_trymacs_20261227_162455.mp4",
-   "streamer": "trymacs",
-   "score": 6.27,
-   "caption": "Das hat keiner kommen sehen – Trymacs\n\nWas he right or wrong? 👇\n\n#trymacs",
-   "added": "2026-12-27T16:28:47Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_trymacs_20261227_162455.mp4",
-   "bytes": 99362965,
-   "asset_updated": "2026-12-27T16:28:51Z",
    "campaign": "",
    "source": ""
   },
