@@ -1,7 +1,22 @@
 {
- "updated": "2026-12-28T11:39:01+00:00",
+ "updated": "2026-12-28T12:25:00+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "How is this not illegal?",
+   "quality": 3.0,
+   "game": "Path of Exile 2",
+   "file": "clipforge_singsing_20261228_121336.mp4",
+   "streamer": "singsing",
+   "score": 9.67,
+   "caption": "How is this not illegal? – SingSing\n\nWould you forgive him? 👇\n\n#singsing",
+   "added": "2026-12-28T12:16:37Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_singsing_20261228_121336.mp4",
+   "bytes": 161239264,
+   "asset_updated": "2026-12-28T12:16:44Z",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "Should SingSing get banned for this?",
    "quality": 2.69,
@@ -179,21 +194,6 @@
    "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_trymacs_20261227_140346.mp4",
    "bytes": 91595709,
    "asset_updated": "2026-12-27T14:08:06Z",
-   "campaign": "",
-   "source": ""
-  },
-  {
-   "hook": "Diese Reaktion von Trymacs",
-   "quality": 2.4,
-   "game": "SCRAPSCRAP",
-   "file": "clipforge_trymacs_20261227_134942.mp4",
-   "streamer": "trymacs",
-   "score": 5.51,
-   "caption": "Diese Reaktion von Trymacs\n\nWho's wrong here? 👇\n\n#trymacs",
-   "added": "2026-12-27T13:53:37Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_trymacs_20261227_134942.mp4",
-   "bytes": 72849518,
-   "asset_updated": "2026-12-27T13:53:40Z",
    "campaign": "",
    "source": ""
   },
