@@ -1,7 +1,22 @@
 {
- "updated": "2026-12-29T16:24:15+00:00",
+ "updated": "2026-12-29T16:46:19+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "This is why we watch SingSing",
+   "quality": 3.24,
+   "game": "Path of Exile 2",
+   "file": "clipforge_singsing_20261229_163155.mp4",
+   "streamer": "singsing",
+   "score": 5.68,
+   "caption": "This is why we watch SingSing\n\nWho's wrong here? 👇\n\n#singsing",
+   "added": "2026-12-29T16:36:01Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_singsing_20261229_163155.mp4",
+   "bytes": 107448399,
+   "asset_updated": "2026-12-29T16:36:05Z",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "SingSing was NOT ready",
    "quality": 2.81,
@@ -793,21 +808,6 @@
    "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_eliasn97_20261225_232305.mp4",
    "bytes": 33230932,
    "asset_updated": "2026-12-25T23:26:56Z",
-   "campaign": "",
-   "source": ""
-  },
-  {
-   "hook": "Das ist komplett eskaliert",
-   "quality": 4.87,
-   "game": "Just Chatting",
-   "file": "clipforge_eliasn97_20261225_230445.mp4",
-   "streamer": "eliasn97",
-   "score": 5.68,
-   "caption": "Das ist komplett eskaliert – Eli\n\nRate this 1-10 👇\n\n#eliasn97",
-   "added": "2026-12-25T23:08:56Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_eliasn97_20261225_230445.mp4",
-   "bytes": 28733120,
-   "asset_updated": "2026-12-25T23:08:58Z",
    "campaign": "",
    "source": ""
   },
