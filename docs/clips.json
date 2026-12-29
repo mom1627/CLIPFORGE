@@ -1,7 +1,22 @@
 {
- "updated": "2026-12-29T08:37:59+00:00",
+ "updated": "2026-12-29T08:52:04+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "Wait for the ending",
+   "quality": 5.32,
+   "game": "Slots",
+   "file": "clipforge_lacy_20261229_084143.mp4",
+   "streamer": "lacy",
+   "score": 6.67,
+   "caption": "Wait for the ending – Lacy\n\nWas he right or wrong? 👇\n\n#lacy",
+   "added": "2026-12-29T08:44:02Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_lacy_20261229_084143.mp4",
+   "bytes": 28292148,
+   "asset_updated": "2026-12-29T08:44:03Z",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "OH NO, THIS IS KINDA COOL",
    "quality": 4.02,
