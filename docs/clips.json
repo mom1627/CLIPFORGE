@@ -1,7 +1,22 @@
 {
- "updated": "2026-12-30T17:30:39+00:00",
+ "updated": "2026-12-30T18:42:54+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "Trymacs hat das wirklich gemacht",
+   "quality": 4.94,
+   "game": "Little Shit Farm",
+   "file": "clipforge_trymacs_20261230_183022.mp4",
+   "streamer": "trymacs",
+   "score": 5.75,
+   "caption": "Trymacs hat das wirklich gemacht\n\nBe honest… 👇\n\n#trymacs",
+   "added": "2026-12-30T18:34:05Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_trymacs_20261230_183022.mp4",
+   "bytes": 93875585,
+   "asset_updated": "2026-12-30T18:34:09Z",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "UND WIESO WAR DER EINGEGRABEN?",
    "quality": 3.31,
@@ -794,21 +809,6 @@
    "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_shroud_20261226_200157.mp4",
    "bytes": 64566766,
    "asset_updated": "2026-12-26T20:06:42Z",
-   "campaign": "",
-   "source": ""
-  },
-  {
-   "hook": "I THINK AM I CRAZY?",
-   "quality": 4.51,
-   "game": "Escape from Tarkov",
-   "file": "clipforge_shroud_20261226_183421.mp4",
-   "streamer": "shroud",
-   "score": 6.79,
-   "caption": "I THINK AM I CRAZY? – shroud\n\nWas he right or wrong? 👇\n\n#shroud",
-   "added": "2026-12-26T18:39:01Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_shroud_20261226_183421.mp4",
-   "bytes": 76884678,
-   "asset_updated": "2026-12-26T18:39:03Z",
    "campaign": "",
    "source": ""
   },
