@@ -1,7 +1,19 @@
 {
- "updated": "2026-12-30T06:19:05+00:00",
+ "updated": "2026-12-30T06:31:44+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "file": "clipforge_caseoh__20261230_062246.mp4",
+   "streamer": "caseoh_",
+   "score": 0,
+   "campaign": "",
+   "caption": "CaseOh can't believe this 😭\n\nTag someone who would do this\n\n#gta6 #gtavi #viral #caseoh_",
+   "source": "",
+   "added": "2026-12-30T06:25:40Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_caseoh__20261230_062246.mp4",
+   "bytes": 41733446,
+   "asset_updated": "2026-12-30T06:25:59Z"
+  },
   {
    "hook": "Did CaseOh go too far?",
    "quality": 3.57,
@@ -793,21 +805,6 @@
    "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_summit1g_20261226_100114.mp4",
    "bytes": 38959115,
    "asset_updated": "2026-12-26T10:03:24Z",
-   "campaign": "",
-   "source": ""
-  },
-  {
-   "hook": "Is Daph wrong for this?",
-   "quality": 3.36,
-   "game": "Art",
-   "file": "clipforge_39daph_20261226_080813.mp4",
-   "streamer": "39daph",
-   "score": 5.5,
-   "caption": "Is Daph wrong for this?\n\nWould you forgive him? 👇\n\n#gta6 #gtavi #viral #39daph",
-   "added": "2026-12-26T08:11:05Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_39daph_20261226_080813.mp4",
-   "bytes": 20242253,
-   "asset_updated": "2026-12-26T08:11:19Z",
    "campaign": "",
    "source": ""
   },
