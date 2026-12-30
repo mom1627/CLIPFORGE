@@ -1,7 +1,22 @@
 {
- "updated": "2026-12-30T18:42:54+00:00",
+ "updated": "2026-12-30T18:55:18+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "Er hat es wirklich gesagt",
+   "quality": 2.57,
+   "game": "Little Shit Farm",
+   "file": "clipforge_trymacs_20261230_184304.mp4",
+   "streamer": "trymacs",
+   "score": 6.11,
+   "caption": "Er hat es wirklich gesagt – Trymacs\n\nBe honest… 👇\n\n#trymacs",
+   "added": "2026-12-30T18:46:39Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_trymacs_20261230_184304.mp4",
+   "bytes": 96315533,
+   "asset_updated": "2026-12-30T18:46:43Z",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "Trymacs hat das wirklich gemacht",
    "quality": 4.94,
@@ -794,21 +809,6 @@
    "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_shroud_20261226_201700.mp4",
    "bytes": 65122593,
    "asset_updated": "2026-12-26T20:21:41Z",
-   "campaign": "",
-   "source": ""
-  },
-  {
-   "hook": "shroud actually did this",
-   "quality": 3.95,
-   "game": "Escape from Tarkov",
-   "file": "clipforge_shroud_20261226_200157.mp4",
-   "streamer": "shroud",
-   "score": 7.64,
-   "caption": "shroud actually did this\n\nWho's wrong here? 👇\n\n#shroud",
-   "added": "2026-12-26T20:06:39Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_shroud_20261226_200157.mp4",
-   "bytes": 64566766,
-   "asset_updated": "2026-12-26T20:06:42Z",
    "campaign": "",
    "source": ""
   },
