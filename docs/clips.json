@@ -1,7 +1,22 @@
 {
- "updated": "2026-12-30T02:25:30+00:00",
+ "updated": "2026-12-30T02:40:01+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "xQc was NOT ready",
+   "quality": 2.24,
+   "game": "Just Chatting",
+   "file": "clipforge_xqc_20261230_022542.mp4",
+   "streamer": "xqc",
+   "score": 5.54,
+   "caption": "xQc was NOT ready\n\nWould you forgive him? 👇\n\n#xqc",
+   "added": "2026-12-30T02:29:36Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_xqc_20261230_022542.mp4",
+   "bytes": 66046327,
+   "asset_updated": "2026-12-30T02:29:38Z",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "This escalated fast",
    "quality": 2.65,
@@ -793,21 +808,6 @@
    "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_39daph_20261226_074546.mp4",
    "bytes": 42463766,
    "asset_updated": "2026-12-26T07:49:20Z",
-   "campaign": "",
-   "source": ""
-  },
-  {
-   "hook": "THAT'S NOT HOW THIS WORKS",
-   "quality": 5.15,
-   "game": "Art",
-   "file": "clipforge_39daph_20261226_073432.mp4",
-   "streamer": "39daph",
-   "score": 5.55,
-   "caption": "THAT'S NOT HOW THIS WORKS – Daph\n\nWho's wrong here? 👇\n\n#39daph",
-   "added": "2026-12-26T07:37:45Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_39daph_20261226_073432.mp4",
-   "bytes": 36144919,
-   "asset_updated": "2026-12-26T07:37:47Z",
    "campaign": "",
    "source": ""
   },
