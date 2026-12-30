@@ -1,7 +1,22 @@
 {
- "updated": "2026-12-30T19:21:01+00:00",
+ "updated": "2026-12-30T19:33:23+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "Das Ende ist unglaublich",
+   "quality": 2.55,
+   "game": "Little Shit Farm",
+   "file": "clipforge_trymacs_20261230_192103.mp4",
+   "streamer": "trymacs",
+   "score": 6.03,
+   "caption": "Das Ende ist unglaublich – Trymacs\n\nType 🔥 if you saw it coming\n\n#trymacs",
+   "added": "2026-12-30T19:24:41Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_trymacs_20261230_192103.mp4",
+   "bytes": 96762797,
+   "asset_updated": "2026-12-30T19:24:44Z",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "Das hat keiner kommen sehen",
    "quality": 3.46,
@@ -794,21 +809,6 @@
    "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_xqc_20261227_013054.mp4",
    "bytes": 61921459,
    "asset_updated": "2026-12-27T01:33:24Z",
-   "campaign": "",
-   "source": ""
-  },
-  {
-   "hook": "Did he really mean that?",
-   "quality": 3.8,
-   "game": "Escape from Tarkov",
-   "file": "clipforge_shroud_20261226_211457.mp4",
-   "streamer": "shroud",
-   "score": 7.29,
-   "caption": "Did he really mean that? – shroud\n\nBe honest… 👇\n\n#shroud",
-   "added": "2026-12-26T21:18:26Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_shroud_20261226_211457.mp4",
-   "bytes": 32893382,
-   "asset_updated": "2026-12-26T21:18:39Z",
    "campaign": "",
    "source": ""
   },
