@@ -1,7 +1,22 @@
 {
- "updated": "2026-12-30T19:07:51+00:00",
+ "updated": "2026-12-30T19:21:01+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "Das hat keiner kommen sehen",
+   "quality": 3.46,
+   "game": "Little Shit Farm",
+   "file": "clipforge_trymacs_20261230_190753.mp4",
+   "streamer": "trymacs",
+   "score": 5.69,
+   "caption": "Das hat keiner kommen sehen – Trymacs\n\nWas he right or wrong? 👇\n\n#trymacs",
+   "added": "2026-12-30T19:12:04Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_trymacs_20261230_190753.mp4",
+   "bytes": 126097944,
+   "asset_updated": "2026-12-30T19:12:24Z",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "Wie kann das passieren",
    "quality": 3.37,
@@ -794,21 +809,6 @@
    "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_shroud_20261226_211457.mp4",
    "bytes": 32893382,
    "asset_updated": "2026-12-26T21:18:39Z",
-   "campaign": "",
-   "source": ""
-  },
-  {
-   "hook": "Should shroud get banned for this?",
-   "quality": 4.85,
-   "game": "Escape from Tarkov",
-   "file": "clipforge_shroud_20261226_210118.mp4",
-   "streamer": "shroud",
-   "score": 11.1,
-   "caption": "Should shroud get banned for this?\n\nWas he right or wrong? 👇\n\n#shroud",
-   "added": "2026-12-26T21:04:34Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_shroud_20261226_210118.mp4",
-   "bytes": 24912845,
-   "asset_updated": "2026-12-26T21:04:54Z",
    "campaign": "",
    "source": ""
   },
