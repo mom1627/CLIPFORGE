@@ -1,7 +1,22 @@
 {
- "updated": "2026-12-30T18:55:18+00:00",
+ "updated": "2026-12-30T19:07:51+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "Wie kann das passieren",
+   "quality": 3.37,
+   "game": "Little Shit Farm",
+   "file": "clipforge_trymacs_20261230_185521.mp4",
+   "streamer": "trymacs",
+   "score": 8.53,
+   "caption": "Wie kann das passieren – Trymacs\n\nType 🔥 if you saw it coming\n\n#trymacs",
+   "added": "2026-12-30T18:59:16Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_trymacs_20261230_185521.mp4",
+   "bytes": 104030551,
+   "asset_updated": "2026-12-30T18:59:20Z",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "Er hat es wirklich gesagt",
    "quality": 2.57,
@@ -794,21 +809,6 @@
    "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_shroud_20261226_210118.mp4",
    "bytes": 24912845,
    "asset_updated": "2026-12-26T21:04:54Z",
-   "campaign": "",
-   "source": ""
-  },
-  {
-   "hook": "Did shroud go too far?",
-   "quality": 4.23,
-   "game": "Escape from Tarkov",
-   "file": "clipforge_shroud_20261226_201700.mp4",
-   "streamer": "shroud",
-   "score": 5.97,
-   "caption": "Did shroud go too far?\n\nWould you forgive him? 👇\n\n#shroud",
-   "added": "2026-12-26T20:21:27Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_shroud_20261226_201700.mp4",
-   "bytes": 65122593,
-   "asset_updated": "2026-12-26T20:21:41Z",
    "campaign": "",
    "source": ""
   },
