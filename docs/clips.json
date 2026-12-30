@@ -1,7 +1,22 @@
 {
- "updated": "2026-12-30T06:39:17+00:00",
+ "updated": "2026-12-30T07:21:58+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "xQc actually did this",
+   "quality": 2.23,
+   "game": "Escape from Tarkov",
+   "file": "clipforge_xqc_20261230_071008.mp4",
+   "streamer": "xqc",
+   "score": 6.07,
+   "caption": "xQc actually did this\n\nTag someone who would do this\n\n#xqc",
+   "added": "2026-12-30T07:13:00Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_xqc_20261230_071008.mp4",
+   "bytes": 35992238,
+   "asset_updated": "2026-12-30T07:13:15Z",
+   "campaign": "",
+   "source": ""
+  },
   {
    "file": "clipforge_caseoh__20261230_062246.mp4",
    "streamer": "caseoh_",
@@ -793,21 +808,6 @@
    "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_39daph_20261226_131321.mp4",
    "bytes": 41199232,
    "asset_updated": "2026-12-26T13:17:14Z",
-   "campaign": "",
-   "source": ""
-  },
-  {
-   "hook": "Should summit1g get banned for this?",
-   "quality": 4.59,
-   "game": "Just Chatting",
-   "file": "clipforge_summit1g_20261226_100114.mp4",
-   "streamer": "summit1g",
-   "score": 11.35,
-   "caption": "Should summit1g get banned for this?\n\nWas he right or wrong? 👇\n\n#summit1g",
-   "added": "2026-12-26T10:03:22Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_summit1g_20261226_100114.mp4",
-   "bytes": 38959115,
-   "asset_updated": "2026-12-26T10:03:24Z",
    "campaign": "",
    "source": ""
   },
