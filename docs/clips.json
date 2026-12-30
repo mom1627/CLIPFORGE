@@ -1,7 +1,22 @@
 {
- "updated": "2026-12-30T02:40:01+00:00",
+ "updated": "2026-12-30T02:54:33+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "This went way too far",
+   "quality": 2.95,
+   "game": "Just Chatting",
+   "file": "clipforge_xqc_20261230_024003.mp4",
+   "streamer": "xqc",
+   "score": 6.29,
+   "caption": "This went way too far – xQc\n\nWho's wrong here? 👇\n\n#xqc",
+   "added": "2026-12-30T02:43:58Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_xqc_20261230_024003.mp4",
+   "bytes": 67304879,
+   "asset_updated": "2026-12-30T02:44:25Z",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "xQc was NOT ready",
    "quality": 2.24,
@@ -793,21 +808,6 @@
    "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_39daph_20261226_075711.mp4",
    "bytes": 35571600,
    "asset_updated": "2026-12-26T08:00:23Z",
-   "campaign": "",
-   "source": ""
-  },
-  {
-   "hook": "Should Daph get banned for this?",
-   "quality": 4.59,
-   "game": "Art",
-   "file": "clipforge_39daph_20261226_074546.mp4",
-   "streamer": "39daph",
-   "score": 6.57,
-   "caption": "Should Daph get banned for this?\n\nTag someone who would do this\n\n#39daph",
-   "added": "2026-12-26T07:49:18Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_39daph_20261226_074546.mp4",
-   "bytes": 42463766,
-   "asset_updated": "2026-12-26T07:49:20Z",
    "campaign": "",
    "source": ""
   },
