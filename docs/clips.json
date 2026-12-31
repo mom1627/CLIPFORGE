@@ -1,7 +1,22 @@
 {
- "updated": "2026-12-31T16:13:08+00:00",
+ "updated": "2026-12-31T16:27:56+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "Niemand hat damit gerechnet",
+   "quality": 2.4,
+   "game": "Little Shit Farm",
+   "file": "clipforge_trymacs_20261231_161312.mp4",
+   "streamer": "trymacs",
+   "score": 6.53,
+   "caption": "Niemand hat damit gerechnet – Trymacs\n\nWho's wrong here? 👇\n\n#trymacs",
+   "added": "2026-12-31T16:17:28Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_trymacs_20261231_161312.mp4",
+   "bytes": 155754356,
+   "asset_updated": "2026-12-31T16:18:30Z",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "Damit hat Trymacs alles zerstört",
    "quality": 2.73,
@@ -704,21 +719,6 @@
    "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_lacy_20261227_182809.mp4",
    "bytes": 55184913,
    "asset_updated": "2026-12-27T18:31:33Z",
-   "campaign": "",
-   "source": ""
-  },
-  {
-   "hook": "BOAH, UNSER TURM",
-   "quality": 3.11,
-   "game": "SCRAPSCRAP",
-   "file": "clipforge_trymacs_20261227_140346.mp4",
-   "streamer": "trymacs",
-   "score": 5.88,
-   "caption": "BOAH, UNSER TURM – Trymacs\n\nBe honest… 👇\n\n#trymacs",
-   "added": "2026-12-27T14:08:03Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_trymacs_20261227_140346.mp4",
-   "bytes": 91595709,
-   "asset_updated": "2026-12-27T14:08:06Z",
    "campaign": "",
    "source": ""
   },
