@@ -1,7 +1,22 @@
 {
- "updated": "2026-12-31T05:59:49+00:00",
+ "updated": "2026-12-31T06:14:24+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "Nobody saw this coming",
+   "quality": 3.81,
+   "game": "Games + Demos",
+   "file": "clipforge_caseoh__20261231_060026.mp4",
+   "streamer": "caseoh_",
+   "score": 7.59,
+   "caption": "Nobody saw this coming – CaseOh\n\nRate this 1-10 👇\n\n#caseoh_",
+   "added": "2026-12-31T06:03:55Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_caseoh__20261231_060026.mp4",
+   "bytes": 33571643,
+   "asset_updated": "2026-12-31T06:03:58Z",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "Is this even allowed on stream?",
    "quality": 3.18,
@@ -794,21 +809,6 @@
    "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_xqc_20261227_015023.mp4",
    "bytes": 61025755,
    "asset_updated": "2026-12-27T01:52:54Z",
-   "campaign": "",
-   "source": ""
-  },
-  {
-   "hook": "xQc was NOT ready",
-   "quality": 4.19,
-   "game": "Just Chatting",
-   "file": "clipforge_xqc_20261227_014020.mp4",
-   "streamer": "xqc",
-   "score": 6.26,
-   "caption": "xQc was NOT ready\n\nWould you forgive him? 👇\n\n#xqc",
-   "added": "2026-12-27T01:43:18Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_xqc_20261227_014020.mp4",
-   "bytes": 85343965,
-   "asset_updated": "2026-12-27T01:43:21Z",
    "campaign": "",
    "source": ""
   },
