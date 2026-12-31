@@ -1,7 +1,22 @@
 {
- "updated": "2026-12-31T14:16:05+00:00",
+ "updated": "2026-12-31T14:27:30+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "Der Chat konnte es nicht glauben",
+   "quality": 4.04,
+   "game": "Little Shit Farm",
+   "file": "clipforge_trymacs_20261231_141615.mp4",
+   "streamer": "trymacs",
+   "score": 7.53,
+   "caption": "Der Chat konnte es nicht glauben – Trymacs\n\nBe honest… 👇\n\n#trymacs",
+   "added": "2026-12-31T14:19:47Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_trymacs_20261231_141615.mp4",
+   "bytes": 139016554,
+   "asset_updated": "2026-12-31T14:19:52Z",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "Diese Reaktion von Trymacs",
    "quality": 2.69,
@@ -704,21 +719,6 @@
    "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_39daph_20261227_120307.mp4",
    "bytes": 11717742,
    "asset_updated": "2026-12-27T12:06:06Z",
-   "campaign": "",
-   "source": ""
-  },
-  {
-   "hook": "Jinny was NOT ready",
-   "quality": 3.15,
-   "game": "Just Chatting",
-   "file": "clipforge_jinnytty_20261227_081826.mp4",
-   "streamer": "jinnytty",
-   "score": 5.58,
-   "caption": "Jinny was NOT ready\n\nType 🔥 if you saw it coming\n\n#jinnytty",
-   "added": "2026-12-27T08:22:09Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_jinnytty_20261227_081826.mp4",
-   "bytes": 59066562,
-   "asset_updated": "2026-12-27T08:22:23Z",
    "campaign": "",
    "source": ""
   },
