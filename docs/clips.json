@@ -1,7 +1,22 @@
 {
- "updated": "2027-01-01T02:44:41+00:00",
+ "updated": "2027-01-01T03:00:22+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "Was this planned?",
+   "quality": 3.85,
+   "game": "Just Chatting",
+   "file": "clipforge_xqc_20270101_024451.mp4",
+   "streamer": "xqc",
+   "score": 6.0,
+   "caption": "Was this planned? – xQc\n\nWho's wrong here? 👇\n\n#xqc",
+   "added": "2027-01-01T02:48:39Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_xqc_20270101_024451.mp4",
+   "bytes": 49093557,
+   "asset_updated": "2027-01-01T02:48:42Z",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "Instant regret",
    "quality": 2.29,
@@ -659,21 +674,6 @@
    "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_summit1g_20261228_073011.mp4",
    "bytes": 54247423,
    "asset_updated": "2026-12-28T07:32:58Z",
-   "campaign": "",
-   "source": ""
-  },
-  {
-   "hook": "CaseOh was NOT ready",
-   "quality": 2.56,
-   "game": "Games + Demos",
-   "file": "clipforge_caseoh__20261228_070043.mp4",
-   "streamer": "caseoh_",
-   "score": 5.95,
-   "caption": "CaseOh was NOT ready\n\nType 🔥 if you saw it coming\n\n#caseoh_",
-   "added": "2026-12-28T07:03:31Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_caseoh__20261228_070043.mp4",
-   "bytes": 47734543,
-   "asset_updated": "2026-12-28T07:03:44Z",
    "campaign": "",
    "source": ""
   },
