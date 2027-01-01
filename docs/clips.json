@@ -1,7 +1,19 @@
 {
- "updated": "2027-01-01T17:39:28+00:00",
+ "updated": "2027-01-01T20:00:10+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "file": "clipforge_eliasn97_20270101_194905.mp4",
+   "streamer": "eliasn97",
+   "score": 0,
+   "campaign": "",
+   "caption": "Eli can't believe this 😭\n\nBe honest… 👇\n\n#gta6 #gtavi #viral #eliasn97",
+   "source": "",
+   "added": "2027-01-01T19:52:24Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_eliasn97_20270101_194905.mp4",
+   "bytes": 43360178,
+   "asset_updated": "2027-01-01T19:52:26Z"
+  },
   {
    "file": "clipforge_trymacs_20270101_143411.mp4",
    "streamer": "trymacs",
@@ -655,21 +667,6 @@
    "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_singsing_20261228_123710.mp4",
    "bytes": 148152766,
    "asset_updated": "2026-12-28T12:40:25Z",
-   "campaign": "",
-   "source": ""
-  },
-  {
-   "hook": "Everyone is talking about this",
-   "quality": 3.19,
-   "game": "Path of Exile 2",
-   "file": "clipforge_singsing_20261228_122509.mp4",
-   "streamer": "singsing",
-   "score": 6.54,
-   "caption": "Everyone is talking about this – SingSing\n\nBe honest… 👇\n\n#gta6 #gtavi #viral #singsing",
-   "added": "2026-12-28T12:28:26Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_singsing_20261228_122509.mp4",
-   "bytes": 158345639,
-   "asset_updated": "2026-12-28T12:28:44Z",
    "campaign": "",
    "source": ""
   },
