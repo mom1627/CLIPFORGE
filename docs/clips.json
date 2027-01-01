@@ -1,7 +1,22 @@
 {
- "updated": "2027-01-01T12:52:56+00:00",
+ "updated": "2027-01-01T14:21:57+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "Warte bis zum Ende",
+   "quality": 3.34,
+   "game": "Little Shit Farm",
+   "file": "clipforge_trymacs_20270101_140457.mp4",
+   "streamer": "trymacs",
+   "score": 7.44,
+   "caption": "Warte bis zum Ende – Trymacs\n\nBe honest… 👇\n\n#trymacs",
+   "added": "2027-01-01T14:10:00Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_trymacs_20270101_140457.mp4",
+   "bytes": 109994138,
+   "asset_updated": "2027-01-01T14:10:18Z",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "Das ist komplett eskaliert",
    "quality": 2.91,
@@ -659,21 +674,6 @@
    "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_singsing_20261228_121336.mp4",
    "bytes": 161239264,
    "asset_updated": "2026-12-28T12:16:44Z",
-   "campaign": "",
-   "source": ""
-  },
-  {
-   "hook": "Should SingSing get banned for this?",
-   "quality": 2.69,
-   "game": "Path of Exile 2",
-   "file": "clipforge_singsing_20261228_112737.mp4",
-   "streamer": "singsing",
-   "score": 5.89,
-   "caption": "Should SingSing get banned for this?\n\nRate this 1-10 👇\n\n#singsing",
-   "added": "2026-12-28T11:30:32Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_singsing_20261228_112737.mp4",
-   "bytes": 132747965,
-   "asset_updated": "2026-12-28T11:30:48Z",
    "campaign": "",
    "source": ""
   },
