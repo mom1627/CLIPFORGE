@@ -1,7 +1,22 @@
 {
- "updated": "2027-01-02T10:36:16+00:00",
+ "updated": "2027-01-02T10:47:49+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "Daph actually did this",
+   "quality": 4.2,
+   "game": "Art",
+   "file": "clipforge_39daph_20270102_103618.mp4",
+   "streamer": "39daph",
+   "score": 5.53,
+   "caption": "Daph actually did this\n\nRate this 1-10 👇\n\n#39daph",
+   "added": "2027-01-02T10:39:45Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_39daph_20270102_103618.mp4",
+   "bytes": 14170756,
+   "asset_updated": "2027-01-02T10:39:47Z",
+   "campaign": "",
+   "source": ""
+  },
   {
    "file": "clipforge_39daph_20270102_102026.mp4",
    "streamer": "39daph",
@@ -745,21 +760,6 @@
    "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_lacy_20261229_074937.mp4",
    "bytes": 33546779,
    "asset_updated": "2026-12-29T07:51:54Z",
-   "campaign": "",
-   "source": ""
-  },
-  {
-   "hook": "The way he reacted",
-   "quality": 2.52,
-   "game": "Just Chatting",
-   "file": "clipforge_stableronaldo_20261229_043758.mp4",
-   "streamer": "stableronaldo",
-   "score": 6.27,
-   "caption": "The way he reacted – StableRonaldo\n\nBe honest… 👇\n\n#stableronaldo",
-   "added": "2026-12-29T04:41:15Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_stableronaldo_20261229_043758.mp4",
-   "bytes": 61146618,
-   "asset_updated": "2026-12-29T04:41:17Z",
    "campaign": "",
    "source": ""
   },
