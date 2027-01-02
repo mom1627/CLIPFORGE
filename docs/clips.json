@@ -1,7 +1,22 @@
 {
- "updated": "2027-01-02T10:47:49+00:00",
+ "updated": "2027-01-02T10:59:21+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "Daph should NOT have done that",
+   "quality": 3.86,
+   "game": "Art",
+   "file": "clipforge_39daph_20270102_104751.mp4",
+   "streamer": "39daph",
+   "score": 7.34,
+   "caption": "Daph should NOT have done that\n\nWas he right or wrong? 👇\n\n#39daph",
+   "added": "2027-01-02T10:51:22Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_39daph_20270102_104751.mp4",
+   "bytes": 14675419,
+   "asset_updated": "2027-01-02T10:51:32Z",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "Daph actually did this",
    "quality": 4.2,
@@ -670,21 +685,6 @@
    "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_singsing_20261229_163155.mp4",
    "bytes": 107448399,
    "asset_updated": "2026-12-29T16:36:05Z",
-   "campaign": "",
-   "source": ""
-  },
-  {
-   "hook": "SingSing was NOT ready",
-   "quality": 2.81,
-   "game": "Path of Exile 2",
-   "file": "clipforge_singsing_20261229_161049.mp4",
-   "streamer": "singsing",
-   "score": 5.61,
-   "caption": "SingSing was NOT ready\n\nRate this 1-10 👇\n\n#singsing",
-   "added": "2026-12-29T16:14:05Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_singsing_20261229_161049.mp4",
-   "bytes": 57323026,
-   "asset_updated": "2026-12-29T16:14:08Z",
    "campaign": "",
    "source": ""
   },
