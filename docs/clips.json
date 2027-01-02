@@ -1,7 +1,22 @@
 {
- "updated": "2027-01-02T01:54:41+00:00",
+ "updated": "2027-01-02T02:39:02+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "Lacy was NOT ready",
+   "quality": 5.03,
+   "game": "Fortnite",
+   "file": "clipforge_lacy_20270102_022720.mp4",
+   "streamer": "lacy",
+   "score": 5.85,
+   "caption": "Lacy was NOT ready\n\nRate this 1-10 👇\n\n#lacy",
+   "added": "2027-01-02T02:29:37Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_lacy_20270102_022720.mp4",
+   "bytes": 20732875,
+   "asset_updated": "2027-01-02T02:29:38Z",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "Watch till the end",
    "quality": 4.21,
