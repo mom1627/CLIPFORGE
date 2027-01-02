@@ -1,7 +1,22 @@
 {
- "updated": "2027-01-02T09:00:42+00:00",
+ "updated": "2027-01-02T10:13:56+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "Things went wrong so fast",
+   "quality": 2.29,
+   "game": "Art",
+   "file": "clipforge_39daph_20270102_100047.mp4",
+   "streamer": "39daph",
+   "score": 11.14,
+   "caption": "Things went wrong so fast – Daph\n\nWould you forgive him? 👇\n\n#39daph",
+   "added": "2027-01-02T10:05:06Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_39daph_20270102_100047.mp4",
+   "bytes": 14613359,
+   "asset_updated": "2027-01-02T10:05:07Z",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "Should Daph get banned for this?",
    "quality": 2.4,
@@ -745,21 +760,6 @@
    "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_zackrawrr_20261229_011702.mp4",
    "bytes": 44069876,
    "asset_updated": "2026-12-29T01:20:20Z",
-   "campaign": "",
-   "source": ""
-  },
-  {
-   "hook": "Did zackrawrr go too far?",
-   "quality": 2.28,
-   "game": "Just Chatting",
-   "file": "clipforge_zackrawrr_20261229_004522.mp4",
-   "streamer": "zackrawrr",
-   "score": 5.8,
-   "caption": "Did zackrawrr go too far?\n\nRate this 1-10 👇\n\n#zackrawrr",
-   "added": "2026-12-29T00:48:28Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_zackrawrr_20261229_004522.mp4",
-   "bytes": 34135848,
-   "asset_updated": "2026-12-29T00:48:44Z",
    "campaign": "",
    "source": ""
   },
