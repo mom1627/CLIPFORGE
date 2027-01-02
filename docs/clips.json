@@ -1,7 +1,19 @@
 {
- "updated": "2027-01-02T10:24:04+00:00",
+ "updated": "2027-01-02T10:28:48+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "file": "clipforge_39daph_20270102_102026.mp4",
+   "streamer": "39daph",
+   "score": 0,
+   "campaign": "",
+   "caption": "Daph can't believe this 😭\n\nWould you forgive him? 👇\n\n#gta6 #gtavi #viral #39daph",
+   "source": "",
+   "added": "2027-01-02T10:23:46Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_39daph_20270102_102026.mp4",
+   "bytes": 13805656,
+   "asset_updated": "2027-01-02T10:23:47Z"
+  },
   {
    "hook": "Things went wrong so fast",
    "quality": 2.29,
@@ -745,21 +757,6 @@
    "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_stableronaldo_20261229_043758.mp4",
    "bytes": 61146618,
    "asset_updated": "2026-12-29T04:41:17Z",
-   "campaign": "",
-   "source": ""
-  },
-  {
-   "hook": "zackrawrr was NOT ready",
-   "quality": 3.07,
-   "game": "Just Chatting",
-   "file": "clipforge_zackrawrr_20261229_011702.mp4",
-   "streamer": "zackrawrr",
-   "score": 5.67,
-   "caption": "zackrawrr was NOT ready\n\nType 🔥 if you saw it coming\n\n#gta6 #gtavi #viral #zackrawrr",
-   "added": "2026-12-29T01:20:03Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_zackrawrr_20261229_011702.mp4",
-   "bytes": 44069876,
-   "asset_updated": "2026-12-29T01:20:20Z",
    "campaign": "",
    "source": ""
   },
