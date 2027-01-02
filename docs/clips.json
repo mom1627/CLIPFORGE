@@ -1,7 +1,22 @@
 {
- "updated": "2027-01-02T10:59:21+00:00",
+ "updated": "2027-01-02T11:10:32+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "Daph had no idea",
+   "quality": 3.96,
+   "game": "Art",
+   "file": "clipforge_39daph_20270102_105923.mp4",
+   "streamer": "39daph",
+   "score": 5.56,
+   "caption": "Daph had no idea\n\nWas he right or wrong? 👇\n\n#39daph",
+   "added": "2027-01-02T11:02:43Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_39daph_20270102_105923.mp4",
+   "bytes": 13135582,
+   "asset_updated": "2027-01-02T11:02:44Z",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "Daph should NOT have done that",
    "quality": 3.86,
@@ -670,21 +685,6 @@
    "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_xqc_20261230_021029.mp4",
    "bytes": 83858986,
    "asset_updated": "2026-12-30T02:15:06Z",
-   "campaign": "",
-   "source": ""
-  },
-  {
-   "hook": "This is why we watch SingSing",
-   "quality": 3.24,
-   "game": "Path of Exile 2",
-   "file": "clipforge_singsing_20261229_163155.mp4",
-   "streamer": "singsing",
-   "score": 5.68,
-   "caption": "This is why we watch SingSing\n\nWho's wrong here? 👇\n\n#singsing",
-   "added": "2026-12-29T16:36:01Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_singsing_20261229_163155.mp4",
-   "bytes": 107448399,
-   "asset_updated": "2026-12-29T16:36:05Z",
    "campaign": "",
    "source": ""
   },
