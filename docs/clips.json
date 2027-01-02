@@ -1,7 +1,22 @@
 {
- "updated": "2027-01-02T08:13:30+00:00",
+ "updated": "2027-01-02T08:26:52+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "Did Daph go too far?",
+   "quality": 4.46,
+   "game": "Art",
+   "file": "clipforge_39daph_20270102_081332.mp4",
+   "streamer": "39daph",
+   "score": 5.71,
+   "caption": "Did Daph go too far?\n\nWas he right or wrong? 👇\n\n#39daph",
+   "added": "2027-01-02T08:17:24Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_39daph_20270102_081332.mp4",
+   "bytes": 21407586,
+   "asset_updated": "2027-01-02T08:17:26Z",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "Is Daph wrong for this?",
    "quality": 2.79,
@@ -745,21 +760,6 @@
    "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_trymacs_20261228_201617.mp4",
    "bytes": 54132329,
    "asset_updated": "2026-12-28T20:19:41Z",
-   "campaign": "",
-   "source": ""
-  },
-  {
-   "hook": "Diese Reaktion von Papaplatte",
-   "quality": 4.1,
-   "game": "Just Chatting",
-   "file": "clipforge_papaplatte_20261228_174906.mp4",
-   "streamer": "papaplatte",
-   "score": 5.85,
-   "caption": "Diese Reaktion von Papaplatte\n\nTag someone who would do this\n\n#papaplatte",
-   "added": "2026-12-28T17:51:34Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_papaplatte_20261228_174906.mp4",
-   "bytes": 21682075,
-   "asset_updated": "2026-12-28T17:51:36Z",
    "campaign": "",
    "source": ""
   },
