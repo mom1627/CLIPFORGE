@@ -1,7 +1,22 @@
 {
- "updated": "2027-01-02T06:40:50+00:00",
+ "updated": "2027-01-02T06:51:58+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "I MEAN, WAIT",
+   "quality": 2.37,
+   "game": "Slots",
+   "file": "clipforge_lacy_20270102_064100.mp4",
+   "streamer": "lacy",
+   "score": 6.14,
+   "caption": "I MEAN, WAIT – Lacy\n\nTag someone who would do this\n\n#lacy",
+   "added": "2027-01-02T06:43:19Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_lacy_20270102_064100.mp4",
+   "bytes": 56101236,
+   "asset_updated": "2027-01-02T06:43:36Z",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "WAIT, WHO SAID THAT?",
    "quality": 2.71,
