@@ -1,7 +1,22 @@
 {
- "updated": "2027-01-02T08:47:06+00:00",
+ "updated": "2027-01-02T09:00:42+00:00",
  "repo": "mom1627/CLIPFORGE",
  "clips": [
+  {
+   "hook": "Should Daph get banned for this?",
+   "quality": 2.4,
+   "game": "Art",
+   "file": "clipforge_39daph_20270102_084708.mp4",
+   "streamer": "39daph",
+   "score": 5.64,
+   "caption": "Should Daph get banned for this?\n\nTag someone who would do this\n\n#39daph",
+   "added": "2027-01-02T08:50:50Z",
+   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_39daph_20270102_084708.mp4",
+   "bytes": 20362386,
+   "asset_updated": "2027-01-02T08:50:51Z",
+   "campaign": "",
+   "source": ""
+  },
   {
    "hook": "This got out of hand FAST",
    "quality": 3.79,
@@ -745,21 +760,6 @@
    "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_zackrawrr_20261229_004522.mp4",
    "bytes": 34135848,
    "asset_updated": "2026-12-29T00:48:44Z",
-   "campaign": "",
-   "source": ""
-  },
-  {
-   "hook": "zackrawrr just ruined everything",
-   "quality": 2.52,
-   "game": "Just Chatting",
-   "file": "clipforge_zackrawrr_20261229_003304.mp4",
-   "streamer": "zackrawrr",
-   "score": 6.65,
-   "caption": "zackrawrr just ruined everything\n\nType 🔥 if you saw it coming\n\n#zackrawrr",
-   "added": "2026-12-29T00:36:01Z",
-   "url": "https://github.com/mom1627/CLIPFORGE/releases/download/clips/clipforge_zackrawrr_20261229_003304.mp4",
-   "bytes": 35906265,
-   "asset_updated": "2026-12-29T00:36:05Z",
    "campaign": "",
    "source": ""
   },
